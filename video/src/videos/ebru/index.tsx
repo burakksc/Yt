@@ -1,4 +1,4 @@
-// "How Ottomans Painted on Water" (ebru) — ~35 s vertical Short. AI clips (FLUX.1-schnell → Wan 2.2)
+// "How Ottomans Painted on Water" (ebru) — ~28 s vertical Short. AI clips (FLUX.1-schnell → Wan 2.2)
 // + English on-screen text, no voice-over. Clips: public/ebru/<id>.mp4 (1080×1920, 30 fps).
 // Facts: UNESCO ICH 00644 (2014), istanbultarihi.ist, Georgia Tech paper museum. Anti-forgery use: several sources.
 import React from "react";
@@ -25,13 +25,13 @@ const GOLD = "#ffcc00";
 type Scene = { id: string; sec: number; chip: string; text: string; hook?: string };
 
 export const EBRU_SCENES: Scene[] = [
-  { id: "e1-hook", sec: 5, chip: "OTTOMAN EMPIRE", hook: "THEY PAINTED ON WATER TO STOP FORGERS", text: "" },
-  { id: "e2-workshop", sec: 5, chip: "1500s · ISTANBUL", text: "Ottoman marblers worked over a tray of thickened water." },
-  { id: "e3-pigment", sec: 5, chip: "THE RECIPE", text: "Natural pigments, gum tragacanth, and a few drops of ox gall." },
-  { id: "e4-brush", sec: 5, chip: "THE BRUSH", text: "Horsehair tied to a rose branch. The colors float instead of sinking." },
-  { id: "e5-tulip", sec: 5, chip: "THE PATTERN", text: "A thin stylus pulls the paint into waves and tulips." },
-  { id: "e6-paper", sec: 5, chip: "ONE OF A KIND", text: "Lay the paper, lift it. No two prints are ever the same." },
-  { id: "e7-scribe", sec: 5, chip: "ANTI-FORGERY", text: "Officials used marbled paper: scrape the ink, and the pattern breaks." },
+  { id: "e1-hook", sec: 4, chip: "OTTOMAN EMPIRE", hook: "THEY PAINTED ON WATER TO STOP FORGERS", text: "" },
+  { id: "e2-workshop", sec: 4, chip: "1500s · ISTANBUL", text: "Ottoman marblers worked over a tray of thickened water." },
+  { id: "e3-pigment", sec: 4, chip: "THE RECIPE", text: "Natural pigments, gum tragacanth, and a few drops of ox gall." },
+  { id: "e4-brush", sec: 4, chip: "THE BRUSH", text: "Horsehair tied to a rose branch. The colors float instead of sinking." },
+  { id: "e5-tulip", sec: 4, chip: "THE PATTERN", text: "A thin stylus pulls the paint into waves and tulips." },
+  { id: "e6-paper", sec: 4, chip: "ONE OF A KIND", text: "Lay the paper, lift it. No two prints are ever the same." },
+  { id: "e7-scribe", sec: 4, chip: "ANTI-FORGERY", text: "Officials used marbled paper: scrape the ink, and the pattern breaks." },
 ];
 
 export const EBRU_FPS = 30;

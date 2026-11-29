@@ -14,5 +14,5 @@ Kullanıcı isteği: "Pilates nasıl bulundu" videosu, AI hareketli görsel yön
 ## Üretim
 - Komp. `PilatesShort` → `video/src/videos/pilates/` (`scenes.json` = prompt'lar). Üretim: `python3 -I scripts/ai/wan_scenes.py video/src/videos/pilates/scenes.json video/public/pilates/raw` (yapılanları atlar) → ffmpeg 1080×1920 30 fps → `public/pilates/<id>.mp4`.
 - Müzik: `make_music_bed.py --seconds 35 --bpm 84 --whoosh 5,10,15,20,25,30 --seed 11`.
-- Durum: s1–s4 hazır (önizleme 20 sn gönderildi). s5–s7 bekliyor: **ücretsiz ZeroGPU günlük kotası ~4 sahnede doldu** (her sahne ~58 sn GPU).
+- Durum (2026-11-29): 7/7 sahne hazır, tam render `out/pilates.mp4` (35 sn) kullanıcıya gönderildi. Kota: 5 sn klip ≈ 65–76 sn GPU; günlük ücretsiz kota ≈ 3–4 klip.
 - Yayında: "değiştirilmiş veya sentetik içerik" işaretlenecek; ekranda "AI reconstruction" etiketi var.
