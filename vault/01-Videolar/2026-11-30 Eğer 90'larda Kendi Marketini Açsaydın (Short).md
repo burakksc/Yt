@@ -19,6 +19,7 @@ Görsel stil: sıcak, el çizimi 2D çizgi film; kendi karakterimiz (bıyıklı 
 - Doğrulama: faster-whisper small (numpy giriş; av sürüm hatası yüzünden dosya yolu verme).
 - Tuzaklar: uzun yıl ("bin dokuz yüz doksan dört") bozuluyor → "Doksan dört yılındayız"; "altıda" → "Saat altı"; "Kâr küçük"/"Kazanç az" bozuluyor → "Para az"; bazen cümle sonuna anlamsız kuyruk ekliyor → Whisper ile kontrol, farklı SEED ile yeniden üret.
 - Ses önizlemesi `out/market90-ses-onizleme.mp3` (47 sn) kullanıcıya gönderildi, onay bekleniyor.
+- Komp. `Market90Short` (`video/src/videos/market90/index.tsx`): sahne süresi = ses + 0,7 sn; klip `public/market90/<id>.mp4` varsa oynar, yoksa TASLAK kartı (emoji). Taslak `out/market90-taslak.mp4` (48 sn) gönderildi. Kota dolu olduğu için FLUX görseli de üretilemedi (30 Kas 17:20 UTC).
 
 ## Kalan
 8 AI klip (FLUX → Wan 2.2). Kota: Ebru'nun 6 klibi önce (hatırlatma 30 Kas 21:21 UTC), sonra market.
