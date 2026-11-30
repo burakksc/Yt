@@ -1,0 +1,58 @@
+[
+  {
+    "id": "m1-open",
+    "narration": "Doksan dört yılındayız. Bütün birikimini koydun, mahallede kendi marketini açtın.",
+    "caption": "1994: Kendi marketini açtın",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical, muted sepia and warm colors. A small neighborhood grocery shop in a 1990s Turkish city street on opening day: a proud young shopkeeper in his late 20s with dark hair, thick mustache, white shirt and beige vest stands in the doorway, flower stands with ribbons on both sides of the door, crates of fruit outside, apartment buildings and balconies above. Detailed background, simple expressive character face, no readable text, no logos.",
+    "motion": "The shopkeeper smiles and spreads his arms proudly, ribbons on the flower stands flutter in the breeze, a neighbor walks past and waves, slow push-in."
+  },
+  {
+    "id": "m2-shutter",
+    "narration": "Saat altı. Kepengi kaldırıyorsun. Ekmekçi kapıda, süt kasaları kaldırımda.",
+    "caption": "06:00 · Kepenk açılır",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical, early blue dawn light. The same young shopkeeper with thick mustache, white shirt and beige vest pulls up a metal rolling shutter of a small 1990s Turkish grocery shop; a bread delivery man in a cap carries a wooden tray of fresh round loaves, plastic crates of glass milk bottles stand on the pavement, street lamps still on. Detailed background, no readable text, no logos.",
+    "motion": "The shopkeeper lifts the rolling shutter up with effort, the bread man walks in with the tray, steam rises from the warm loaves, street lamps flicker off, gentle camera move."
+  },
+  {
+    "id": "m3-shelves",
+    "narration": "Toptancıdan gelen kolileri tek tek raflara diziyorsun. Tarihi yakın olanlar hep öne.",
+    "caption": "Raf düzeni: eski öne, yeni arkaya",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical. Inside a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest kneels beside open cardboard boxes and stacks cans, pasta packets and detergent boxes onto tall wooden shelves, warm yellow light, crowded cozy aisles. Detailed background, packaging without readable text or logos.",
+    "motion": "The shopkeeper takes cans from the box and places them on the shelf one by one, moving older ones to the front, camera slowly slides along the shelves."
+  },
+  {
+    "id": "m4-hal",
+    "narration": "Sebzeyi, meyveyi halden kendin getiriyorsun. Çürüyen her domates, senin cebinden gidiyor.",
+    "caption": "Hal, pazarlık, kasa kasa domates",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical, early morning. A busy 1990s Turkish wholesale produce market: the same young shopkeeper with thick mustache and beige vest loads wooden crates of tomatoes, peppers and oranges into the back of an old white pickup truck, sellers shouting, piles of crates and colorful produce everywhere. Detailed background, no readable text, no logos.",
+    "motion": "The shopkeeper lifts a heavy crate of tomatoes into the truck bed, sellers gesture and bargain in the background, birds fly over, slow push-in."
+  },
+  {
+    "id": "m5-veresiye",
+    "narration": "Kasada hesap makinesi, yanında veresiye defteri. Mahallenin yarısı ay sonunu bekliyor.",
+    "caption": "Veresiye defteri",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical. At the wooden counter of a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest writes in a thick worn notebook (credit ledger) with a pen behind a big calculator and an old cash register, an elderly woman with a headscarf and shopping bag smiles at him across the counter, jars of candy on the counter. Detailed background, no readable text, no logos.",
+    "motion": "The shopkeeper writes a line in the notebook and nods kindly, the woman thanks him and picks up her bag, the hanging light bulb sways slightly."
+  },
+  {
+    "id": "m6-labels",
+    "narration": "Enflasyon yüzünden etiketleri neredeyse her hafta değiştiriyorsun.",
+    "caption": "Etiketler yine değişti",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical. Inside a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest uses a handheld price-labeling gun on rows of cans, a pile of old peeled price stickers on the floor, a tired funny expression, warm shop light. Detailed background, stickers without readable numbers, no logos.",
+    "motion": "The shopkeeper clicks the label gun quickly on can after can, sighs and wipes his forehead, small stickers flutter down, camera slowly pushes in."
+  },
+  {
+    "id": "m7-count",
+    "narration": "Gece oldu, kasayı sayıyorsun. Para az, yorgunluk çok.",
+    "caption": "22:00 · Kasa sayımı",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical, night. Inside the closed small 1990s Turkish grocery shop under a single warm lamp: the same young shopkeeper with thick mustache and beige vest sits tired at the counter counting a thin stack of banknotes and coins next to a ledger and calculator, empty street outside the window, a cat sleeping on a sack of rice. Detailed background, no readable text, no logos.",
+    "motion": "The shopkeeper counts banknotes slowly and rubs his tired eyes, the lamp glows, the cat stretches on the rice sack, very slow push-in."
+  },
+  {
+    "id": "m8-chain",
+    "narration": "Sonra bir gün, yolun tam karşısına kocaman bir zincir market açılıyor. Sen olsan ne yapardın?",
+    "caption": "Sen olsan ne yapardın?",
+    "image": "Warm hand-drawn 2D cartoon illustration, vertical. A 1990s Turkish street: in the foreground the same young shopkeeper with thick mustache and beige vest stands in front of his small grocery shop with crossed arms and a worried face, across the street a huge brand-new bright supermarket with big glass windows, balloons and a crowd of customers entering. Dramatic contrast, detailed background, no readable text, no logos.",
+    "motion": "Balloons sway in front of the big supermarket and crowds stream inside, the shopkeeper slowly turns his head to look at the camera, dramatic slow push-in."
+  }
+]

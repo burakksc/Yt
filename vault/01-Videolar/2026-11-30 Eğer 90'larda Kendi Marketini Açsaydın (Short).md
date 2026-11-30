@@ -1,0 +1,24 @@
+---
+status: üretim
+tarih: 2026-11-30
+format: short 9:16, ~47 sn, Türkçe seslendirme (Chatterbox) + müzik
+---
+# Eğer 90'larda Kendi Marketini Açsaydın? (Short)
+Referans: "Senin Hikayen" — "Eğer 80'lerde Esnaf Lokantasında Çırak Olsaydın?" (11 dk, 16:9, 2D çizgi film illüstrasyon, "sen" anlatımı, ~60K). Aynı dizinin "80'lerde Sanayide Çırak" 720K, "90'larda Sanayide Kendi Dükkânını Açsaydın" 474K; "80'lerde Mahallenin Bakkalı" zaten var (100K) → bakkal yerine **90'larda market** + zincir market finali.
+Kullanıcı seçimleri: 90'lar · Shorts 9:16 ~45 sn · Türkçe ses testi.
+
+## Araştırma
+Migros 1991 halka arz; CarrefourSA 1993 ilk hipermarket; Metro 1990, Makro 1991, Kipa 1994; BİM ve Şok 1995 (ekonomigazetesi, paradergi, Bilkent arşivi). 90'lar yüksek enflasyon → etiket değişimi.
+
+## Sahneler
+`video/src/videos/market90/scenes.json`: açılış → 06:00 kepenk/ekmek/süt → raf (eski öne) → hal → veresiye defteri → enflasyon etiketleri → gece kasa → karşıya zincir market + "Sen olsan ne yapardın?"
+Görsel stil: sıcak, el çizimi 2D çizgi film; kendi karakterimiz (bıyıklı genç esnaf, beyaz gömlek + bej yelek) — referansın karakteri kopyalanmadı.
+
+## Ses (Chatterbox Multilingual, MIT)
+- Kurulum: `~/.venvs/tts` (python venv) `pip install chatterbox-tts "setuptools<81"` (perth filigranı pkg_resources ister). Betik: `scripts/audio/chatterbox_tts.py` (`SEED` env). CPU'da ~5 sn ses ≈ 15–25 sn.
+- Doğrulama: faster-whisper small (numpy giriş; av sürüm hatası yüzünden dosya yolu verme).
+- Tuzaklar: uzun yıl ("bin dokuz yüz doksan dört") bozuluyor → "Doksan dört yılındayız"; "altıda" → "Saat altı"; "Kâr küçük"/"Kazanç az" bozuluyor → "Para az"; bazen cümle sonuna anlamsız kuyruk ekliyor → Whisper ile kontrol, farklı SEED ile yeniden üret.
+- Ses önizlemesi `out/market90-ses-onizleme.mp3` (47 sn) kullanıcıya gönderildi, onay bekleniyor.
+
+## Kalan
+8 AI klip (FLUX → Wan 2.2). Kota: Ebru'nun 6 klibi önce (hatırlatma 30 Kas 21:21 UTC), sonra market.
