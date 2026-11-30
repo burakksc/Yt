@@ -16,7 +16,7 @@ Kullanıcı isteği (2026-11-27): Pilates ile birlikte ikinci video, ebru. Talep
 ## Üretim
 - Komp. `EbruShort` → `video/src/videos/ebru/` (`scenes.json` prompt'lar). Aynı akış: `scripts/ai/wan_scenes.py` → ffmpeg 1080×1920 → `public/ebru/<id>.mp4`.
 - Müzik: `make_music_bed.py --seconds 35 --bpm 72 --no-drums --whoosh 5,10,15,20,25,30 --seed 21`.
-- Durum (2026-11-29): sahneler 4 sn (kota tasarrufu, toplam 28 sn). e1 hazır; e2–e7 kota bekliyor. Müzik 28 sn, whoosh 4,8,…,24.
+- Durum (2026-11-30 21:30 UTC): e1–e5 hazır (1080×1920). e6–e7 kota bekliyor. Not: e4 damlalar şeffaf (boya değil), e5 lale gerçek çiçek gibi — kabul edilebilir. Sahneler 4 sn, toplam 28 sn.
 
 ## Kota planı (ücretsiz ZeroGPU ≈ 4 sahne/gün)
 Gün 1: Pilates s5–s7 + Ebru e1 · Gün 2: e2–e5 · Gün 3: e6–e7 → iki video biter.
