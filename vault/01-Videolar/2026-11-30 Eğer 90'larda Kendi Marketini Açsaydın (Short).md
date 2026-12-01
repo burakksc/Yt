@@ -24,3 +24,4 @@ Görsel stil: sıcak, el çizimi 2D çizgi film; kendi karakterimiz (bıyıklı 
 ## Kalan
 8 AI klip (FLUX → Wan 2.2). Kota: Ebru'nun 6 klibi önce (hatırlatma 30 Kas 21:21 UTC), sonra market.
 - **Kotasız görsel yolu (30 Kas):** `scripts/ai/setup_sdxl.sh` + `sdxl_generate.py` (SDXL base + SDXL-Lightning 4 adım, Open RAIL++-M, CPU, 768×1344 ≈ 40 sn/görsel). 1. tur "hand-drawn 2D" prompt'u renksiz boyama kitabı gibi çıktı → "colorful digital cartoon, full color, flat colors, cel shading" ile renkli oldu. Kusur: tabelalarda anlamsız yazı, katı poz. Test `out/market90-gorsel-test.jpg` gönderildi.
+- **Kullanıcı kararı (1 Ara):** Görsel stil **B** (`raw/m1-sdxl-b_s12.png`: renkli dijital çizgi film, düz renk, cel shading). → Tüm ilk kareler SDXL ile bu stilde (`scenes.json` içindeki `sdxl` prompt'ları, seed 12), `raw/<id>.webp` olarak kaydediliyor; `wan_scenes.py` webp varsa FLUX'u atlar → ZeroGPU kotası sadece Wan hareketine gider. m1 = onaylı B görseli.

@@ -13,7 +13,8 @@
     "caption": "06:00 · Kepenk açılır",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical, early blue dawn light. The same young shopkeeper with thick mustache, white shirt and beige vest pulls up a metal rolling shutter of a small 1990s Turkish grocery shop; a bread delivery man in a cap carries a wooden tray of fresh round loaves, plastic crates of glass milk bottles stand on the pavement, street lamps still on. Detailed background, no readable text, no logos.",
     "motion": "The shopkeeper lifts the rolling shutter up with effort, the bread man walks in with the tray, steam rises from the warm loaves, street lamps flicker off, gentle camera move.",
-    "voiceSec": 4.92
+    "voiceSec": 4.92,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Early blue dawn, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers pulling up the metal rolling shutter of his small 1990s grocery store, bread delivery man carrying a wooden tray of round loaves, crates of milk bottles on the pavement, street lamps"
   },
   {
     "id": "m3-shelves",
@@ -21,7 +22,8 @@
     "caption": "Raf düzeni: eski öne, yeni arkaya",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. Inside a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest kneels beside open cardboard boxes and stacks cans, pasta packets and detergent boxes onto tall wooden shelves, warm yellow light, crowded cozy aisles. Detailed background, packaging without readable text or logos.",
     "motion": "The shopkeeper takes cans from the box and places them on the shelf one by one, moving older ones to the front, camera slowly slides along the shelves.",
-    "voiceSec": 5.68
+    "voiceSec": 5.68,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Inside a small cozy 1990s grocery store, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers kneeling beside open cardboard boxes stacking cans and pasta packets onto tall wooden shelves, warm yellow light"
   },
   {
     "id": "m4-hal",
@@ -29,7 +31,8 @@
     "caption": "Hal, pazarlık, kasa kasa domates",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical, early morning. A busy 1990s Turkish wholesale produce market: the same young shopkeeper with thick mustache and beige vest loads wooden crates of tomatoes, peppers and oranges into the back of an old white pickup truck, sellers shouting, piles of crates and colorful produce everywhere. Detailed background, no readable text, no logos.",
     "motion": "The shopkeeper lifts a heavy crate of tomatoes into the truck bed, sellers gesture and bargain in the background, birds fly over, slow push-in.",
-    "voiceSec": 5.56
+    "voiceSec": 5.56,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Busy 1990s wholesale vegetable market at morning, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers lifting a wooden crate of tomatoes into an old white pickup truck, piles of crates of peppers and oranges, sellers"
   },
   {
     "id": "m5-veresiye",
@@ -37,7 +40,8 @@
     "caption": "Veresiye defteri",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. At the wooden counter of a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest writes in a thick worn notebook (credit ledger) with a pen behind a big calculator and an old cash register, an elderly woman with a headscarf and shopping bag smiles at him across the counter, jars of candy on the counter. Detailed background, no readable text, no logos.",
     "motion": "The shopkeeper writes a line in the notebook and nods kindly, the woman thanks him and picks up her bag, the hanging light bulb sways slightly.",
-    "voiceSec": 7.08
+    "voiceSec": 7.08,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. At the wooden counter of a small 1990s grocery store, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers writing in a thick worn notebook next to a big calculator and old cash register, smiling elderly woman with headscarf and shopping bag"
   },
   {
     "id": "m6-labels",
@@ -45,7 +49,8 @@
     "caption": "Etiketler yine değişti",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. Inside a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest uses a handheld price-labeling gun on rows of cans, a pile of old peeled price stickers on the floor, a tired funny expression, warm shop light. Detailed background, stickers without readable numbers, no logos.",
     "motion": "The shopkeeper clicks the label gun quickly on can after can, sighs and wipes his forehead, small stickers flutter down, camera slowly pushes in.",
-    "voiceSec": 5.12
+    "voiceSec": 5.12,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Inside a small 1990s grocery store, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers using a handheld price labeling gun on rows of cans, tired funny expression, small stickers falling, warm light"
   },
   {
     "id": "m7-count",
@@ -53,7 +58,8 @@
     "caption": "22:00 · Kasa sayımı",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical, night. Inside the closed small 1990s Turkish grocery shop under a single warm lamp: the same young shopkeeper with thick mustache and beige vest sits tired at the counter counting a thin stack of banknotes and coins next to a ledger and calculator, empty street outside the window, a cat sleeping on a sack of rice. Detailed background, no readable text, no logos.",
     "motion": "The shopkeeper counts banknotes slowly and rubs his tired eyes, the lamp glows, the cat stretches on the rice sack, very slow push-in.",
-    "voiceSec": 3.88
+    "voiceSec": 3.88,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Night, closed small 1990s grocery store under one warm lamp, tired young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers sitting at the counter counting a thin stack of banknotes, calculator and ledger, cat sleeping on a rice sack"
   },
   {
     "id": "m8-chain",
@@ -61,6 +67,7 @@
     "caption": "Sen olsan ne yapardın?",
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. A 1990s Turkish street: in the foreground the same young shopkeeper with thick mustache and beige vest stands in front of his small grocery shop with crossed arms and a worried face, across the street a huge brand-new bright supermarket with big glass windows, balloons and a crowd of customers entering. Dramatic contrast, detailed background, no readable text, no logos.",
     "motion": "Balloons sway in front of the big supermarket and crowds stream inside, the shopkeeper slowly turns his head to look at the camera, dramatic slow push-in.",
-    "voiceSec": 5.0
+    "voiceSec": 5.0,
+    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. 1990s street, worried young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers with crossed arms in front of his small grocery store, across the street a huge new bright supermarket with glass windows, balloons and crowds of customers"
   }
 ]
