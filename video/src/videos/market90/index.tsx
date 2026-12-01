@@ -24,6 +24,7 @@ const { fontFamily } = loadFont("normal", {
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const GAP = 0.7; // seconds of breathing room after each line
+const CLIP_SEC = 4.9; // usable length of a Wan clip (5.06 s, minus a safety margin)
 export const MARKET_FPS = 30;
 const sceneFrames = (voiceSec: number) => Math.round((voiceSec + GAP) * MARKET_FPS);
 export const MARKET_FRAMES = SCENES.reduce((s, x) => s + sceneFrames(x.voiceSec), 0);
@@ -74,7 +75,14 @@ const ScenePage: React.FC<{ scene: Scene; index: number }> = ({ scene, index }) 
     <AbsoluteFill lang="tr" style={{ backgroundColor: "#120c08" }}>
       <AbsoluteFill style={{ opacity: fade }}>
         {clip ? (
-          <Video src={staticFile(`market90/${scene.id}.mp4`)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
+          // AI clips are ~5 s; slow them down so each fills its (voice-length) scene without a black tail.
+          <Video
+            src={staticFile(`market90/${scene.id}.mp4`)}
+            muted
+            objectFit="cover"
+            playbackRate={Math.min(1, (CLIP_SEC * MARKET_FPS) / frames)}
+            style={{ width: "100%", height: "100%" }}
+          />
         ) : (
           <DraftCard id={scene.id} />
         )}
