@@ -14,7 +14,7 @@
     "image": "Warm hand-drawn 2D cartoon illustration, vertical, early blue dawn light. The same young shopkeeper with thick mustache, white shirt and beige vest pulls up a metal rolling shutter of a small 1990s Turkish grocery shop; a bread delivery man in a cap carries a wooden tray of fresh round loaves, plastic crates of glass milk bottles stand on the pavement, street lamps still on. Detailed background, no readable text, no logos.",
     "motion": "The shopkeeper lifts the rolling shutter up with effort, the bread man walks in with the tray, steam rises from the warm loaves, street lamps flicker off, gentle camera move.",
     "voiceSec": 4.92,
-    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Early blue dawn, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers pulling up the metal rolling shutter of his small 1990s grocery store, bread delivery man carrying a wooden tray of round loaves, crates of milk bottles on the pavement, street lamps"
+    "sdxl": "colorful digital cartoon illustration, full color, flat colors, cel shading. mustached young shopkeeper in beige vest and white shirt lifting a metal rolling shutter with both hands at dawn, dark blue sky, street lamp glowing, bread tray and milk crates on the pavement, small grocery store"
   },
   {
     "id": "m3-shelves",
@@ -41,7 +41,7 @@
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. At the wooden counter of a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest writes in a thick worn notebook (credit ledger) with a pen behind a big calculator and an old cash register, an elderly woman with a headscarf and shopping bag smiles at him across the counter, jars of candy on the counter. Detailed background, no readable text, no logos.",
     "motion": "The shopkeeper writes a line in the notebook and nods kindly, the woman thanks him and picks up her bag, the hanging light bulb sways slightly.",
     "voiceSec": 7.08,
-    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. At the wooden counter of a small 1990s grocery store, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers writing in a thick worn notebook next to a big calculator and old cash register, smiling elderly woman with headscarf and shopping bag"
+    "sdxl": "colorful digital cartoon illustration, full color, flat colors, cel shading. mustached young shopkeeper in beige vest and white shirt behind a shop counter writing in a notebook, an elderly woman with headscarf stands across the counter, cash register, calculator, grocery shelves behind"
   },
   {
     "id": "m6-labels",
@@ -50,7 +50,7 @@
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. Inside a small 1990s Turkish grocery shop: the same young shopkeeper with thick mustache and beige vest uses a handheld price-labeling gun on rows of cans, a pile of old peeled price stickers on the floor, a tired funny expression, warm shop light. Detailed background, stickers without readable numbers, no logos.",
     "motion": "The shopkeeper clicks the label gun quickly on can after can, sighs and wipes his forehead, small stickers flutter down, camera slowly pushes in.",
     "voiceSec": 5.12,
-    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. Inside a small 1990s grocery store, young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers using a handheld price labeling gun on rows of cans, tired funny expression, small stickers falling, warm light"
+    "sdxl": "colorful digital cartoon illustration, full color, flat colors, cel shading. close-up of mustached young shopkeeper in beige vest and white shirt pressing a handheld price label gun onto a can, many cans on a shelf, price stickers, funny tired face, grocery store"
   },
   {
     "id": "m7-count",
@@ -68,6 +68,6 @@
     "image": "Warm hand-drawn 2D cartoon illustration, vertical. A 1990s Turkish street: in the foreground the same young shopkeeper with thick mustache and beige vest stands in front of his small grocery shop with crossed arms and a worried face, across the street a huge brand-new bright supermarket with big glass windows, balloons and a crowd of customers entering. Dramatic contrast, detailed background, no readable text, no logos.",
     "motion": "Balloons sway in front of the big supermarket and crowds stream inside, the shopkeeper slowly turns his head to look at the camera, dramatic slow push-in.",
     "voiceSec": 5.0,
-    "sdxl": "colorful digital cartoon illustration, full color, warm vibrant flat colors, cel shading. 1990s street, worried young Turkish shopkeeper with thick black mustache, beige knitted vest over white shirt, grey trousers with crossed arms in front of his small grocery store, across the street a huge new bright supermarket with glass windows, balloons and crowds of customers"
+    "sdxl": "colorful digital cartoon illustration, full color, flat colors, cel shading. wide street view, left: small old grocery store with worried mustached young shopkeeper in beige vest and white shirt in front, right across the street: a giant modern supermarket building with balloons and a crowd of shoppers"
   }
 ]
