@@ -11,3 +11,6 @@ Kontrol edilecek: "polis yapay zekâ hatası → saldırgan polisler" efsanesi (
 ## Telif kuralları (zorunlu)
 Rockstar/Take-Two IP: oyun görüntüsü, ekran görüntüsü, logo, karakter, kapak sanatı, haritalar, müzik KULLANILMAZ ve taklit edilmez. Görseller özgün AI sahne (90'lar Dundee ofisi, CRT monitörler, yağmurlu İskoç sokağı, jenerik 90'lar polis kovalamacası, gece yarısı satış kuyruğu). Başlıkta "GTA" adı bilgi amaçlı (nominatif) kullanılabilir.
 Kaynaklar: gamesradar.com/making-of-grand-theft-auto · timeextension.com/features/the-making-of-grand-theft-auto-the-start-of-the-370-million-selling-gta-franchise · tomsguide.com/au/news/gta-6
+
+## Durum (2026-12-02): BIRAKILDI
+Kullanıcı: "GTA'yı bırak." Hazırlananlar repoda duruyor (`video/src/videos/gta/`: scenes.json + kompozisyon; ilk kareler üretilmedi). Kota planından çıkarıldı. Kullanıcı isterse kaldığı yerden devam edilebilir.
