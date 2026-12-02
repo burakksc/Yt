@@ -2572,9 +2572,9 @@ export const STORIES: Record<string, MyStory> = {
     "title": "GTA III",
     "big": "2001",
     "bigSub": "3D open world",
-    "text": "In 2001, GTA III moved the series into a full 3D open world, and changed video games for years.",
-    "vsec": 9.65,
-    "sec": 10.4
+    "text": "In 2001, GTA III moved the series into a full 3D open world, and changed games for years.",
+    "vsec": 9.18,
+    "sec": 9.93
    },
    {
     "id": "cities",
@@ -2592,9 +2592,9 @@ export const STORIES: Record<string, MyStory> = {
     "title": "A record",
     "big": "3 days",
     "bigSub": "$1 billion",
-    "text": "In 2013, Grand Theft Auto V earned one billion dollars in just three days, a Guinness World Record.",
-    "vsec": 9.0,
-    "sec": 9.75
+    "text": "In 2013, Grand Theft Auto V earned a billion dollars in three days, a Guinness World Record.",
+    "vsec": 8.43,
+    "sec": 9.18
    },
    {
     "id": "end",
