@@ -1,0 +1,11 @@
+{"w":768,"h":1344,
+ "style":"photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs",
+ "items":{
+  "gta__hook":{"prompt":"a 1990s computer office at night, two programmers seen from behind at desks with glowing CRT monitors, beige computers, warm lamp light","seeds":[1,2]},
+  "gta__bug":{"prompt":"two police cars crashing at an intersection at night, motion blur, flashing lights, wet street, cinematic, no faces","seeds":[1,2]},
+  "gta__flip":{"prompt":"a lone silhouette of a person walking in a dark rainy alley lit by a neon glow, seen from behind, no face, cinematic","seeds":[1,2]},
+  "gta__three":{"prompt":"aerial view of a vast modern city at dawn with highways and skyscrapers, golden light, sense of an open world","seeds":[1,2]},
+  "gta__cities":{"prompt":"a palm-lined seaside boulevard at sunset in a retro 1980s style, convertible car parked, warm colors, no signs, no people","seeds":[1,2]},
+  "gta__five":{"prompt":"huge stacks of money bundles glowing with golden light on a dark table, dramatic cinematic light, no text","seeds":[1,2]},
+  "gta__end":{"prompt":"a dark living room at night lit by a TV glow, a game controller on a couch, nostalgic mood, no people, screen shows only abstract light","seeds":[1,2]}
+ }}

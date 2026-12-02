@@ -2280,5 +2280,66 @@
     "text": "Then Vesuvius erupted in 79 AD, and froze the menu. Would you have eaten here?"
    }
   ]
+ },
+ "gta": {
+  "title": "HOW GTA STARTED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "gta__hook",
+    "title": "From a bug",
+    "big": "1995",
+    "bigSub": "Scotland",
+    "text": "In 1995, a small Scottish studio was building a cops and robbers game called Race'n'Chase."
+   },
+   {
+    "id": "bug",
+    "img": "gta__bug",
+    "title": "Happy accident",
+    "big": "",
+    "bigSub": "",
+    "text": "In testing, the police cars were reportedly so aggressive that crashing into them became the fun part."
+   },
+   {
+    "id": "flip",
+    "img": "gta__flip",
+    "title": "Flip the idea",
+    "big": "1997",
+    "bigSub": "first release",
+    "text": "So the team flipped the idea: you play the criminal. In 1997, Grand Theft Auto was released."
+   },
+   {
+    "id": "three",
+    "img": "gta__three",
+    "title": "GTA III",
+    "big": "2001",
+    "bigSub": "3D open world",
+    "text": "In 2001, GTA III moved the series into a full 3D open world, and changed video games for years."
+   },
+   {
+    "id": "cities",
+    "img": "gta__cities",
+    "title": "New cities",
+    "big": "",
+    "bigSub": "",
+    "text": "Vice City and San Andreas followed, each with its own city and era."
+   },
+   {
+    "id": "five",
+    "img": "gta__five",
+    "title": "A record",
+    "big": "3 days",
+    "bigSub": "$1 billion",
+    "text": "In 2013, Grand Theft Auto V earned one billion dollars in just three days, a Guinness World Record."
+   },
+   {
+    "id": "end",
+    "img": "gta__end",
+    "title": "Still going",
+    "big": "",
+    "bigSub": "",
+    "text": "A testing accident became one of the biggest franchises in entertainment. Which one was your first?"
+   }
+  ]
  }
 }
