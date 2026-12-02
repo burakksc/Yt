@@ -1,0 +1,74 @@
+[
+  {
+    "id": "g1-hook",
+    "sec": 5,
+    "chip": "THE BIGGEST GAME ON EARTH",
+    "hook": "IT STARTED WITH A BUG",
+    "narration": "The biggest game series on Earth started with a bug.",
+    "sdxl": "cinematic photo, rainy night street in a 1990s Scottish city, a 1990s British police car with flashing blue lights chasing a red hatchback car, wet asphalt reflections, motion blur, moody, film grain",
+    "motion": "The police car chases the red car through the rain, blue lights flashing and reflecting on the wet street, spray from the tires, camera tracks alongside."
+  },
+  {
+    "id": "g2-office",
+    "sec": 5,
+    "chip": "1995 · DUNDEE, SCOTLAND",
+    "text": "A small team was making a cops-and-robbers game called Race 'n' Chase.",
+    "narration": "Nineteen ninety-five. Dundee, Scotland. A small team is making a cops and robbers game, called Race and Chase.",
+    "sdxl": "cinematic photo, 1995 small video game studio office, young developers at beige CRT computer monitors, cables, pizza boxes, posters, grey Scottish daylight through the window, film grain",
+    "motion": "The young developers type and point at the CRT screens, one leans back and laughs, monitor glow flickers, camera slowly dollies along the desks."
+  },
+  {
+    "id": "g3-film",
+    "sec": 5,
+    "chip": "THE PITCH",
+    "text": "To pitch it, they filmed their own crime movie in the streets.",
+    "narration": "To pitch the idea, they filmed their own crime movie, staging car chases through the city.",
+    "sdxl": "cinematic photo, 1990s young men filming a fake car chase with a VHS camcorder on a grey Scottish street, one holds the camcorder, an old car speeds past, playful, film grain",
+    "motion": "The man with the camcorder follows the speeding car, his friends cheer and run along the pavement, camera shakes slightly like handheld footage."
+  },
+  {
+    "id": "g4-bug",
+    "sec": 5,
+    "chip": "THE BUG",
+    "text": "Then a bug made the police cars ram the player like they'd gone mad.",
+    "narration": "Then, a bug. The police cars started ramming the player, as if they'd gone mad.",
+    "sdxl": "cinematic close-up photo, a 1990s CRT monitor in a dark office showing a simple top-down pixel city with tiny cars, a young programmer with glasses leaning in shocked, screen glow on his face, film grain",
+    "motion": "Tiny cars on the CRT screen crash into each other again and again, the programmer's eyes widen and he leans closer, screen flicker lights his face."
+  },
+  {
+    "id": "g5-test",
+    "sec": 5,
+    "chip": "PLAYTEST",
+    "text": "Testers loved it. They ignored the missions and just ran from the cops.",
+    "narration": "Testers loved it. They ignored the missions, and just ran from the cops.",
+    "sdxl": "cinematic photo, 1990s office, a group of young people crowded around one CRT computer laughing hard, one holds a keyboard, cans of soda, warm lamp light, film grain",
+    "motion": "The group bursts out laughing and cheering at the screen, one slaps the desk, another grabs the keyboard, camera slowly pushes in."
+  },
+  {
+    "id": "g6-decision",
+    "sec": 5,
+    "chip": "THE DECISION",
+    "text": "Instead of fixing it, they built the whole game around the chase.",
+    "narration": "So instead of fixing it, they built the whole game around the chase.",
+    "sdxl": "cinematic photo, 1990s meeting room, a young game designer draws arrows and car chase sketches on a whiteboard while his team watches excited, coffee mugs, film grain",
+    "motion": "The designer draws a big arrow on the whiteboard and turns to the team with a grin, they nod and smile, camera slowly arcs around."
+  },
+  {
+    "id": "g7-1997",
+    "sec": 5,
+    "chip": "1997",
+    "text": "In 1997 it came out as Grand Theft Auto. It sold over a million copies.",
+    "narration": "In nineteen ninety-seven, it came out as Grand Theft Auto, and sold over a million copies.",
+    "sdxl": "cinematic photo, 1997 computer game shop interior, shelves of colorful blank boxed PC games, a teenager picks up a box excitedly, CRT demo screen, warm light, film grain, no logos",
+    "motion": "The teenager grabs a game box from the shelf and shows it to his friend excitedly, other customers browse, camera slowly pans across the shelves."
+  },
+  {
+    "id": "g8-today",
+    "sec": 5,
+    "chip": "2026",
+    "text": "In November 2026, GTA VI arrived. All because the cops went crazy.",
+    "narration": "In November twenty twenty-six, G T A Six arrived. All because the cops went crazy.",
+    "sdxl": "cinematic photo, night, a long excited crowd queueing outside a brightly lit video game store in a modern city, neon reflections on wet pavement, phones held up, film grain, no logos",
+    "motion": "The crowd cheers and moves forward as the store doors open, phones flash, neon light reflects on the wet pavement, camera slowly cranes up."
+  }
+]

@@ -13,6 +13,7 @@ import { KilerVideo } from "./videos/kiler";
 import { PilatesShort, PILATES_FPS, PILATES_FRAMES } from "./videos/pilates";
 import { EbruShort, EBRU_FPS, EBRU_FRAMES } from "./videos/ebru";
 import { MarketShort, MARKET_FPS, MARKET_FRAMES } from "./videos/market90";
+import { GtaShort, GTA_FPS, GTA_FRAMES } from "./videos/gta";
 import { KILER_FPS, KILER_FRAMES } from "./videos/kiler/story";
 import { BebekSling } from "./videos/bebek-sling";
 import { EsnekSargi } from "./videos/esnek-sargi";
@@ -216,6 +217,14 @@ export const RemotionRoot: React.FC = () => {
         fps={LOOP_FPS}
         width={1920}
         height={1080}
+      />
+      <Composition
+        id="GtaShort"
+        component={GtaShort}
+        durationInFrames={GTA_FRAMES}
+        fps={GTA_FPS}
+        width={1080}
+        height={1920}
       />
       <Composition
         id="Market90Short"
