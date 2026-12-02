@@ -2532,6 +2532,90 @@ export const STORIES: Record<string, MyStory> = {
    "pompeii__wine": "AI-generated image",
    "pompeii__end": "AI-generated image"
   }
+ },
+ "gta": {
+  "title": "HOW GTA STARTED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "gta__hook",
+    "title": "From a bug",
+    "big": "1995",
+    "bigSub": "Scotland",
+    "text": "In 1995, a small Scottish studio was building a cops and robbers game called Race'n'Chase.",
+    "vsec": 7.9,
+    "sec": 8.65
+   },
+   {
+    "id": "bug",
+    "img": "gta__bug",
+    "title": "Happy accident",
+    "big": "",
+    "bigSub": "",
+    "text": "In testing, the police cars were reportedly so aggressive that crashing into them became the fun part.",
+    "vsec": 7.8,
+    "sec": 8.55
+   },
+   {
+    "id": "flip",
+    "img": "gta__flip",
+    "title": "Flip the idea",
+    "big": "1997",
+    "bigSub": "first release",
+    "text": "So the team flipped the idea: you play the criminal. In 1997, Grand Theft Auto was released.",
+    "vsec": 8.2,
+    "sec": 8.95
+   },
+   {
+    "id": "three",
+    "img": "gta__three",
+    "title": "GTA III",
+    "big": "2001",
+    "bigSub": "3D open world",
+    "text": "In 2001, GTA III moved the series into a full 3D open world, and changed video games for years.",
+    "vsec": 9.65,
+    "sec": 10.4
+   },
+   {
+    "id": "cities",
+    "img": "gta__cities",
+    "title": "New cities",
+    "big": "",
+    "bigSub": "",
+    "text": "Vice City and San Andreas followed, each with its own city and era.",
+    "vsec": 5.67,
+    "sec": 6.42
+   },
+   {
+    "id": "five",
+    "img": "gta__five",
+    "title": "A record",
+    "big": "3 days",
+    "bigSub": "$1 billion",
+    "text": "In 2013, Grand Theft Auto V earned one billion dollars in just three days, a Guinness World Record.",
+    "vsec": 9.0,
+    "sec": 9.75
+   },
+   {
+    "id": "end",
+    "img": "gta__end",
+    "title": "Still going",
+    "big": "",
+    "bigSub": "",
+    "text": "A testing accident became one of the biggest franchises in entertainment. Which one was your first?",
+    "vsec": 7.35,
+    "sec": 8.1
+   }
+  ],
+  "credits": {
+   "gta__hook": "AI-generated image",
+   "gta__bug": "AI-generated image",
+   "gta__flip": "AI-generated image",
+   "gta__three": "AI-generated image",
+   "gta__cities": "AI-generated image",
+   "gta__five": "AI-generated image",
+   "gta__end": "AI-generated image"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
