@@ -29,3 +29,4 @@ Görsel stil: sıcak, el çizimi 2D çizgi film; kendi karakterimiz (bıyıklı 
 - SDXL dersleri: iki kişiyi bir sahnede çizmekte zayıf → tek kişilik kompozisyon yaz; aksiyonu prompt'un başına koy; tabelalarda anlamsız yazı çıkar; m6'daki kırmızı kutu bir markayı andırıyor → yayından önce bulanıklaştır/kırp.
 - **Bash tuzağı:** `while read` döngüsünde `ffmpeg` stdin'i yer → dosya adının ilk harfleri düştü. Döngüde `ffmpeg -nostdin` ve python'a `</dev/null` ver.
 - **Klipler (1 Ara 21:35 UTC):** m1, m2 hazır (Wan çizgi film stilini korudu). m3–m8 kota bekliyor (~3/gün → 2 gün). Komp.: klip 5 sn, sahne ses+0,7 sn → `playbackRate = min(1, 4,9 sn / sahne)` ile klip sahneyi doldurur.
+- **2 Ara gece:** m3, m4, m5 klipleri hazır (m4'te kasa kaldırma çok iyi). 5/8. Kalan m6, m7, m8.
