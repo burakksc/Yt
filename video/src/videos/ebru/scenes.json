@@ -49,8 +49,8 @@
   },
   {
     "id": "e7-scribe",
-    "image": "Cinematic photograph, vertical. A 17th-century Ottoman palace scribe wearing a tall white cylindrical Ottoman kavuk turban and a dark red kaftan sits at a low wooden desk, holding up a single large official decree sheet (ferman): a big ornate gold tughra emblem at the top, a few lines of flowing script below, a red wax seal at the bottom, and wide colorful marbled ebru paper borders in blue, red and gold. Rolled document scrolls, a reed pen and an inkwell on the desk, candlelight, period accurate, 35mm film. Not a book, no bound pages.",
-    "motion": "The scribe slowly raises the decree sheet toward the candlelight to inspect it, the marbled border shimmers, the candle flame flickers, camera slowly pushes in toward the document.",
+    "image": "SDXL (yerel): cinematic macro photo, a small steel knife blade scraping across a sheet of colorful marbled ebru paper with swirling red, blue and gold wavy patterns, the swirls visibly smudged and torn where the blade passes, warm candlelight, no text (seed 62)",
+    "motion": "The knife blade slowly scrapes across the marbled paper, the colorful swirls smear, tear and distort behind the blade, warm candlelight flickers, slow push-in.",
     "sec": 4,
     "narration": "Officials wrote on marbled paper. Scrape the ink, and the pattern breaks.",
     "voiceSec": 4.12
