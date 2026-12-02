@@ -20,3 +20,4 @@ Kullanıcı isteği (2026-11-27): Pilates ile birlikte ikinci video, ebru. Talep
 
 ## Kota planı (ücretsiz ZeroGPU ≈ 4 sahne/gün)
 Gün 1: Pilates s5–s7 + Ebru e1 · Gün 2: e2–e5 · Gün 3: e6–e7 → iki video biter.
+- **Seslendirme eklendi (2 Ara, kullanıcı: "E ses yok?"):** İngilizce anlatım Chatterbox (`LANG_ID=en`, `scripts/audio/chatterbox_tts.py`), `public/<video>/voice/<id>.wav`; `scenes.json`'da `narration` + `voiceSec`. Sahne = max(klip, ses+0,6 sn), klip `playbackRate` ile yavaşlar. Müzik 0,35, final `loudnorm I=-14` (ffmpeg, render sonrası). Tuzak: "Pilates" → "Pilots" okunuyor; "Pi-LAH-tees" yazımı çalıştı (s1). "forgers" → "foragers" → "to fight forgery".

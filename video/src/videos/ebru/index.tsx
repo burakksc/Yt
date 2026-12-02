@@ -13,6 +13,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
+import VOICE from "./scenes.json";
 
 const { fontFamily } = loadFont("normal", {
   weights: ["600", "800", "900"],
@@ -35,7 +36,10 @@ export const EBRU_SCENES: Scene[] = [
 ];
 
 export const EBRU_FPS = 30;
-export const EBRU_FRAMES = EBRU_SCENES.reduce((s, x) => s + x.sec, 0) * EBRU_FPS;
+const voiceSec = (id: string) => VOICE.find((v) => v.id === id)?.voiceSec ?? 0;
+// Scene lasts at least as long as its clip, longer if the narration needs it (+0.6 s breathing room).
+const sceneFrames = (s: Scene) => Math.round(Math.max(s.sec, voiceSec(s.id) + 0.6) * EBRU_FPS);
+export const EBRU_FRAMES = EBRU_SCENES.reduce((n, x) => n + sceneFrames(x), 0);
 
 const Chip: React.FC<{ text: string }> = ({ text }) => {
   const frame = useCurrentFrame();
@@ -106,12 +110,15 @@ const Hook: React.FC<{ text: string }> = ({ text }) => {
 const ScenePage: React.FC<{ scene: Scene }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const frames = scene.sec * fps;
+  const frames = sceneFrames(scene);
+  // Slow the clip down (never speed it up) so it fills the scene.
+  const rate = Math.min(1, ((scene.sec - 0.1) * fps) / frames);
   const fade = interpolate(frame, [0, 5, frames - 5, frames], [0, 1, 1, 0], clamp);
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       <AbsoluteFill style={{ opacity: fade }}>
-        <Video src={staticFile(`ebru/${scene.id}.mp4`)} muted objectFit="cover" style={{ width: "100%", height: "100%" }} />
+        <Video src={staticFile(`ebru/${scene.id}.mp4`)} muted objectFit="cover" playbackRate={rate} style={{ width: "100%", height: "100%" }} />
+        <Audio src={staticFile(`ebru/voice/${scene.id}.wav`)} />
       </AbsoluteFill>
       <AbsoluteFill
         style={{
@@ -131,7 +138,7 @@ export const EbruShort: React.FC = () => {
     <AbsoluteFill style={{ fontFamily, backgroundColor: "black" }}>
       <Series>
         {EBRU_SCENES.map((s) => (
-          <Series.Sequence key={s.id} durationInFrames={s.sec * fps} premountFor={fps}>
+          <Series.Sequence key={s.id} durationInFrames={sceneFrames(s)} premountFor={fps}>
             <ScenePage scene={s} />
           </Series.Sequence>
         ))}
@@ -139,7 +146,7 @@ export const EbruShort: React.FC = () => {
       <div style={{ position: "absolute", top: 60, right: 40, fontSize: 22, fontWeight: 600, color: "rgba(255,255,255,0.7)" }}>
         AI reconstruction
       </div>
-      <Audio src={staticFile("ebru/music.mp3")} volume={0.8} />
+      <Audio src={staticFile("ebru/music.mp3")} volume={0.35} />
     </AbsoluteFill>
   );
 };

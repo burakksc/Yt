@@ -17,6 +17,6 @@ for s in json.load(open(spec)):
     if os.path.exists(p):
         continue
     t = time.time()
-    wav = model.generate(s["narration"], language_id="tr", exaggeration=0.5, cfg_weight=0.5)
+    wav = model.generate(s["narration"], language_id=os.environ.get("LANG_ID", "tr"), exaggeration=0.5, cfg_weight=0.5)
     torchaudio.save(p, wav, model.sr)
     print(s["id"], f"{wav.shape[-1] / model.sr:.1f}s audio in {time.time() - t:.0f}s", flush=True)

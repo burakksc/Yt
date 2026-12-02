@@ -16,3 +16,4 @@ Kullanıcı isteği: "Pilates nasıl bulundu" videosu, AI hareketli görsel yön
 - Müzik: `make_music_bed.py --seconds 35 --bpm 84 --whoosh 5,10,15,20,25,30 --seed 11`.
 - Durum (2026-11-29): 7/7 sahne hazır, tam render `out/pilates.mp4` (35 sn) kullanıcıya gönderildi. Kota: 5 sn klip ≈ 65–76 sn GPU; günlük ücretsiz kota ≈ 3–4 klip.
 - Yayında: "değiştirilmiş veya sentetik içerik" işaretlenecek; ekranda "AI reconstruction" etiketi var.
+- **Seslendirme eklendi (2 Ara, kullanıcı: "E ses yok?"):** İngilizce anlatım Chatterbox (`LANG_ID=en`, `scripts/audio/chatterbox_tts.py`), `public/<video>/voice/<id>.wav`; `scenes.json`'da `narration` + `voiceSec`. Sahne = max(klip, ses+0,6 sn), klip `playbackRate` ile yavaşlar. Müzik 0,35, final `loudnorm I=-14` (ffmpeg, render sonrası). Tuzak: "Pilates" → "Pilots" okunuyor; "Pi-LAH-tees" yazımı çalıştı (s1). "forgers" → "foragers" → "to fight forgery".
