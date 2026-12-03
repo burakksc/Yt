@@ -30,3 +30,4 @@ Görsel stil: sıcak, el çizimi 2D çizgi film; kendi karakterimiz (bıyıklı 
 - **Bash tuzağı:** `while read` döngüsünde `ffmpeg` stdin'i yer → dosya adının ilk harfleri düştü. Döngüde `ffmpeg -nostdin` ve python'a `</dev/null` ver.
 - **Klipler (1 Ara 21:35 UTC):** m1, m2 hazır (Wan çizgi film stilini korudu). m3–m8 kota bekliyor (~3/gün → 2 gün). Komp.: klip 5 sn, sahne ses+0,7 sn → `playbackRate = min(1, 4,9 sn / sahne)` ile klip sahneyi doldurur.
 - **2 Ara gece:** m3, m4, m5 klipleri hazır (m4'te kasa kaldırma çok iyi). 5/8. Kalan m6, m7, m8.
+- **FİNAL (3 Ara 22:10 UTC):** 8/8 klip (m6 yorgun alın silme, m7 göz ovma, m8 kalabalık — iyi). m6'daki kola logosunu andıran kırmızı kutu ffmpeg boxblur ile bulanıklaştırıldı (bölge 470,1560 180×280; bulanıksız kopya `raw/m6-labels-upscaled-unblurred.mp4`). `out/market90.mp4` 48,1 sn, 48 kHz, -14 LUFS, TASLAK yok. Kullanıcıya gönderildi.
