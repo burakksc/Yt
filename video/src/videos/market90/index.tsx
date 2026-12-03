@@ -7,6 +7,7 @@ import { Audio, Video } from "@remotion/media";
 import {
   AbsoluteFill,
   getStaticFiles,
+  Img,
   interpolate,
   Series,
   spring,
@@ -42,6 +43,9 @@ const DRAFT: Record<string, { icon: string; bg: string }> = {
 
 const hasClip = (id: string) =>
   getStaticFiles().some((f) => f.name === `market90/${id}.mp4`);
+
+const hasStill = (id: string) =>
+  getStaticFiles().some((f) => f.name === `market90/raw/${id}.webp`);
 
 const DraftCard: React.FC<{ id: string }> = ({ id }) => {
   const frame = useCurrentFrame();
@@ -84,7 +88,15 @@ const ScenePage: React.FC<{ scene: Scene; index: number }> = ({ scene, index }) 
             style={{ width: "100%", height: "100%" }}
           />
         ) : (
-          <DraftCard id={scene.id} />
+          hasStill(scene.id) ? (
+            // Preview: approved first frame with a slow zoom until the AI clip arrives.
+            <Img
+              src={staticFile(`market90/raw/${scene.id}.webp`)}
+              style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${1 + (frame / frames) * 0.08})` }}
+            />
+          ) : (
+            <DraftCard id={scene.id} />
+          )
         )}
       </AbsoluteFill>
       <AbsoluteFill
@@ -98,7 +110,7 @@ const ScenePage: React.FC<{ scene: Scene; index: number }> = ({ scene, index }) 
           {scene.caption}
         </div>
       </div>
-      {!clip && (
+      {!clip && !hasStill(scene.id) && (
         <div style={{ position: "absolute", top: 1000, left: 60, right: 60, textAlign: "center", color: "rgba(255,255,255,0.55)", fontSize: 30, fontWeight: 700 }}>
           TASLAK · sahne {index + 1}/{SCENES.length} · görsel yakında
         </div>

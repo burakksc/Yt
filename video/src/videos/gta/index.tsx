@@ -36,7 +36,7 @@ export const GTA_SCENES: Scene[] = VOICE.map((v) => ({
 }));
 
 export const GTA_FPS = 30;
-const voiceSec = (id: string) => VOICE.find((v) => v.id === id)?.voiceSec ?? 0;
+const voiceSec = (id: string) => (VOICE.find((v) => v.id === id) as { voiceSec?: number } | undefined)?.voiceSec ?? 0;
 // Scene lasts at least as long as its clip, longer if the narration needs it (+0.6 s breathing room).
 const sceneFrames = (s: Scene) => Math.round(Math.max(s.sec, voiceSec(s.id) + 0.6) * GTA_FPS);
 export const GTA_FRAMES = GTA_SCENES.reduce((n, x) => n + sceneFrames(x), 0);
