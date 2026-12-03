@@ -2447,5 +2447,140 @@
     "text": "Today it still means light and life in the darkest part of the year. What does your tree mean to you?"
    }
   ]
+ },
+ "kt_expiry": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_expiry__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "What do expiry dates really mean?"
+   },
+   {
+    "id": "useby",
+    "img": "kt_expiry__useby",
+    "title": "Use by",
+    "big": "1",
+    "bigSub": "safety",
+    "text": "Use by is about safety. After that date, do not eat the food."
+   },
+   {
+    "id": "bestb",
+    "img": "kt_expiry__bestb",
+    "title": "Best before",
+    "big": "2",
+    "bigSub": "quality",
+    "text": "Best before is about quality. The food is often still safe, if it was stored properly."
+   },
+   {
+    "id": "sellby",
+    "img": "kt_expiry__sellby",
+    "title": "Sell by",
+    "big": "3",
+    "bigSub": "for stores",
+    "text": "Sell by is for stores, not for you."
+   },
+   {
+    "id": "end",
+    "img": "kt_expiry__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "For best before foods, check how they look and smell. For use by, trust the date."
+   }
+  ]
+ },
+ "kt_lightning": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_lightning__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "How far away is that lightning?"
+   },
+   {
+    "id": "count",
+    "img": "kt_lightning__count",
+    "title": "Count",
+    "big": "1",
+    "bigSub": "flash to thunder",
+    "text": "Count the seconds between the flash and the thunder."
+   },
+   {
+    "id": "divide",
+    "img": "kt_lightning__divide",
+    "title": "Divide",
+    "big": "2",
+    "bigSub": "by 3 for km",
+    "text": "Divide by three to get kilometres, or by five for miles."
+   },
+   {
+    "id": "rule",
+    "img": "kt_lightning__rule",
+    "title": "The 30 rule",
+    "big": "3",
+    "bigSub": "go indoors",
+    "text": "If the gap is thirty seconds or less, go indoors, and wait thirty minutes after the last thunder."
+   },
+   {
+    "id": "end",
+    "img": "kt_lightning__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "And never shelter under a tree."
+   }
+  ]
+ },
+ "kt_honey": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_honey__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "Why does honey never go bad?"
+   },
+   {
+    "id": "water",
+    "img": "kt_honey__water",
+    "title": "Almost no water",
+    "big": "1",
+    "bigSub": "bacteria can't grow",
+    "text": "Honey has very little water, so bacteria cannot grow in it."
+   },
+   {
+    "id": "acid",
+    "img": "kt_honey__acid",
+    "title": "Acidic",
+    "big": "2",
+    "bigSub": "plus bee enzymes",
+    "text": "It is also acidic, and bees add an enzyme that makes a little hydrogen peroxide."
+   },
+   {
+    "id": "tomb",
+    "img": "kt_honey__tomb",
+    "title": "Ancient proof",
+    "big": "3",
+    "bigSub": "Egyptian tombs",
+    "text": "Sealed honey has been found in ancient Egyptian tombs, still preserved."
+   },
+   {
+    "id": "end",
+    "img": "kt_honey__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "If it turns solid, that is just crystals. Warm it gently and it is fine."
+   }
+  ]
  }
 }

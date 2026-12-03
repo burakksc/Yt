@@ -1,0 +1,42 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "kt_honey__hook": {
+   "prompt": "golden honey dripping from a wooden dipper into a jar, warm backlight, macro",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_honey__water": {
+   "prompt": "close-up of a golden honeycomb with glistening honey, macro, warm light",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_honey__acid": {
+   "prompt": "honey bees working on a yellow flower, macro photograph, soft light",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_honey__tomb": {
+   "prompt": "an ancient Egyptian clay jar sealed with wax in a stone tomb lit by torchlight, dust, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_honey__end": {
+   "prompt": "a glass jar of crystallized creamy honey with a spoon on a wooden table, warm morning light",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

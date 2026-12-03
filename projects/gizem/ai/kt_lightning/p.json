@@ -1,0 +1,42 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "kt_lightning__hook": {
+   "prompt": "a huge bolt of lightning striking over a dark green field under a stormy sky",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_lightning__count": {
+   "prompt": "a bright lightning flash lighting up dark storm clouds over a quiet town at night",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_lightning__divide": {
+   "prompt": "a hand with fingers raised counting against a dark stormy sky, silhouette, no face",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_lightning__rule": {
+   "prompt": "a cozy house window with rain streaks and a distant lightning flash, warm lamp inside, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_lightning__end": {
+   "prompt": "a lone tree in an open field with lightning in the dark sky behind, dramatic",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

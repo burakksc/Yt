@@ -1,0 +1,42 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "kt_expiry__hook": {
+   "prompt": "an open refrigerator full of fresh food glowing in a dark kitchen at night",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_expiry__useby": {
+   "prompt": "a plain unlabeled milk carton and cold meat packages on a refrigerator shelf, cool light",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_expiry__bestb": {
+   "prompt": "a loaf of bread and a jar on a pantry shelf in warm light, rustic kitchen",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_expiry__sellby": {
+   "prompt": "a supermarket aisle with neatly stacked packaged food shelves, bright light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_expiry__end": {
+   "prompt": "a hand holding a slice of bread close to the nose over a kitchen counter, warm morning light, no face",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}
