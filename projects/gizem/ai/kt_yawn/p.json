@@ -1,0 +1,42 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "kt_yawn__hook": {
+   "prompt": "a silhouette of a person stretching with arms up in front of a sunrise window in a cozy bedroom, no face",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_yawn__oxy": {
+   "prompt": "a quiet morning bedroom with rumpled white sheets and soft golden window light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_yawn__cool": {
+   "prompt": "a person's silhouette outdoors in cold air with a visible breath cloud at dawn, no face",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_yawn__catch": {
+   "prompt": "a crowded morning train carriage with commuters seen from behind, soft light, no faces",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "kt_yawn__end": {
+   "prompt": "a cat yawning widely on a cozy sofa in warm light, close-up",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

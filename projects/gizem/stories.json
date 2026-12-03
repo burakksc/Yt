@@ -2582,5 +2582,50 @@
     "text": "If it turns solid, that is just crystals. Warm it gently and it is fine."
    }
   ]
+ },
+ "kt_yawn": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_yawn__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "Why can't we stop yawning when someone else yawns?"
+   },
+   {
+    "id": "oxy",
+    "img": "kt_yawn__oxy",
+    "title": "Not oxygen",
+    "big": "1",
+    "bigSub": "old idea fails",
+    "text": "Scientists still do not fully agree why we yawn. The old idea that it brings in more oxygen has not held up."
+   },
+   {
+    "id": "cool",
+    "img": "kt_yawn__cool",
+    "title": "Cooling theory",
+    "big": "2",
+    "bigSub": "one leading idea",
+    "text": "One leading theory is that yawning helps cool the brain."
+   },
+   {
+    "id": "catch",
+    "img": "kt_yawn__catch",
+    "title": "Contagious",
+    "big": "3",
+    "bigSub": "see, hear, read",
+    "text": "Yawns are contagious. Seeing, hearing, or even reading about one can trigger yours, and it may be linked to empathy."
+   },
+   {
+    "id": "end",
+    "img": "kt_yawn__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "Are you yawning right now?"
+   }
+  ]
  }
 }
