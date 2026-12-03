@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "unsolved_dance__hook": {
+   "prompt": "a medieval cobblestone street in a half-timbered European town at dawn, a lone woman in a long dress dancing seen from behind, no face",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "unsolved_dance__grow": {
+   "prompt": "a crowd of people in medieval clothes dancing in a town square seen from behind, motion blur, dusk, no faces",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "unsolved_dance__died": {
+   "prompt": "worn out red leather shoes lying on cobblestones in a medieval square, soft evening light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "unsolved_dance__shrine": {
+   "prompt": "a wooden cart on a dirt road heading toward a small hilltop chapel at sunset, medieval countryside, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "unsolved_dance__theory": {
+   "prompt": "a quiet grey medieval market square with empty stalls and bare trees, overcast, somber mood, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "unsolved_dance__end": {
+   "prompt": "the gothic cathedral of Strasbourg at dusk with a glowing sky, medieval rooftops, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

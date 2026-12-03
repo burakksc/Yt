@@ -2627,5 +2627,58 @@
     "text": "Are you yawning right now?"
    }
   ]
+ },
+ "unsolved_dance": {
+  "title": "STILL UNSOLVED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "unsolved_dance__hook",
+    "title": "Still Unsolved",
+    "big": "1518",
+    "bigSub": "Strasbourg",
+    "text": "In 1518, a woman began dancing in a Strasbourg street, and could not stop."
+   },
+   {
+    "id": "grow",
+    "img": "unsolved_dance__grow",
+    "title": "It spread",
+    "big": "50–400",
+    "bigSub": "dancers",
+    "text": "Within weeks, between fifty and four hundred people had joined her."
+   },
+   {
+    "id": "died",
+    "img": "unsolved_dance__died",
+    "title": "Exhaustion",
+    "big": "",
+    "bigSub": "",
+    "text": "Some danced for days. Records suggest some may have died of exhaustion."
+   },
+   {
+    "id": "shrine",
+    "img": "unsolved_dance__shrine",
+    "title": "A shrine",
+    "big": "",
+    "bigSub": "",
+    "text": "Officials sent the worst affected to a shrine of Saint Vitus, hoping for a cure."
+   },
+   {
+    "id": "theory",
+    "img": "unsolved_dance__theory",
+    "title": "Theories",
+    "big": "",
+    "bigSub": "",
+    "text": "Historians point to famine, disease and mass stress. But no one has proven the cause."
+   },
+   {
+    "id": "end",
+    "img": "unsolved_dance__end",
+    "title": "Still unsolved",
+    "big": "500+ years",
+    "bigSub": "and no proof",
+    "text": "Five hundred years later, it is still unsolved. What do you think happened?"
+   }
+  ]
  }
 }
