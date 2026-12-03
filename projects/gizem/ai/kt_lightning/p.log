@@ -1,0 +1,98 @@
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+/root/.venvs/sd/lib/python3.13/site-packages/diffusers/configuration_utils.py:281: FutureWarning: It is deprecated to pass a pretrained model name or path to `from_config`.If you were trying to load a model, please use <class 'diffusers.models.unets.unet_2d_condition.UNet2DConditionModel'>.load_config(...) followed by <class 'diffusers.models.unets.unet_2d_condition.UNet2DConditionModel'>.from_config(...) instead. Otherwise, please make sure to pass a configuration dictionary instead. This functionality will be removed in v1.0.0.
+  deprecate("config-passed-as-path", "1.0.0", deprecation_message, standard_warn=False)
+/root/.venvs/sd/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+/root/.venvs/sd/lib/python3.13/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:01<00:08,  1.39s/it]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:   0%|          | 2/517 [00:18<1:18:03,  9.09s/it][A
+Loading weights:   3%|▎         | 16/517 [00:18<07:19,  1.14it/s] [A
+Loading weights:   4%|▎         | 19/517 [00:19<06:04,  1.36it/s][A
+Loading weights:   6%|▌         | 32/517 [00:20<02:39,  3.03it/s][A
+Loading weights:  23%|██▎       | 120/517 [00:21<00:26, 15.24it/s][A
+Loading weights:  26%|██▋       | 136/517 [00:24<00:33, 11.40it/s][A
+Loading weights:  27%|██▋       | 139/517 [00:25<00:35, 10.78it/s][A
+Loading weights:  29%|██▉       | 152/517 [00:27<00:39,  9.34it/s][A
+Loading weights:  32%|███▏      | 168/517 [00:29<00:38,  9.15it/s][A
+Loading weights:  34%|███▍      | 178/517 [00:30<00:36,  9.29it/s][A
+Loading weights:  36%|███▌      | 184/517 [00:32<00:47,  7.06it/s][A
+Loading weights:  36%|███▌      | 186/517 [00:32<00:46,  7.05it/s][A
+Loading weights:  39%|███▊      | 200/517 [00:33<00:32,  9.72it/s][A
+Loading weights:  39%|███▉      | 202/517 [00:33<00:33,  9.37it/s][A
+Loading weights:  40%|███▉      | 205/517 [00:33<00:33,  9.35it/s][A
+Loading weights:  40%|████      | 207/517 [00:34<00:43,  7.12it/s][A
+Loading weights:  42%|████▏     | 216/517 [00:35<00:45,  6.58it/s][A
+Loading weights:  45%|████▍     | 232/517 [00:38<00:42,  6.64it/s][A
+Loading weights:  47%|████▋     | 241/517 [00:38<00:33,  8.17it/s][A
+Loading weights:  48%|████▊     | 248/517 [00:40<00:43,  6.15it/s][A
+Loading weights:  50%|████▉     | 258/517 [00:41<00:29,  8.78it/s][A
+Loading weights:  51%|█████     | 264/517 [00:42<00:33,  7.62it/s][A
+Loading weights:  51%|█████▏    | 266/517 [00:43<00:50,  4.95it/s][A
+Loading weights:  54%|█████▍    | 280/517 [00:44<00:29,  7.95it/s][A
+Loading weights:  55%|█████▍    | 282/517 [00:46<00:42,  5.48it/s][A
+Loading weights:  57%|█████▋    | 296/517 [00:47<00:34,  6.41it/s][A
+Loading weights:  58%|█████▊    | 301/517 [00:48<00:31,  6.76it/s][A
+Loading weights:  58%|█████▊    | 302/517 [00:48<00:32,  6.59it/s][A
+Loading weights:  60%|██████    | 312/517 [00:49<00:24,  8.43it/s][A
+Loading weights:  61%|██████    | 314/517 [00:50<00:37,  5.45it/s][A
+Loading weights:  63%|██████▎   | 328/517 [00:53<00:32,  5.83it/s][A
+Loading weights:  64%|██████▍   | 330/517 [00:54<00:38,  4.81it/s][A
+Loading weights:  67%|██████▋   | 344/517 [00:56<00:30,  5.75it/s][A
+Loading weights:  68%|██████▊   | 354/517 [00:56<00:19,  8.33it/s][A
+Loading weights:  70%|██████▉   | 360/517 [00:57<00:22,  7.09it/s][A
+Loading weights:  70%|███████   | 363/517 [00:58<00:26,  5.85it/s][A
+Loading weights:  73%|███████▎  | 376/517 [01:00<00:21,  6.46it/s][A
+Loading weights:  73%|███████▎  | 378/517 [01:00<00:22,  6.23it/s][A
+Loading weights:  76%|███████▌  | 392/517 [01:02<00:18,  6.84it/s][A
+Loading weights:  76%|███████▌  | 394/517 [01:03<00:21,  5.64it/s][A
+Loading weights:  79%|███████▉  | 408/517 [01:06<00:19,  5.57it/s][A
+Loading weights:  82%|████████▏ | 424/517 [01:07<00:12,  7.26it/s][A
+Loading weights:  85%|████████▌ | 440/517 [01:12<00:15,  4.92it/s][A
+Loading weights:  88%|████████▊ | 456/517 [01:13<00:09,  6.68it/s][A
+Loading weights:  89%|████████▊ | 458/517 [01:14<00:11,  5.34it/s][A
+Loading weights:  90%|█████████ | 466/517 [01:15<00:07,  6.81it/s][A
+Loading weights:  91%|█████████▏| 472/517 [01:17<00:09,  4.94it/s][A
+Loading weights:  92%|█████████▏| 474/517 [01:17<00:08,  5.14it/s][A
+Loading weights:  94%|█████████▍| 488/517 [01:18<00:04,  7.02it/s][A
+Loading weights:  95%|█████████▍| 490/517 [01:19<00:04,  6.37it/s][A
+Loading weights:  96%|█████████▋| 498/517 [01:19<00:02,  8.34it/s][A
+Loading weights:  97%|█████████▋| 504/517 [01:20<00:01,  8.32it/s][ALoading weights: 100%|██████████| 517/517 [01:20<00:00,  6.41it/s]
+Loading pipeline components...:  29%|██▊       | 2/7 [01:24<04:07, 49.59s/it]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights:   1%|          | 2/196 [00:08<13:24,  4.15s/it][A
+Loading weights:  29%|██▊       | 56/196 [00:08<00:15,  9.23it/s][A
+Loading weights:  37%|███▋      | 73/196 [00:08<00:10, 12.19it/s][A
+Loading weights:  69%|██████▉   | 136/196 [00:09<00:02, 27.35it/s][A
+Loading weights:  76%|███████▌  | 148/196 [00:09<00:01, 26.65it/s][A
+Loading weights:  80%|████████  | 157/196 [00:10<00:01, 27.44it/s][A
+Loading weights:  84%|████████▎ | 164/196 [00:11<00:01, 20.96it/s][A
+Loading weights:  86%|████████▌ | 169/196 [00:11<00:01, 21.90it/s][A
+Loading weights:  90%|█████████ | 177/196 [00:11<00:00, 21.85it/s][A
+Loading weights:  94%|█████████▍| 184/196 [00:12<00:00, 19.74it/s][ALoading weights: 100%|██████████| 196/196 [00:12<00:00, 16.27it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [01:38<02:13, 33.43s/it]Loading pipeline components...:  71%|███████▏  | 5/7 [01:39<00:29, 14.62s/it]Loading pipeline components...:  86%|████████▌ | 6/7 [01:39<00:10, 10.44s/it]Loading pipeline components...: 100%|██████████| 7/7 [01:59<00:00, 13.27s/it]Loading pipeline components...: 100%|██████████| 7/7 [01:59<00:00, 17.08s/it]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:24<01:14, 24.79s/it] 50%|█████     | 2/4 [00:40<00:39, 19.55s/it] 75%|███████▌  | 3/4 [00:56<00:17, 17.71s/it]100%|██████████| 4/4 [01:09<00:00, 16.01s/it]100%|██████████| 4/4 [01:09<00:00, 17.40s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__hook_s1.png 99
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:24,  8.05s/it] 50%|█████     | 2/4 [00:16<00:16,  8.04s/it] 75%|███████▌  | 3/4 [00:26<00:09,  9.00s/it]100%|██████████| 4/4 [00:35<00:00,  9.15s/it]100%|██████████| 4/4 [00:35<00:00,  8.90s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__hook_s2.png 56
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:09<00:28,  9.57s/it] 50%|█████     | 2/4 [00:21<00:21, 10.68s/it] 75%|███████▌  | 3/4 [00:32<00:11, 11.12s/it]100%|██████████| 4/4 [00:45<00:00, 11.60s/it]100%|██████████| 4/4 [00:45<00:00, 11.25s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__count_s1.png 68
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:12<00:36, 12.32s/it] 50%|█████     | 2/4 [00:25<00:25, 12.66s/it] 75%|███████▌  | 3/4 [00:38<00:13, 13.13s/it]100%|██████████| 4/4 [00:51<00:00, 12.88s/it]100%|██████████| 4/4 [00:51<00:00, 12.85s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__count_s2.png 76
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:11<00:35, 11.82s/it] 50%|█████     | 2/4 [00:25<00:25, 12.88s/it] 75%|███████▌  | 3/4 [00:40<00:13, 13.91s/it]100%|██████████| 4/4 [00:53<00:00, 13.42s/it]100%|██████████| 4/4 [00:53<00:00, 13.31s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__divide_s1.png 91
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:28<01:26, 28.76s/it] 50%|█████     | 2/4 [00:42<00:39, 19.80s/it] 75%|███████▌  | 3/4 [00:55<00:16, 16.72s/it]100%|██████████| 4/4 [01:02<00:00, 13.08s/it]100%|██████████| 4/4 [01:02<00:00, 15.71s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__divide_s2.png 84
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:23,  7.68s/it] 50%|█████     | 2/4 [00:15<00:14,  7.47s/it] 75%|███████▌  | 3/4 [00:22<00:07,  7.48s/it]100%|██████████| 4/4 [00:30<00:00,  7.69s/it]100%|██████████| 4/4 [00:30<00:00,  7.62s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__rule_s1.png 52
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:26,  8.68s/it] 50%|█████     | 2/4 [00:18<00:18,  9.36s/it] 75%|███████▌  | 3/4 [00:26<00:08,  8.69s/it]100%|██████████| 4/4 [00:35<00:00,  8.98s/it]100%|██████████| 4/4 [00:35<00:00,  8.96s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__rule_s2.png 60
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:24,  8.19s/it] 50%|█████     | 2/4 [00:16<00:16,  8.29s/it] 75%|███████▌  | 3/4 [00:24<00:08,  8.33s/it]100%|██████████| 4/4 [00:33<00:00,  8.25s/it]100%|██████████| 4/4 [00:33<00:00,  8.26s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__end_s1.png 55
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:25,  8.56s/it] 50%|█████     | 2/4 [00:17<00:17,  8.67s/it] 75%|███████▌  | 3/4 [00:25<00:08,  8.66s/it]100%|██████████| 4/4 [00:34<00:00,  8.47s/it]100%|██████████| 4/4 [00:34<00:00,  8.53s/it]
+saved projects/gizem/ai/kt_lightning/imgs/kt_lightning__end_s2.png 57
+ALLDONE
