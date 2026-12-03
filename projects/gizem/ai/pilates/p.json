@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "pilates__hook": {
+   "prompt": "barbed wire fence and wooden barracks of an old World War One internment camp on a grey misty island, moody light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "pilates__boy": {
+   "prompt": "vintage early 1900s gymnasium with wooden apparatus and rings, soft window light, silhouette of a lean athlete seen from behind",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "pilates__camp": {
+   "prompt": "rows of simple wooden barracks behind barbed wire on the Isle of Man coast, overcast, 1915, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "pilates__springs": {
+   "prompt": "an old iron hospital bed with exposed metal springs and rope in a bare room, dramatic window light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "pilates__ny": {
+   "prompt": "a 1930s New York exercise studio with wooden spring-loaded apparatus, large windows, warm morning light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "pilates__end": {
+   "prompt": "a bright modern pilates studio at sunrise with rows of reformer machines, calm mood, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

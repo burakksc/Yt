@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "xmastree__hook": {
+   "prompt": "a decorated Christmas tree glowing in a cozy living room at night, warm lights, snow outside the window, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "xmastree__evergreen": {
+   "prompt": "snow-covered evergreen forest in deep winter with soft golden light, spruce trees standing green among snow, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "xmastree__paradise": {
+   "prompt": "a medieval German hall interior with a small fir tree decorated with red apples and wafers, candlelight, stone walls, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "xmastree__german": {
+   "prompt": "a 16th century German home interior with a decorated fir tree on a wooden table, family silhouettes seen from behind, candle glow",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "xmastree__queen": {
+   "prompt": "a Victorian parlour with a richly decorated Christmas tree with candles and ornaments, elegant family silhouettes seen from behind, warm light",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "xmastree__end": {
+   "prompt": "close-up of glowing warm Christmas lights on evergreen branches in a dark snowy winter night, bokeh, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

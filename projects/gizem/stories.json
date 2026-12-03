@@ -2341,5 +2341,111 @@
     "text": "A testing accident became one of the biggest franchises in entertainment. Which one was your first?"
    }
   ]
+ },
+ "pilates": {
+  "title": "WHO INVENTED PILATES?",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "pilates__hook",
+    "title": "A prison camp idea",
+    "big": "",
+    "bigSub": "",
+    "text": "Pilates was shaped by a man locked in a World War One prison camp."
+   },
+   {
+    "id": "boy",
+    "img": "pilates__boy",
+    "title": "Joseph Pilates",
+    "big": "1883",
+    "bigSub": "Germany",
+    "text": "Joseph Pilates was a sickly boy in Germany, so he trained his body until it was strong."
+   },
+   {
+    "id": "camp",
+    "img": "pilates__camp",
+    "title": "Interned",
+    "big": "1914",
+    "bigSub": "Isle of Man",
+    "text": "In England, the war made him an enemy alien, and he was interned in camps."
+   },
+   {
+    "id": "springs",
+    "img": "pilates__springs",
+    "title": "Bed springs",
+    "big": "",
+    "bigSub": "",
+    "text": "There, he taught fellow prisoners, and reportedly rigged bed springs into early exercise equipment."
+   },
+   {
+    "id": "ny",
+    "img": "pilates__ny",
+    "title": "New York",
+    "big": "1926",
+    "bigSub": "his own studio",
+    "text": "In 1926 he opened a studio in New York and called his method Contrology."
+   },
+   {
+    "id": "end",
+    "img": "pilates__end",
+    "title": "Still going today",
+    "big": "",
+    "bigSub": "",
+    "text": "Today millions practice it, under its inventor's name. Would you train in a prison camp?"
+   }
+  ]
+ },
+ "xmastree": {
+  "title": "WHY A CHRISTMAS TREE?",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "xmastree__hook",
+    "title": "Why a tree?",
+    "big": "",
+    "bigSub": "",
+    "text": "Why do we bring a tree into our home every December?"
+   },
+   {
+    "id": "evergreen",
+    "img": "xmastree__evergreen",
+    "title": "Evergreen",
+    "big": "",
+    "bigSub": "",
+    "text": "Long before Christmas, many cultures saw evergreens as a sign of life surviving the winter."
+   },
+   {
+    "id": "paradise",
+    "img": "xmastree__paradise",
+    "title": "Paradise trees",
+    "big": "",
+    "bigSub": "",
+    "text": "In medieval Germany, decorated paradise trees appeared in Christian plays."
+   },
+   {
+    "id": "german",
+    "img": "xmastree__german",
+    "title": "German homes",
+    "big": "1500s",
+    "bigSub": "a home tradition",
+    "text": "By the 1500s, the tree had become a Christmas custom in German homes."
+   },
+   {
+    "id": "queen",
+    "img": "xmastree__queen",
+    "title": "A royal photo",
+    "big": "1840s",
+    "bigSub": "Victoria and Albert",
+    "text": "In the 1840s, a famous image of Queen Victoria and Prince Albert around a tree made it fashionable."
+   },
+   {
+    "id": "end",
+    "img": "xmastree__end",
+    "title": "Light in winter",
+    "big": "",
+    "bigSub": "",
+    "text": "Today it still means light and life in the darkest part of the year. What does your tree mean to you?"
+   }
+  ]
  }
 }
