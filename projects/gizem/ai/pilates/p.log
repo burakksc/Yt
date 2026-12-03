@@ -1,0 +1,47 @@
+[transformers] `CLIPImageProcessor` requires torchvision (not installed); falling back to `CLIPImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `CLIPImageProcessorPil` directly to silence this warning.
+[transformers] `SiglipImageProcessor` requires torchvision (not installed); falling back to `SiglipImageProcessorPil` for backward compatibility. Install torchvision to use the default backend, or import `SiglipImageProcessorPil` directly to silence this warning.
+/root/.venvs/sd/lib/python3.13/site-packages/diffusers/configuration_utils.py:281: FutureWarning: It is deprecated to pass a pretrained model name or path to `from_config`.If you were trying to load a model, please use <class 'diffusers.models.unets.unet_2d_condition.UNet2DConditionModel'>.load_config(...) followed by <class 'diffusers.models.unets.unet_2d_condition.UNet2DConditionModel'>.from_config(...) instead. Otherwise, please make sure to pass a configuration dictionary instead. This functionality will be removed in v1.0.0.
+  deprecate("config-passed-as-path", "1.0.0", deprecation_message, standard_warn=False)
+/root/.venvs/sd/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
+  warnings.warn(
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+/root/.venvs/sd/lib/python3.13/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  5.43it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights:  78%|███████▊  | 152/196 [00:00<00:00, 1501.74it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 1584.02it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [00:00<00:00,  7.50it/s]Loading pipeline components...:  71%|███████▏  | 5/7 [00:00<00:00, 10.96it/s]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:  14%|█▍        | 72/517 [00:00<00:00, 682.60it/s][A
+Loading weights:  31%|███▏      | 162/517 [00:00<00:00, 771.64it/s][A
+Loading weights:  46%|████▋     | 240/517 [00:00<00:00, 757.15it/s][A
+Loading weights:  61%|██████    | 316/517 [00:00<00:00, 743.52it/s][A
+Loading weights:  76%|███████▌  | 392/517 [00:00<00:00, 745.72it/s][A
+Loading weights:  91%|█████████▏| 472/517 [00:00<00:00, 733.51it/s][ALoading weights: 100%|██████████| 517/517 [00:00<00:00, 770.88it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  4.45it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.26it/s]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:26,  8.72s/it] 50%|█████     | 2/4 [00:15<00:15,  7.79s/it] 75%|███████▌  | 3/4 [00:22<00:07,  7.38s/it]100%|██████████| 4/4 [00:29<00:00,  7.13s/it]100%|██████████| 4/4 [00:29<00:00,  7.37s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__hook_s1.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:19,  6.66s/it] 50%|█████     | 2/4 [00:13<00:13,  6.64s/it] 75%|███████▌  | 3/4 [00:19<00:06,  6.60s/it]100%|██████████| 4/4 [00:26<00:00,  6.71s/it]100%|██████████| 4/4 [00:26<00:00,  6.68s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__hook_s2.png 44
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:19,  6.63s/it] 50%|█████     | 2/4 [00:13<00:13,  6.70s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.77s/it]100%|██████████| 4/4 [00:26<00:00,  6.76s/it]100%|██████████| 4/4 [00:26<00:00,  6.74s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__boy_s1.png 44
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.76s/it] 50%|█████     | 2/4 [00:13<00:13,  6.83s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.81s/it]100%|██████████| 4/4 [00:27<00:00,  6.78s/it]100%|██████████| 4/4 [00:27<00:00,  6.79s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__boy_s2.png 45
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.75s/it] 50%|█████     | 2/4 [00:13<00:13,  6.89s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.95s/it]100%|██████████| 4/4 [00:27<00:00,  6.98s/it]100%|██████████| 4/4 [00:27<00:00,  6.95s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__camp_s1.png 46
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.76s/it] 50%|█████     | 2/4 [00:13<00:13,  6.83s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.90s/it]100%|██████████| 4/4 [00:27<00:00,  6.96s/it]100%|██████████| 4/4 [00:27<00:00,  6.92s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__camp_s2.png 45
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.99s/it] 50%|█████     | 2/4 [00:13<00:13,  6.99s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.94s/it]100%|██████████| 4/4 [00:27<00:00,  6.87s/it]100%|██████████| 4/4 [00:27<00:00,  6.90s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__springs_s1.png 46
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.75s/it] 50%|█████     | 2/4 [00:13<00:13,  6.92s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.98s/it]100%|██████████| 4/4 [00:27<00:00,  7.02s/it]100%|██████████| 4/4 [00:27<00:00,  6.98s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__springs_s2.png 46
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:21,  7.28s/it] 50%|█████     | 2/4 [00:14<00:14,  7.11s/it] 75%|███████▌  | 3/4 [00:21<00:07,  7.01s/it]100%|██████████| 4/4 [00:27<00:00,  6.86s/it]100%|██████████| 4/4 [00:27<00:00,  6.95s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__ny_s1.png 45
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:21,  7.06s/it] 50%|█████     | 2/4 [00:13<00:13,  6.94s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.95s/it]100%|██████████| 4/4 [00:29<00:00,  7.49s/it]100%|██████████| 4/4 [00:29<00:00,  7.30s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__ny_s2.png 48
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:22,  7.36s/it] 50%|█████     | 2/4 [00:14<00:14,  7.12s/it] 75%|███████▌  | 3/4 [00:21<00:07,  7.17s/it]100%|██████████| 4/4 [00:28<00:00,  7.26s/it]100%|██████████| 4/4 [00:28<00:00,  7.23s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__end_s1.png 48
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.86s/it] 50%|█████     | 2/4 [00:13<00:13,  6.71s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.83s/it]100%|██████████| 4/4 [00:27<00:00,  6.91s/it]100%|██████████| 4/4 [00:27<00:00,  6.87s/it]
+saved projects/gizem/ai/pilates/imgs/pilates__end_s2.png 45
+ALLDONE

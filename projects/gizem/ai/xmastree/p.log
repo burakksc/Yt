@@ -5,4 +5,42 @@
 /root/.venvs/sd/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
   warnings.warn(
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-scripts/queue/heavy.sh: line 18:  5175 Killed                  "$@"
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+/root/.venvs/sd/lib/python3.13/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:00,  6.04it/s]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:  17%|█▋        | 90/517 [00:00<00:00, 876.75it/s][A
+Loading weights:  36%|███▌      | 184/517 [00:00<00:00, 863.69it/s][A
+Loading weights:  54%|█████▍    | 280/517 [00:00<00:00, 860.31it/s][A
+Loading weights:  72%|███████▏  | 370/517 [00:00<00:00, 868.91it/s][A
+Loading weights:  89%|████████▊ | 458/517 [00:00<00:00, 872.21it/s][ALoading weights: 100%|██████████| 517/517 [00:00<00:00, 884.64it/s]
+Loading pipeline components...:  71%|███████▏  | 5/7 [00:01<00:00,  4.69it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights:  91%|█████████▏| 179/196 [00:00<00:00, 1765.62it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 1806.32it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.65it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:01<00:00,  5.44it/s]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:26,  8.71s/it] 50%|█████     | 2/4 [00:15<00:15,  7.53s/it] 75%|███████▌  | 3/4 [00:22<00:07,  7.25s/it]100%|██████████| 4/4 [00:29<00:00,  7.09s/it]100%|██████████| 4/4 [00:29<00:00,  7.29s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__hook_s1.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:21,  7.02s/it] 50%|█████     | 2/4 [00:14<00:14,  7.10s/it] 75%|███████▌  | 3/4 [00:21<00:07,  7.25s/it]100%|██████████| 4/4 [00:28<00:00,  7.28s/it]100%|██████████| 4/4 [00:28<00:00,  7.23s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__hook_s2.png 48
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:22,  7.40s/it] 50%|█████     | 2/4 [00:15<00:15,  7.56s/it] 75%|███████▌  | 3/4 [00:22<00:07,  7.39s/it]100%|██████████| 4/4 [00:29<00:00,  7.20s/it]100%|██████████| 4/4 [00:29<00:00,  7.29s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__evergreen_s1.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.84s/it] 50%|█████     | 2/4 [00:13<00:13,  6.98s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.97s/it]100%|██████████| 4/4 [00:27<00:00,  7.02s/it]100%|██████████| 4/4 [00:27<00:00,  6.99s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__evergreen_s2.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:21,  7.23s/it] 50%|█████     | 2/4 [00:14<00:14,  7.05s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.92s/it]100%|██████████| 4/4 [00:28<00:00,  7.12s/it]100%|██████████| 4/4 [00:28<00:00,  7.09s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__paradise_s1.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:23,  7.79s/it] 50%|█████     | 2/4 [00:14<00:14,  7.34s/it] 75%|███████▌  | 3/4 [00:21<00:07,  7.22s/it]100%|██████████| 4/4 [00:28<00:00,  7.05s/it]100%|██████████| 4/4 [00:28<00:00,  7.17s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__paradise_s2.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:21,  7.04s/it] 50%|█████     | 2/4 [00:14<00:14,  7.05s/it] 75%|███████▌  | 3/4 [00:21<00:07,  7.09s/it]100%|██████████| 4/4 [00:28<00:00,  6.98s/it]100%|██████████| 4/4 [00:28<00:00,  7.01s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__german_s1.png 46
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.94s/it] 50%|█████     | 2/4 [00:13<00:13,  6.92s/it] 75%|███████▌  | 3/4 [00:20<00:07,  7.01s/it]100%|██████████| 4/4 [00:27<00:00,  7.01s/it]100%|██████████| 4/4 [00:27<00:00,  7.00s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__german_s2.png 46
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.90s/it] 50%|█████     | 2/4 [00:13<00:13,  6.86s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.87s/it]100%|██████████| 4/4 [00:27<00:00,  6.81s/it]100%|██████████| 4/4 [00:27<00:00,  6.83s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__queen_s1.png 45
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:23,  7.81s/it] 50%|█████     | 2/4 [00:14<00:14,  7.23s/it] 75%|███████▌  | 3/4 [00:21<00:07,  7.04s/it]100%|██████████| 4/4 [00:28<00:00,  7.04s/it]100%|██████████| 4/4 [00:28<00:00,  7.12s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__queen_s2.png 47
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.99s/it] 50%|█████     | 2/4 [00:13<00:13,  6.83s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.88s/it]100%|██████████| 4/4 [00:27<00:00,  6.90s/it]100%|██████████| 4/4 [00:27<00:00,  6.90s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__end_s1.png 46
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:06<00:20,  6.81s/it] 50%|█████     | 2/4 [00:13<00:13,  6.98s/it] 75%|███████▌  | 3/4 [00:20<00:06,  6.96s/it]100%|██████████| 4/4 [00:27<00:00,  7.02s/it]100%|██████████| 4/4 [00:27<00:00,  6.99s/it]
+saved projects/gizem/ai/xmastree/imgs/xmastree__end_s2.png 46
+ALLDONE

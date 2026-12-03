@@ -2616,6 +2616,338 @@ export const STORIES: Record<string, MyStory> = {
    "gta__five": "AI-generated image",
    "gta__end": "AI-generated image"
   }
+ },
+ "pilates": {
+  "title": "WHO INVENTED PILATES?",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "pilates__hook",
+    "title": "A prison camp idea",
+    "big": "",
+    "bigSub": "",
+    "text": "Pilates was shaped by a man locked in a World War One prison camp.",
+    "vsec": 5.35,
+    "sec": 6.1
+   },
+   {
+    "id": "boy",
+    "img": "pilates__boy",
+    "title": "Joseph Pilates",
+    "big": "1883",
+    "bigSub": "Germany",
+    "text": "Joseph Pilates was a sickly boy in Germany, so he trained his body until it was strong.",
+    "vsec": 7.05,
+    "sec": 7.8
+   },
+   {
+    "id": "camp",
+    "img": "pilates__camp",
+    "title": "Interned",
+    "big": "1914",
+    "bigSub": "Isle of Man",
+    "text": "In England, the war made him an enemy alien, and he was interned in camps.",
+    "vsec": 6.05,
+    "sec": 6.8
+   },
+   {
+    "id": "springs",
+    "img": "pilates__springs",
+    "title": "Bed springs",
+    "big": "",
+    "bigSub": "",
+    "text": "There, he taught fellow prisoners, and reportedly rigged bed springs into early exercise equipment.",
+    "vsec": 7.8,
+    "sec": 8.55
+   },
+   {
+    "id": "ny",
+    "img": "pilates__ny",
+    "title": "New York",
+    "big": "1926",
+    "bigSub": "his own studio",
+    "text": "In 1926 he opened a studio in New York and called his method Contrology.",
+    "vsec": 6.83,
+    "sec": 7.58
+   },
+   {
+    "id": "end",
+    "img": "pilates__end",
+    "title": "Still going today",
+    "big": "",
+    "bigSub": "",
+    "text": "Today millions practice it, under its inventor's name. Would you train in a prison camp?",
+    "vsec": 6.55,
+    "sec": 7.3
+   }
+  ],
+  "credits": {
+   "pilates__hook": "AI-generated image",
+   "pilates__boy": "AI-generated image",
+   "pilates__camp": "AI-generated image",
+   "pilates__springs": "AI-generated image",
+   "pilates__ny": "AI-generated image",
+   "pilates__end": "AI-generated image"
+  }
+ },
+ "xmastree": {
+  "title": "WHY A CHRISTMAS TREE?",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "xmastree__hook",
+    "title": "Why a tree?",
+    "big": "",
+    "bigSub": "",
+    "text": "Why do we bring a tree into our home every December?",
+    "vsec": 4.38,
+    "sec": 5.12
+   },
+   {
+    "id": "evergreen",
+    "img": "xmastree__evergreen",
+    "title": "Evergreen",
+    "big": "",
+    "bigSub": "",
+    "text": "Long before Christmas, many cultures saw evergreens as a sign of life surviving the winter.",
+    "vsec": 7.45,
+    "sec": 8.2
+   },
+   {
+    "id": "paradise",
+    "img": "xmastree__paradise",
+    "title": "Paradise trees",
+    "big": "",
+    "bigSub": "",
+    "text": "In medieval Germany, decorated paradise trees appeared in Christian plays.",
+    "vsec": 6.03,
+    "sec": 6.78
+   },
+   {
+    "id": "german",
+    "img": "xmastree__german",
+    "title": "German homes",
+    "big": "1500s",
+    "bigSub": "a home tradition",
+    "text": "By the 1500s, the tree had become a Christmas custom in German homes.",
+    "vsec": 6.05,
+    "sec": 6.8
+   },
+   {
+    "id": "queen",
+    "img": "xmastree__queen",
+    "title": "A royal photo",
+    "big": "1840s",
+    "bigSub": "Victoria and Albert",
+    "text": "In the 1840s, a famous image of Queen Victoria and Prince Albert around a tree made it fashionable.",
+    "vsec": 8.43,
+    "sec": 9.18
+   },
+   {
+    "id": "end",
+    "img": "xmastree__end",
+    "title": "Light in winter",
+    "big": "",
+    "bigSub": "",
+    "text": "Today it still means light and life in the darkest part of the year. What does your tree mean to you?",
+    "vsec": 6.72,
+    "sec": 7.47
+   }
+  ],
+  "credits": {
+   "xmastree__hook": "AI-generated image",
+   "xmastree__evergreen": "AI-generated image",
+   "xmastree__paradise": "AI-generated image",
+   "xmastree__german": "AI-generated image",
+   "xmastree__queen": "AI-generated image",
+   "xmastree__end": "AI-generated image"
+  }
+ },
+ "kt_lightning": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_lightning__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "How far away is that lightning?",
+    "vsec": 4.83,
+    "sec": 5.58
+   },
+   {
+    "id": "count",
+    "img": "kt_lightning__count",
+    "title": "Count",
+    "big": "1",
+    "bigSub": "flash to thunder",
+    "text": "Count the seconds between the flash and the thunder.",
+    "vsec": 3.77,
+    "sec": 4.53
+   },
+   {
+    "id": "divide",
+    "img": "kt_lightning__divide",
+    "title": "Divide",
+    "big": "2",
+    "bigSub": "by 3 for km",
+    "text": "Divide by three to get kilometres, or by five for miles.",
+    "vsec": 4.95,
+    "sec": 5.7
+   },
+   {
+    "id": "rule",
+    "img": "kt_lightning__rule",
+    "title": "The 30 rule",
+    "big": "3",
+    "bigSub": "go indoors",
+    "text": "If the gap is thirty seconds or less, go indoors, and wait thirty minutes after the last thunder.",
+    "vsec": 7.47,
+    "sec": 8.22
+   },
+   {
+    "id": "end",
+    "img": "kt_lightning__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "And never shelter under a tree.",
+    "vsec": 2.95,
+    "sec": 3.7
+   }
+  ],
+  "credits": {
+   "kt_lightning__hook": "AI-generated image",
+   "kt_lightning__count": "AI-generated image",
+   "kt_lightning__divide": "AI-generated image",
+   "kt_lightning__rule": "AI-generated image",
+   "kt_lightning__end": "AI-generated image"
+  }
+ },
+ "kt_honey": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_honey__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "Why does honey never go bad?",
+    "vsec": 4.72,
+    "sec": 5.47
+   },
+   {
+    "id": "water",
+    "img": "kt_honey__water",
+    "title": "Almost no water",
+    "big": "1",
+    "bigSub": "bacteria can't grow",
+    "text": "Honey has very little water, so bacteria cannot grow in it.",
+    "vsec": 4.97,
+    "sec": 5.72
+   },
+   {
+    "id": "acid",
+    "img": "kt_honey__acid",
+    "title": "Acidic",
+    "big": "2",
+    "bigSub": "plus bee enzymes",
+    "text": "It is also acidic, and bees add an enzyme that makes a little hydrogen peroxide.",
+    "vsec": 6.8,
+    "sec": 7.55
+   },
+   {
+    "id": "tomb",
+    "img": "kt_honey__tomb",
+    "title": "Ancient proof",
+    "big": "3",
+    "bigSub": "Egyptian tombs",
+    "text": "Sealed honey has been found in ancient Egyptian tombs, still preserved.",
+    "vsec": 5.65,
+    "sec": 6.4
+   },
+   {
+    "id": "end",
+    "img": "kt_honey__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "If it turns solid, that is just crystals. Warm it gently and it is fine.",
+    "vsec": 5.72,
+    "sec": 6.47
+   }
+  ],
+  "credits": {
+   "kt_honey__hook": "AI-generated image",
+   "kt_honey__water": "AI-generated image",
+   "kt_honey__acid": "AI-generated image",
+   "kt_honey__tomb": "AI-generated image",
+   "kt_honey__end": "AI-generated image"
+  }
+ },
+ "kt_yawn": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_yawn__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "Why can't we stop yawning when someone else yawns?",
+    "vsec": 5.97,
+    "sec": 6.72
+   },
+   {
+    "id": "oxy",
+    "img": "kt_yawn__oxy",
+    "title": "Not oxygen",
+    "big": "1",
+    "bigSub": "old idea fails",
+    "text": "Scientists still do not fully agree why we yawn. The old idea that it brings in more oxygen has not held up.",
+    "vsec": 8.5,
+    "sec": 9.25
+   },
+   {
+    "id": "cool",
+    "img": "kt_yawn__cool",
+    "title": "Cooling theory",
+    "big": "2",
+    "bigSub": "one leading idea",
+    "text": "One leading theory is that yawning helps cool the brain.",
+    "vsec": 4.25,
+    "sec": 5.0
+   },
+   {
+    "id": "catch",
+    "img": "kt_yawn__catch",
+    "title": "Contagious",
+    "big": "3",
+    "bigSub": "see, hear, read",
+    "text": "Yawns are contagious. Seeing, hearing, or even reading about one can trigger yours, and it may be linked to empathy.",
+    "vsec": 8.9,
+    "sec": 9.65
+   },
+   {
+    "id": "end",
+    "img": "kt_yawn__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "Are you yawning right now?",
+    "vsec": 2.38,
+    "sec": 3.12
+   }
+  ],
+  "credits": {
+   "kt_yawn__hook": "AI-generated image",
+   "kt_yawn__oxy": "AI-generated image",
+   "kt_yawn__cool": "AI-generated image",
+   "kt_yawn__catch": "AI-generated image",
+   "kt_yawn__end": "AI-generated image"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
