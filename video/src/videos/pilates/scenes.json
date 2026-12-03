@@ -4,14 +4,14 @@
     "image": "Cinematic photograph, vertical. A First World War civilian internment camp on a windswept island in 1916: long rows of wooden huts, barbed wire fences, muddy paths, grey sky, men in long wool coats and flat caps walking. Misty, moody, desaturated, 35mm film grain, documentary realism, no text.",
     "motion": "Slow cinematic drone push-in over the camp, mist drifting, men walking slowly along the muddy path, flags and smoke moving in the wind.",
     "narration": "One of the world's most popular workouts was born in a prison camp.",
-    "voiceSec": 3.24
+    "voiceSec": 3.92
   },
   {
     "id": "s2-boy",
     "image": "Cinematic photograph, vertical. 1890s Germany: a thin, pale sickly boy of about 9 in a wool shirt and suspenders sits on the steps of a brick house, wrapped in a blanket, breathing with difficulty, looking at older boys playing in a cobblestone street. Soft overcast light, sepia-warm tones, period accurate, 35mm film, no text.",
     "motion": "The boy breathes heavily and pulls the blanket closer, then looks up with determination; children run in the background; gentle slow push-in.",
     "narration": "Its inventor, Joseph, was a sickly child, with asthma, rickets and rheumatic fever.",
-    "voiceSec": 5.36
+    "voiceSec": 5.56
   },
   {
     "id": "s3-train",
@@ -45,7 +45,7 @@
     "id": "s7-today",
     "image": "Cinematic photograph, vertical. A bright modern Pilates studio at sunset: rows of reformer machines with people in sportswear exercising in sync, large windows with golden light, plants, calm atmosphere, shallow depth of field, high detail, no text, no logos.",
     "motion": "People glide on the reformers in sync, golden light flares through the windows, camera slowly pulls back to reveal the whole studio.",
-    "narration": "He called it Contrology. The world calls it Pih-lah-tees.",
-    "voiceSec": 3.4
+    "narration": "He called it Contrology. Today, the whole world knows it by his name.",
+    "voiceSec": 3.42
   }
 ]
