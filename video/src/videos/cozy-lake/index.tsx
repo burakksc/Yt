@@ -33,6 +33,11 @@ const LIGHTS = [
   [1118, 152], [1185, 222], [1207, 121], [1311, 213],
 ];
 
+const WATER_Y0 = 368;
+const WATER_Y1 = 470;
+const WATER_STEP = 2;
+const WATER_ROWS = Array.from({ length: Math.ceil((WATER_Y1 - WATER_Y0) / WATER_STEP) }, (_, i) => WATER_Y0 + i * WATER_STEP);
+
 const SRC = staticFile("cozy-lake/B_nofire.png");
 
 // Real bonfire footage (Mixkit free licence) screen-blended over the pit; the baked flame is removed from the still.
@@ -237,23 +242,55 @@ export const CozyLakeB: React.FC = () => {
       >
         <Img src={SRC} style={{ position: "absolute", left: 0, top: 0, width: W, height: H }} />
 
-        {/* lake shimmer */}
+        {/* lake: perspective wave strips travelling toward the viewer (integer cycles per loop) */}
         <div
           style={{
-            position: "absolute", left: 220, top: 372, width: 700, height: 128,
-            backgroundImage: `url(${SRC})`, backgroundSize: `${W}px ${H}px`, backgroundPosition: `-220px -372px`,
-            filter: "url(#ripple)",
-            WebkitMaskImage: "linear-gradient(to bottom, transparent, black 18%, black 80%, transparent)",
-            maskImage: "linear-gradient(to bottom, transparent, black 18%, black 80%, transparent)",
+            position: "absolute", left: 0, top: 0, width: W, height: H,
+            WebkitMaskImage: `url(${staticFile("cozy-lake/water_mask.png")})`,
+            maskImage: `url(${staticFile("cozy-lake/water_mask.png")})`,
+            WebkitMaskSize: `${W}px ${H}px`, maskSize: `${W}px ${H}px`,
           }}
-        />
-        {/* sunset sparkles on the water */}
-        {Array.from({ length: 22 }).map((_, i) => {
-          const x = 420 + rnd(i, 1) * 360;
-          const y = 380 + rnd(i, 2) * 100;
-          const o = Math.max(0, Math.sin((TAU * (3 + (i % 4)) * f) / LAKE_FRAMES + i * 1.7)) ** 6 * 0.7;
+        >
+          {WATER_ROWS.map((y, i) => {
+            const u = (y - WATER_Y0) / (WATER_Y1 - WATER_Y0);
+            const th = TAU * (4.5 * Math.pow(u, 0.55)) - (TAU * 5 * f) / LAKE_FRAMES;
+            const th2 = TAU * (9 * Math.pow(u, 0.6) + 0.3) - (TAU * 8 * f) / LAKE_FRAMES;
+            const amp = 0.5 + 3.4 * u;
+            const dx = amp * (Math.sin(th) + 0.45 * Math.sin(th2 + 1.3));
+            const dy = 0.7 * u * Math.cos(th);
+            const br = 1 + (0.04 + 0.1 * u) * Math.sin(th + 0.8) + 0.03 * Math.sin(th2);
+            return (
+              <div
+                key={i}
+                style={{
+                  position: "absolute", left: 0, top: y, width: W, height: WATER_STEP + 0.6,
+                  backgroundImage: `url(${staticFile("cozy-lake/water_plate.png")})`,
+                  backgroundSize: `${W}px ${H}px`, backgroundRepeat: "no-repeat",
+                  backgroundPosition: `${-dx}px ${-(y + dy)}px`,
+                  filter: `brightness(${br})`,
+                }}
+              />
+            );
+          })}
+        </div>
+        {/* sunset glints riding the wave crests */}
+        {WATER_ROWS.map((y, i) => {
+          if (y > 428 || i % 2) return null;
+          const u = (y - WATER_Y0) / (WATER_Y1 - WATER_Y0);
+          const th = TAU * (4.5 * Math.pow(u, 0.55)) - (TAU * 5 * f) / LAKE_FRAMES;
+          const sv = Math.sin(th);
+          if (sv < 0.55) return null;
+          const wob = Math.sin(TAU * (2 + (i % 3)) * f / LAKE_FRAMES + i);
           return (
-            <div key={i} style={{ position: "absolute", left: x, top: y, width: 14 + rnd(i, 4) * 22, height: 1.6, background: "#ffe6c0", opacity: o, filter: "blur(0.6px)" }} />
+            <div
+              key={i}
+              style={{
+                position: "absolute", left: 330 + rnd(i, 1) * 190 + 6 * wob, top: y,
+                width: 16 + rnd(i, 4) * 46, height: 1.3 + u * 1.2,
+                background: "linear-gradient(90deg, transparent, #ffd9a8, transparent)",
+                opacity: (sv - 0.55) * 1.4 * (0.5 + 0.5 * rnd(i, 2)), filter: "blur(0.7px)",
+              }}
+            />
           );
         })}
 
