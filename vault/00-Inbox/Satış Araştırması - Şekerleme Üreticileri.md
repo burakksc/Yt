@@ -12,6 +12,7 @@ Yeni firmalar Firmalar'ın sonuna eklenir (Claude Docs connector, workbook engin
 - Kilit kişiler de istenir (2026-12-04): direktör, ihracat, satın alma, teknik/bakım.
 - **Tabloyu her bulguda güncelle ve yan panelde aç** (Artifact open); kullanıcı oradan kopyalıyor — 2026-12-04.
 - Yanıtlar Türkçe.
+- **Görünen tablo (2026-12-04): SADECE Firma · E-posta · Kilit kişi** (LinkedIn için isim). Sayfa adı "Firma ve E-posta" (FILTER: Firmalar A, B, J). "Firmalar" (ayrıntılar) ve "Bakılan kaynaklar" GİZLİ — veri kaynağı, silinmez.
 - **Odak (2026-12-04): çikolata, şeker ve şekerleme ÜRETİCİLERİ.** Pastane/pasta-tatlı ağırlıklılar e-posta listesine girmez (Firmalar notunda kalır). Kullanıcıya lazım olan: firma adı + e-posta. "Ülke ve E-posta" sayfası artık A Ülke · B Firma · C E-posta (FILTER).
 - **Kaynaklar kullanıcıyı ilgilendirmiyor (2026-12-04):** "Bakılan kaynaklar" sayfası gizlendi; kaynak takibi bu notta / gizli sayfada. Kullanıcıya sadece sonuç (firma, e-posta, kilit kişi) göster, kaynak listesi verme.
 
