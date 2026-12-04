@@ -52,3 +52,10 @@ Bkz: [[Bilgi MOC]], [[Remotion Notları]]
 - **Uçak videosu dersleri (2026-11-20):** kendi 3D sahnemiz "çok basit", SDXL kabinleri "koltuklar düzensiz, ekrandaki işaretler saçma" → yapay zekâ/kod sahneleri gerçekçi uçak iç mekânında yetersiz. Yön: **gerçek fotoğraf (CC0) + gece grade + ekranlara kendi haritamız**. Aday: Commons "Bamboo Airways Business Class cabin on a Boeing 787-9" (CC0) — ekranlardaki havayolu logoları değiştirilmeli, arkadaki görevli silinmeli.
 - 2026-11-20: kullanıcı 'eski videoların hepsini sil' → teslim/ içinde sadece cozy-night-flight-window-1h-4k.mp4 kaldı; video/out altındaki tüm mp4'ler, önizlemeler ve work dosyaları silindi. Not: GitHub LFS'te eski dosyalar commit geçmişinde durur (kota).
 - **Kullanıcı referansı (2026-11-21) 1 saatlik cozy için:** Rainy Guy — "Cozy Winter Van Night – Fireplace Crackling, Blizzard Ambience & Sleep Sounds" (youtu.be/gBWKZZcIk2M). Görsel: ahşap kaplı karavan/kulübe içi, gece, uyuyan büyük köpek (Bernese) yatakta, küçük soba (camından ateş), mumlar, yılbaşı ağacı + çelenk, pencerelerde kar fırtınası, sıcak turuncu/soğuk mavi kontrast. Ses: soba çıtırtısı + kar fırtınası/rüzgâr. Kopyalamadan benzer tema kullanılacak.
+
+## 2026-12-04 — Göl evi B (4K, 1 saat)
+- Kaynak: SDXL görseli (1344×768) → ateş silindi (`B_nofire`) → Real-ESRGAN 4× (`B_nofire_4k.jpg`). Remotion `CozyLakeB` (`video/src/videos/cozy-lake/`), 20 sn periyodik döngü, `--scale=2 --crf=14 --concurrency=2` (4K'da su plakası 2688 px; 5376 px plaka sayfayı çökertti).
+- Ateş: Mixkit 45676 (Free License) siyah zemin SCREEN blend (`fire_loopA/B.mp4`, 20 sn dikişsiz). Su: perspektifli dalga şeritleri (WATER_ROWS) + maske (`water_mask.png`, alfa kanallı olmalı) + plaka (nesneler satır-doldurma ile silinmiş).
+- Ses: BigSoundBank CC0 (fire s2855, su s1046, kuş s1859, rüzgar s0908) → 4 ayrı dikişsiz birim, farklı sürelerde döngü → 1 saat AAC.
+- 1 saat 4K: loop x265 slow 2-pass 780 kbps (keyint 300 kapalı GOP) ≈1.9 MB → 180× stream-copy concat + AAC 96k = 376 MiB, 108000 kare.
+- Dersler: disk %100 olunca Remotion "Chrome ran out of disk" ile çöker (hemen DONE yazar, mp4 yok); 400 MiB gönderim sınırı; kullanıcı: "cozy hep 4K".
