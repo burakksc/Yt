@@ -224,11 +224,9 @@ export const CozyLakeB: React.FC = () => {
       </svg>
       <div
         style={{
-          position: "absolute", left: 0, top: -8.6, width: W, height: H,
-          transformOrigin: "50% 50%",
-          transform: `scale(${S * camS}) translateX(${camX}px)`,
-          // keep top-left anchored then center scaled image
-          marginLeft: (1920 - W * S) / 2, marginTop: 0,
+          position: "absolute", left: 0, top: 0, width: W, height: H,
+          transformOrigin: "0 0",
+          transform: `translate(${960 - (W * S * camS) / 2 + camX * S}px, ${540 - (H * S * camS) / 2}px) scale(${S * camS})`,
         }}
       >
         <Img src={SRC} style={{ position: "absolute", left: 0, top: 0, width: W, height: H }} />
