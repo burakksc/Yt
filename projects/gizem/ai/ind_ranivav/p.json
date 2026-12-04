@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "ind_ranivav__hook": {
+   "prompt": "symmetrical descending sandstone steps of an ancient stepwell with carved niches, dramatic light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_ranivav__what": {
+   "prompt": "wide view of the tiered stone levels of an ancient Indian stepwell in Gujarat, warm sunlight, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_ranivav__queen": {
+   "prompt": "carved stone relief panels of a grand ancient Indian stepwell wall, warm light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_ranivav__art": {
+   "prompt": "close-up of detailed sandstone sculptures in niches on a stepwell wall, intricate carvings, soft light",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_ranivav__silt": {
+   "prompt": "sand-covered ancient stone steps half buried in silt, soft overcast light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_ranivav__end": {
+   "prompt": "a lone silhouette of a visitor at the top of the grand stepwell stairs looking down, seen from behind, golden hour",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "ind_dabba__hook": {
+   "prompt": "a crowded Mumbai railway platform in the morning with commuters seen from behind, warm light, motion blur, no faces",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_dabba__who": {
+   "prompt": "stacks of round stainless steel tiffin lunch carriers on a wooden cart in an Indian street, warm morning light",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_dabba__scale": {
+   "prompt": "a row of men in white clothes and caps with bicycles loaded with crates of tiffin boxes seen from behind in a Mumbai street",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_dabba__code": {
+   "prompt": "close-up of a hand holding a stainless steel tiffin box with colorful paint dots on the lid, shallow depth of field, no letters",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_dabba__route": {
+   "prompt": "men loading wooden crates of lunch boxes at the open doorway of a crowded Mumbai local train, seen from behind, no faces",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_dabba__end": {
+   "prompt": "empty stainless steel tiffin boxes stacked on a cart at dusk in a Mumbai street, golden light, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}

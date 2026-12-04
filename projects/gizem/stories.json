@@ -2680,5 +2680,164 @@
     "text": "Five hundred years later, it is still unsolved. What do you think happened?"
    }
   ]
+ },
+ "ind_dabba": {
+  "title": "INDIA UNCOVERED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "ind_dabba__hook",
+    "title": "India Uncovered",
+    "big": "200,000",
+    "bigSub": "lunches a day",
+    "text": "How do they deliver two hundred thousand lunches a day in Mumbai, almost without mistakes?"
+   },
+   {
+    "id": "who",
+    "img": "ind_dabba__who",
+    "title": "The dabbawalas",
+    "big": "1890",
+    "bigSub": "since about",
+    "text": "Meet the dabbawalas. Since about 1890, they have carried home-cooked lunches to office workers."
+   },
+   {
+    "id": "scale",
+    "img": "ind_dabba__scale",
+    "title": "Huge scale",
+    "big": "5,000",
+    "bigSub": "people",
+    "text": "About five thousand of them move up to two hundred thousand lunch boxes every day."
+   },
+   {
+    "id": "code",
+    "img": "ind_dabba__code",
+    "title": "Simple codes",
+    "big": "",
+    "bigSub": "",
+    "text": "No computers. Each box carries a simple code of marks, telling the next carrier where it goes."
+   },
+   {
+    "id": "route",
+    "img": "ind_dabba__route",
+    "title": "Hand to hand",
+    "big": "",
+    "bigSub": "",
+    "text": "Boxes travel by hand, bicycle and train, passing through several hands before they reach the right desk."
+   },
+   {
+    "id": "end",
+    "img": "ind_dabba__end",
+    "title": "The way back",
+    "big": "",
+    "bigSub": "",
+    "text": "Then the empty boxes make the whole trip back. Would you trust this system with your lunch?"
+   }
+  ]
+ },
+ "ind_kuldhara": {
+  "title": "STILL UNSOLVED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "ind_kuldhara__hook",
+    "title": "Still Unsolved",
+    "big": "",
+    "bigSub": "Rajasthan",
+    "text": "Why did a whole village in Rajasthan vanish overnight?"
+   },
+   {
+    "id": "home",
+    "img": "ind_kuldhara__home",
+    "title": "Kuldhara",
+    "big": "",
+    "bigSub": "near Jaisalmer",
+    "text": "Kuldhara, near Jaisalmer, was home to Paliwal Brahmins, who lived there for centuries."
+   },
+   {
+    "id": "left",
+    "img": "ind_kuldhara__left",
+    "title": "Everyone left",
+    "big": "~200 yrs",
+    "bigSub": "ago",
+    "text": "Then, roughly two hundred years ago, everyone left. Legend says it happened in a single night."
+   },
+   {
+    "id": "curse",
+    "img": "ind_kuldhara__curse",
+    "title": "A legend",
+    "big": "",
+    "bigSub": "",
+    "text": "One story blames a powerful minister, and a curse that keeps the village empty."
+   },
+   {
+    "id": "theory",
+    "img": "ind_kuldhara__theory",
+    "title": "Simpler causes",
+    "big": "2017",
+    "bigSub": "study",
+    "text": "Historians suggest simpler causes: water running short while taxes stayed high. A 2017 study even points to an earthquake."
+   },
+   {
+    "id": "end",
+    "img": "ind_kuldhara__end",
+    "title": "Still unsolved",
+    "big": "",
+    "bigSub": "",
+    "text": "No single cause has been proven. Which explanation do you believe?"
+   }
+  ]
+ },
+ "ind_ranivav": {
+  "title": "INDIA UNCOVERED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "ind_ranivav__hook",
+    "title": "India Uncovered",
+    "big": "",
+    "bigSub": "Gujarat",
+    "text": "What looks like an upside down temple hidden underground in India?"
+   },
+   {
+    "id": "what",
+    "img": "ind_ranivav__what",
+    "title": "Rani ki Vav",
+    "big": "11th c.",
+    "bigSub": "Patan, Gujarat",
+    "text": "It is Rani ki Vav, a stepwell in Patan, Gujarat, built in the eleventh century."
+   },
+   {
+    "id": "queen",
+    "img": "ind_ranivav__queen",
+    "title": "A queen's memorial",
+    "big": "",
+    "bigSub": "",
+    "text": "Tradition says a queen, Udayamati, built it in memory of her husband, King Bhimdev."
+   },
+   {
+    "id": "art",
+    "img": "ind_ranivav__art",
+    "title": "Carved walls",
+    "big": "",
+    "bigSub": "",
+    "text": "Its walls are covered with hundreds of carved sculptures, many showing gods and everyday beauty."
+   },
+   {
+    "id": "silt",
+    "img": "ind_ranivav__silt",
+    "title": "Buried by silt",
+    "big": "",
+    "bigSub": "",
+    "text": "Later, floods and silt buried it for centuries, until it was uncovered and restored in the twentieth century."
+   },
+   {
+    "id": "end",
+    "img": "ind_ranivav__end",
+    "title": "World Heritage",
+    "big": "2014",
+    "bigSub": "UNESCO",
+    "text": "Today it is a UNESCO World Heritage Site. Would you walk down these steps?"
+   }
+  ]
  }
 }

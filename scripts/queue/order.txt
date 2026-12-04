@@ -41,3 +41,6 @@ kt_lightning
 kt_honey
 kt_yawn
 unsolved_dance
+ind_dabba
+ind_kuldhara
+ind_ranivav

@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic photograph, natural light, 35mm lens, high detail, no text, no letters, no logos, no signs, no visible faces",
+ "items": {
+  "ind_kuldhara__hook": {
+   "prompt": "the ruins of an abandoned sandstone village in the Thar desert at dusk, golden sky, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_kuldhara__home": {
+   "prompt": "a straight street of old sandstone houses in an abandoned Rajasthan village at golden hour, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_kuldhara__left": {
+   "prompt": "empty doorways and crumbling sandstone walls of ruins lit by moonlight in a desert village, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_kuldhara__curse": {
+   "prompt": "a lone dark silhouette standing on a ruined rooftop under a stormy desert sky, seen from behind, no face",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_kuldhara__theory": {
+   "prompt": "dry cracked earth and an old stone well in a desert village, harsh sunlight, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "ind_kuldhara__end": {
+   "prompt": "wide view of abandoned sandstone ruins in the desert at sunset, long shadows, no people",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}
