@@ -12,6 +12,7 @@ Claude Sheets: https://claude.ai/artifact/Hcdamso9C3xAwJaFmdBNm9 — TEK sayfa "
 - Kilit kişiler de istenir (2026-12-04): direktör, ihracat, satın alma, teknik/bakım.
 - **Tabloyu her bulguda güncelle ve yan panelde aç** (Artifact open); kullanıcı oradan kopyalıyor — 2026-12-04.
 - Yanıtlar Türkçe.
+- **Hacim (2026-12-04): kullanıcı "sonuçlar çok az".** Ülke başına sistematik: NACE 10.82 (PKD 10.82.Z, CAEN 1082, TEÁOR 1082, CZ-NACE 10.82) kayıtlı TÜM şirket listeleri + Europages/Kompass + ihracat ajansı profilleri → site → crawl2.js. Hedef: büyük pazarda 50–100, küçükte 20–40. KOBİ dahil (sadece üretici).
 - **Görünen tablo (2026-12-04): SADECE Firma adı · E-posta · Kilit kişi** (LinkedIn için isim). Başka sayfa/sütun yok.
 - **Odak (2026-12-04): çikolata, şeker ve şekerleme ÜRETİCİLERİ.** Pastane/pasta-tatlı ağırlıklılar e-posta listesine girmez (Firmalar notunda kalır). Kullanıcıya lazım olan: firma adı + e-posta. "Ülke ve E-posta" sayfası artık A Ülke · B Firma · C E-posta (FILTER).
 - **Kaynaklar kullanıcıyı ilgilendirmiyor (2026-12-04):** "Bakılan kaynaklar" sayfası gizlendi; kaynak takibi bu notta / gizli sayfada. Kullanıcıya sadece sonuç (firma, e-posta, kilit kişi) göster, kaynak listesi verme.
