@@ -13,3 +13,10 @@ B ve C beğenildi, ikisi de kaydedildi: `projects/cozy-lake/selected/` → `B_gu
 
 ## Ates (2026-12-04)
 Baked flame removed from still (B_nofire.png); real bonfire clip Mixkit 45676 (Mixkit free licence, commercial OK, no attribution) screen-blended: fire_loopA/B.mp4 (seamless 20s). Reference video user sent: Cozy Christmas Fireplace Ambience (tWgv3-AVg-Q).
+
+## Ses seçenekleri (2026-12-04, hepsi BigSoundBank / Joseph SARDIN, CC0 — atıf zorunlu değil; isteğe bağlı: "Sound: Joseph SARDIN – bigsoundbank.com (CC0)")
+- Ateş: fireplace-3 (s2855, öneri), fireplace-4 (s2856, 2. ocak), fireplace-1 (s0030, sonu sönüyor)
+- Su: small-waves-facing-the-ocean (s1046, öneri), pond-in-a-field (s0691), beach-small-waves (s0265)
+- Kuş/akşam: evening-birds (s1859, öneri), nocturnal-insects-4 (s1470, çok kısık), birds-at-night (s0315)
+- Rüzgar: wind-in-tall-grass (s0908, öneri), wind (s0595), forest-wind-in-the-trees (s0904)
+- Not: gerçek "göl" kaydı bulunamadı; deniz küçük dalga en yakını. Dosyalar scratchpad/lake_audio/ altında (geçici).
