@@ -38,7 +38,7 @@ const WATER_Y1 = 470;
 const WATER_STEP = 2;
 const WATER_ROWS = Array.from({ length: Math.ceil((WATER_Y1 - WATER_Y0) / WATER_STEP) }, (_, i) => WATER_Y0 + i * WATER_STEP);
 
-const SRC = staticFile("cozy-lake/B_nofire.png");
+const SRC = staticFile("cozy-lake/B_nofire_4k.jpg");
 
 // Real bonfire footage (Mixkit free licence) screen-blended over the pit; the baked flame is removed from the still.
 // Clip frame is 1280x720: flame core centre x~570, base y~680.
@@ -267,7 +267,7 @@ export const CozyLakeB: React.FC = () => {
                 key={i}
                 style={{
                   position: "absolute", left: 0, top: y, width: W, height: WATER_STEP + 0.6,
-                  backgroundImage: `url(${staticFile("cozy-lake/water_plate.png")})`,
+                  backgroundImage: `url(${staticFile("cozy-lake/water_plate_4k.jpg")})`,
                   backgroundSize: `${W}px ${H}px`, backgroundRepeat: "no-repeat",
                   backgroundPosition: `${-dx}px ${-(y + dy)}px`,
                   filter: `brightness(${br})`,
