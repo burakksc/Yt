@@ -25,3 +25,5 @@ Claude Sheets: https://claude.ai/artifact/Hcdamso9C3xAwJaFmdBNm9 — TEK sayfa "
 
 ## Kaynak takibi (benim için)
 Ermenistan: AmCham rehberi (tüketim ürünleri, şekerleme yok) · ArmCCI site 400 · CCIFA/CCI France liste yok · Alman/Rus odaları yok · Spyur (e-posta form) · armproduct.am (verimli) · Prodexpo kataloğu · firma siteleri (Playwright).
+- 2026-12-04 Polonya (19), Romanya (11), Macaristan (17) eklendi — paralel general-purpose ajanlar (crawl2.js + KRS/aleo + HEPA kataloğu + MÉSZ/HUNBISCO). Derin tarama: Simón Coll, Aldor, Americandy. Tablo toplam 126 firma (A1:C127).
+- Verimli kaynaklar: HEPA (Macar ihracat ajansı) fuar PDF'i; Polonya KRS/aleo.com (yönetim kurulu); firma kontakt sayfaları (Playwright).
