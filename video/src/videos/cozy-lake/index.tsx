@@ -44,8 +44,8 @@ const SRC = staticFile("cozy-lake/B_nofire.png");
 // Clip frame is 1280x720: flame core centre x~570, base y~680.
 const CLIP_CX = 570;
 const CLIP_BASE = 680;
-const FireClip: React.FC<{ file: string; x: number; y: number; k: number; mirror?: boolean; clip?: [number, number, number, number] }> = ({
-  file, x, y, k, mirror, clip,
+const FireClip: React.FC<{ file: string; x: number; y: number; k: number; mirror?: boolean; opacity?: number; clip?: [number, number, number, number] }> = ({
+  file, x, y, k, mirror, opacity, clip,
 }) => {
   const cx = mirror ? 1280 - CLIP_CX : CLIP_CX;
   const inner = (
@@ -54,7 +54,7 @@ const FireClip: React.FC<{ file: string; x: number; y: number; k: number; mirror
       muted
       style={{
         position: "absolute", left: x - cx * k - (clip ? clip[0] : 0), top: y - CLIP_BASE * k - (clip ? clip[1] : 0),
-        width: 1280 * k, height: 720 * k, mixBlendMode: "screen",
+        width: 1280 * k, height: 720 * k, mixBlendMode: "screen", opacity: opacity ?? 1,
       }}
     />
   );
@@ -69,13 +69,16 @@ const FireClip: React.FC<{ file: string; x: number; y: number; k: number; mirror
 const FireSway: React.FC<{ f: number; fire: (typeof FIRES)[number] }> = ({ f, fire }) => {
   const n1 = noise(f, fire.seed);
   const n3 = noise(f, fire.seed + 5);
+  const small = fire.seed === 4; // left stone oven: much softer bloom
+  const size = small ? 170 : 380;
+  const gain = small ? 0.28 : 1;
   return (
     <div
       style={{
-        position: "absolute", left: fire.x - 190, top: fire.y - fire.h - 60, width: 380, height: 380,
-        background: "radial-gradient(circle at 50% 45%, rgba(255,150,40,0.55), rgba(255,90,10,0.12) 45%, transparent 70%)",
+        position: "absolute", left: fire.x - size / 2, top: small ? fire.y - 70 - size / 2 + 30 : fire.y - fire.h - 60, width: size, height: size,
+        background: "radial-gradient(circle at 50% 45%, rgba(255,140,40,0.5), rgba(255,90,10,0.1) 45%, transparent 70%)",
         mixBlendMode: "screen",
-        opacity: 0.3 + 0.18 * n1 + 0.08 * n3,
+        opacity: (0.3 + 0.18 * n1 + 0.08 * n3) * gain,
       }}
     />
   );
@@ -312,7 +315,7 @@ export const CozyLakeB: React.FC = () => {
           <FireSway key={i} f={f} fire={fire} />
         ))}
         <FireClip file="cozy-lake/fire_loopA.mp4" x={850} y={522} k={0.34} />
-        <FireClip file="cozy-lake/fire_loopB.mp4" x={437} y={596} k={0.17} mirror clip={[385, 520, 105, 82]} />
+        <FireClip file="cozy-lake/fire_loopB.mp4" x={437} y={596} k={0.17} mirror opacity={0.72} clip={[385, 520, 105, 82]} />
         <Smoke f={f} x={850} y={430} seed={1} />
         <Embers f={f} fire={FIRES[0]} n={16} cycles={6} />
         <Embers f={f} fire={FIRES[1]} n={7} cycles={5} />
