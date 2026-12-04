@@ -10,3 +10,6 @@ Ses: ateş çıtırtısı + hafif doğa — CC0/CC-BY ücretsiz kaynaktan (kulla
 
 ## Kullanıcı seçimi (2026-12-04)
 B ve C beğenildi, ikisi de kaydedildi: `projects/cozy-lake/selected/` → `B_gunbatimi_sisli_dag_kadeh.png` (gün batımı, sisli dağlar, ön planda kadeh) ve `C_alacakaranlik_buyuk_ates.png` (alacakaranlık, büyük ateş, ışıklı ikinci ev). Süre ve ses tercihi henüz sorulmadı/cevaplanmadı. Hareket: ateş/mum titremesi, kuşların çatıya konması, göl dalgası+sis, ışık parıltısı, duman.
+
+## Ates (2026-12-04)
+Baked flame removed from still (B_nofire.png); real bonfire clip Mixkit 45676 (Mixkit free licence, commercial OK, no attribution) screen-blended: fire_loopA/B.mp4 (seamless 20s). Reference video user sent: Cozy Christmas Fireplace Ambience (tWgv3-AVg-Q).

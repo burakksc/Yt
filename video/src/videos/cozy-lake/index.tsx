@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
 
 // Seamless 20 s loop at 30 fps. All motion is periodic over LOOP frames.
 export const LAKE_FPS = 30;
@@ -33,40 +33,46 @@ const LIGHTS = [
   [1118, 152], [1185, 222], [1207, 121], [1311, 213],
 ];
 
-const SRC = staticFile("cozy-lake/B.png");
+const SRC = staticFile("cozy-lake/B_nofire.png");
+
+// Real bonfire footage (Mixkit free licence) screen-blended over the pit; the baked flame is removed from the still.
+// Clip frame is 1280x720: flame core centre x~570, base y~680.
+const CLIP_CX = 570;
+const CLIP_BASE = 680;
+const FireClip: React.FC<{ file: string; x: number; y: number; k: number; mirror?: boolean; clip?: [number, number, number, number] }> = ({
+  file, x, y, k, mirror, clip,
+}) => {
+  const cx = mirror ? 1280 - CLIP_CX : CLIP_CX;
+  const inner = (
+    <OffthreadVideo
+      src={staticFile(file)}
+      muted
+      style={{
+        position: "absolute", left: x - cx * k - (clip ? clip[0] : 0), top: y - CLIP_BASE * k - (clip ? clip[1] : 0),
+        width: 1280 * k, height: 720 * k, mixBlendMode: "screen",
+      }}
+    />
+  );
+  if (!clip) return inner;
+  return (
+    <div style={{ position: "absolute", left: clip[0], top: clip[1], width: clip[2], height: clip[3], overflow: "hidden" }}>
+      {inner}
+    </div>
+  );
+};
 
 const FireSway: React.FC<{ f: number; fire: (typeof FIRES)[number] }> = ({ f, fire }) => {
   const n1 = noise(f, fire.seed);
-  const n2 = noise(f, fire.seed + 2);
   const n3 = noise(f, fire.seed + 5);
-  const left = fire.x - fire.w / 2;
-  const top = fire.y - fire.h;
   return (
-    <>
-      {/* sway: a distorted copy of the real flame pixels */}
-      <div
-        style={{
-          position: "absolute", left, top, width: fire.w, height: fire.h,
-          backgroundImage: `url(${SRC})`,
-          backgroundSize: `${W}px ${H}px`,
-          backgroundPosition: `${-left}px ${-top}px`,
-          WebkitMaskImage: "radial-gradient(ellipse at 50% 72%, black 38%, transparent 72%)",
-          maskImage: "radial-gradient(ellipse at 50% 72%, black 38%, transparent 72%)",
-          transformOrigin: "50% 90%",
-          transform: `scaleY(${1 + 0.09 * n1}) scaleX(${1 - 0.04 * n1}) skewX(${3.2 * n2}deg)`,
-          filter: `brightness(${1.08 + 0.2 * n3}) saturate(1.1)`,
-        }}
-      />
-      {/* warm light bloom */}
-      <div
-        style={{
-          position: "absolute", left: fire.x - 190, top: fire.y - fire.h - 60, width: 380, height: 380,
-          background: "radial-gradient(circle at 50% 45%, rgba(255,150,40,0.55), rgba(255,90,10,0.12) 45%, transparent 70%)",
-          mixBlendMode: "screen",
-          opacity: 0.38 + 0.22 * n1 + 0.1 * n3,
-        }}
-      />
-    </>
+    <div
+      style={{
+        position: "absolute", left: fire.x - 190, top: fire.y - fire.h - 60, width: 380, height: 380,
+        background: "radial-gradient(circle at 50% 45%, rgba(255,150,40,0.55), rgba(255,90,10,0.12) 45%, transparent 70%)",
+        mixBlendMode: "screen",
+        opacity: 0.3 + 0.18 * n1 + 0.08 * n3,
+      }}
+    />
   );
 };
 
@@ -268,6 +274,8 @@ export const CozyLakeB: React.FC = () => {
         {FIRES.map((fire, i) => (
           <FireSway key={i} f={f} fire={fire} />
         ))}
+        <FireClip file="cozy-lake/fire_loopA.mp4" x={850} y={522} k={0.34} />
+        <FireClip file="cozy-lake/fire_loopB.mp4" x={437} y={596} k={0.17} mirror clip={[385, 520, 105, 82]} />
         <Smoke f={f} x={850} y={430} seed={1} />
         <Embers f={f} fire={FIRES[0]} n={16} cycles={6} />
         <Embers f={f} fire={FIRES[1]} n={7} cycles={5} />
