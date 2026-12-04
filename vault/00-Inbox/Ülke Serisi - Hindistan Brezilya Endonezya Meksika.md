@@ -19,5 +19,5 @@ Kullanıcı (2026-11-22): "Buralarda YouTube fazla izleniyormuş" → bu ülkele
 ## Durum (2026-11-22)
 Senaryolar, görsel prompt'ları ve ses listesi hazır (`projects/gizem/country/scripts.json`, `projects/gizem/ai/<slug>/prompts.json`), **üretim DURDURULDU** (kullanıcı: "videoları üret" Then-vs-Now yeniden yapımını kastetmişti). Kullanıcı isteyince başlat.
 
-## Hindistan serisi (2026-12-04) — "India Uncovered" (öneri; kullanıcı adı onaylamadı, Kuldhara "Still Unsolved" altında)
+## Hindistan serisi (2026-12-04) — seri adı YOK (kullanıcı kararı 2026-12-04: "India Uncovered falan yazma, direkt başlık neyse o şekilde yaz"). Başlık doğrudan konu; Kuldhara "Still Unsolved" altında
 Kullanıcı seçti: Dabbawala (Mumbai), Kuldhara, Rani ki Vav. Doğrulama: dabbawala 1890 (Bachche), ~5000 kişi, 175–200 bin kutu/gün; Six Sigma/Harvard iddiası DOĞRULANMADI → kullanma. Kuldhara: Paliwal Brahminleri, Jaisalmer yakını; terk nedeni kanıtlanmadı (su kıtlığı+vergi, 2017 deprem çalışması, Salim Singh efsanesi=efsane). Rani ki Vav: 11. yy, Kraliçe Udayamati geleneği (UNESCO "memorial"), UNESCO 2014; para birimi/₹100 notu doğrulanmadı.
