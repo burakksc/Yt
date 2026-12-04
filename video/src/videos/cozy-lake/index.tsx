@@ -267,7 +267,7 @@ export const CozyLakeB: React.FC = () => {
                 key={i}
                 style={{
                   position: "absolute", left: 0, top: y, width: W, height: WATER_STEP + 0.6,
-                  backgroundImage: `url(${staticFile("cozy-lake/water_plate_4k.jpg")})`,
+                  backgroundImage: `url(${staticFile("cozy-lake/water_plate_2k.jpg")})`,
                   backgroundSize: `${W}px ${H}px`, backgroundRepeat: "no-repeat",
                   backgroundPosition: `${-dx}px ${-(y + dy)}px`,
                   filter: `brightness(${br})`,
