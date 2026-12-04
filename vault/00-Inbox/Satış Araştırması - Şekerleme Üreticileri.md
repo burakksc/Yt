@@ -12,6 +12,7 @@ Yeni firmalar Firmalar'ın sonuna eklenir (Claude Docs connector, workbook engin
 - Kilit kişiler de istenir (2026-12-04): direktör, ihracat, satın alma, teknik/bakım.
 - **Tabloyu her bulguda güncelle ve yan panelde aç** (Artifact open); kullanıcı oradan kopyalıyor — 2026-12-04.
 - Yanıtlar Türkçe.
+- **Kaynaklar kullanıcıyı ilgilendirmiyor (2026-12-04):** "Bakılan kaynaklar" sayfası gizlendi; kaynak takibi bu notta / gizli sayfada. Kullanıcıya sadece sonuç (firma, e-posta, kilit kişi) göster, kaynak listesi verme.
 
 ## Araçlar
 - Ağ: Yt ortamı 2026-12-04'te kullanıcı onayıyla "unrestricted" yapıldı.
@@ -19,3 +20,6 @@ Yeni firmalar Firmalar'ın sonuna eklenir (Claude Docs connector, workbook engin
 
 ## İlerleme
 - 2026-12-04 Ermenistan: 7 firma e-postalı (Grand Candy 5 adres, Yerevan Chocolate Co. info + ihracat müdürü), Arcolad e-postasız. Odalar: AmCham (şekerleme üyesi yok), ArmCCI site hatası, CCIFA/CCI France üye listesi yok.
+
+## Kaynak takibi (benim için)
+Ermenistan: AmCham rehberi (tüketim ürünleri, şekerleme yok) · ArmCCI site 400 · CCIFA/CCI France liste yok · Alman/Rus odaları yok · Spyur (e-posta form) · armproduct.am (verimli) · Prodexpo kataloğu · firma siteleri (Playwright).
