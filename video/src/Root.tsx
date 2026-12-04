@@ -19,6 +19,7 @@ import { AtgIkamet } from "./videos/atg-ikamet";
 import { RusyaKoylerEN } from "./videos/rusya-koyler";
 import { BranEN } from "./videos/bran";
 import { CozyRoom, ROOM_FPS, ROOM_FRAMES } from "./videos/cozy-room";
+import { CozyLakeB, LAKE_FPS, LAKE_FRAMES } from "./videos/cozy-lake";
 import { BRAN_FPS, BRAN_FRAMES } from "./videos/bran/story";
 import { RU_FPS, RU_FRAMES } from "./videos/rusya-koyler/story";
 import { ATG_FPS, ATG_FRAMES } from "./videos/atg-ikamet/timeline";
@@ -58,6 +59,14 @@ import { GZ_FPS, GZ_FRAMES } from "./videos/rusya-gizli/story";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="CozyLakeB"
+        component={CozyLakeB}
+        durationInFrames={LAKE_FRAMES}
+        fps={LAKE_FPS}
+        width={1920}
+        height={1080}
+      />
       <Composition
         id="YouTubeIntro"
         component={TitleCard}
