@@ -5,3 +5,73 @@
 /root/.venvs/sd/lib/python3.13/site-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.
   warnings.warn(
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+There are modules in UNet2DConditionModel that should be kept in float32: []. Casting directly with `to()` can lead to inconsistent results; set `torch_dtype` in `from_pretrained()` instead to keep these modules in float32.
+/root/.venvs/sd/lib/python3.13/site-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:01<00:09,  1.56s/it]Loading pipeline components...:  29%|██▊       | 2/7 [00:15<00:45,  9.10s/it]
+Loading weights:   0%|          | 0/517 [00:00<?, ?it/s][A
+Loading weights:   0%|          | 2/517 [00:19<1:24:20,  9.83s/it][A
+Loading weights:  19%|█▉        | 98/517 [00:20<01:02,  6.66it/s] [A
+Loading weights:  21%|██        | 109/517 [00:21<00:56,  7.25it/s][A
+Loading weights:  22%|██▏       | 115/517 [00:22<00:56,  7.17it/s][A
+Loading weights:  23%|██▎       | 120/517 [00:24<01:09,  5.67it/s][A
+Loading weights:  24%|██▍       | 123/517 [00:24<01:06,  5.94it/s][A
+Loading weights:  26%|██▋       | 136/517 [00:28<01:15,  5.03it/s][A
+Loading weights:  27%|██▋       | 138/517 [00:28<01:15,  5.04it/s][A
+Loading weights:  29%|██▉       | 152/517 [00:29<00:55,  6.53it/s][A
+Loading weights:  30%|██▉       | 154/517 [00:31<01:13,  4.97it/s][A
+Loading weights:  31%|███▏      | 162/517 [00:31<00:52,  6.77it/s][A
+Loading weights:  32%|███▏      | 168/517 [00:32<00:54,  6.40it/s][A
+Loading weights:  33%|███▎      | 170/517 [00:33<01:04,  5.37it/s][A
+Loading weights:  36%|███▌      | 184/517 [00:35<00:59,  5.62it/s][A
+Loading weights:  36%|███▌      | 186/517 [00:36<00:59,  5.59it/s][A
+Loading weights:  37%|███▋      | 191/517 [00:36<00:48,  6.67it/s][A
+Loading weights:  39%|███▊      | 200/517 [00:37<00:41,  7.68it/s][A
+Loading weights:  39%|███▉      | 202/517 [00:38<00:44,  7.03it/s][A
+Loading weights:  41%|████      | 211/517 [00:38<00:35,  8.53it/s][A
+Loading weights:  41%|████      | 212/517 [00:39<00:41,  7.32it/s][A
+Loading weights:  42%|████▏     | 216/517 [00:41<01:21,  3.69it/s][A
+Loading weights:  45%|████▍     | 232/517 [00:43<00:46,  6.18it/s][A
+Loading weights:  45%|████▌     | 234/517 [00:43<00:47,  5.96it/s][A
+Loading weights:  48%|████▊     | 248/517 [00:46<00:45,  5.90it/s][A
+Loading weights:  51%|█████     | 264/517 [00:47<00:35,  7.12it/s][A
+Loading weights:  51%|█████▏    | 266/517 [00:48<00:38,  6.58it/s][A
+Loading weights:  54%|█████▍    | 280/517 [00:50<00:37,  6.37it/s][A
+Loading weights:  57%|█████▋    | 296/517 [00:52<00:29,  7.50it/s][A
+Loading weights:  60%|██████    | 312/517 [00:54<00:28,  7.10it/s][A
+Loading weights:  63%|██████▎   | 328/517 [00:56<00:21,  8.82it/s][A
+Loading weights:  64%|██████▎   | 329/517 [00:56<00:26,  7.10it/s][A
+Loading weights:  64%|██████▍   | 330/517 [00:57<00:33,  5.59it/s][A
+Loading weights:  67%|██████▋   | 344/517 [00:58<00:23,  7.26it/s][A
+Loading weights:  67%|██████▋   | 346/517 [00:59<00:28,  5.96it/s][A
+Loading weights:  69%|██████▉   | 356/517 [01:00<00:18,  8.92it/s][A
+Loading weights:  70%|██████▉   | 360/517 [01:01<00:22,  6.89it/s][A
+Loading weights:  72%|███████▏  | 370/517 [01:01<00:16,  8.77it/s][A
+Loading weights:  73%|███████▎  | 376/517 [01:03<00:20,  6.94it/s][A
+Loading weights:  76%|███████▌  | 392/517 [01:06<00:22,  5.61it/s][A
+Loading weights:  79%|███████▉  | 408/517 [01:07<00:14,  7.63it/s][A
+Loading weights:  81%|████████  | 419/517 [01:09<00:12,  7.75it/s][A
+Loading weights:  82%|████████▏ | 423/517 [01:09<00:10,  8.62it/s][A
+Loading weights:  82%|████████▏ | 425/517 [01:10<00:13,  6.99it/s][A
+Loading weights:  84%|████████▎ | 432/517 [01:10<00:09,  9.20it/s][A
+Loading weights:  84%|████████▍ | 435/517 [01:11<00:10,  7.89it/s][A
+Loading weights:  85%|████████▌ | 440/517 [01:14<00:20,  3.71it/s][A
+Loading weights:  85%|████████▌ | 442/517 [01:14<00:18,  3.99it/s][A
+Loading weights:  88%|████████▊ | 456/517 [01:15<00:09,  6.12it/s][A
+Loading weights:  89%|████████▊ | 458/517 [01:16<00:09,  6.11it/s][A
+Loading weights:  91%|█████████▏| 472/517 [01:17<00:05,  8.56it/s][A
+Loading weights:  94%|█████████▎| 484/517 [01:17<00:02, 13.01it/s][A
+Loading weights:  94%|█████████▍| 488/517 [01:20<00:05,  5.22it/s][A
+Loading weights:  95%|█████████▍| 491/517 [01:21<00:05,  4.79it/s][A
+Loading weights:  97%|█████████▋| 504/517 [01:22<00:01,  7.15it/s][ALoading weights: 100%|██████████| 517/517 [01:22<00:00,  6.27it/s]
+Loading pipeline components...:  43%|████▎     | 3/7 [01:39<02:52, 43.14s/it]Loading pipeline components...:  71%|███████▏  | 5/7 [01:40<00:37, 18.88s/it]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][A
+Loading weights:   1%|          | 2/196 [00:11<19:15,  5.95s/it][A
+Loading weights:   2%|▏         | 3/196 [00:12<11:25,  3.55s/it][A
+Loading weights:  58%|█████▊    | 113/196 [00:12<00:04, 18.32it/s][A
+Loading weights:  84%|████████▍ | 165/196 [00:15<00:01, 17.77it/s][A
+Loading weights:  99%|█████████▉| 194/196 [00:16<00:00, 19.90it/s][ALoading weights: 100%|██████████| 196/196 [00:16<00:00, 12.10it/s]
+Loading pipeline components...: 100%|██████████| 7/7 [01:57<00:00, 14.34s/it]Loading pipeline components...: 100%|██████████| 7/7 [01:57<00:00, 16.80s/it]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:16<00:48, 16.31s/it] 50%|█████     | 2/4 [00:25<00:24, 12.32s/it] 75%|███████▌  | 3/4 [00:33<00:10, 10.08s/it]100%|██████████| 4/4 [00:41<00:00,  9.36s/it]100%|██████████| 4/4 [00:41<00:00, 10.38s/it]
+saved projects/gizem/ai/ind_kuldhara/imgs/ind_kuldhara__hook_s1.png 68
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:07<00:23,  7.88s/it] 50%|█████     | 2/4 [00:16<00:16,  8.16s/it] 75%|███████▌  | 3/4 [00:24<00:08,  8.22s/it]
