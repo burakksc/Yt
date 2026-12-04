@@ -1,9 +1,9 @@
 # Satış araştırması: şekerleme üreticileri (YouTube dışı iş)
 Kullanıcının işi için (şeker/çikolata sarma-paketleme makinesi satışı) dünyadaki şekerleme üreticilerinin e-posta + kilit kişi listesi.
 
-## Tablo (tek kaynak)
-Claude Sheets: https://claude.ai/artifact/Hcdamso9C3xAwJaFmdBNm9 — sayfalar: "Ülke ve E-posta" (Firmalar'dan FILTER ile otomatik), "Firmalar" (A:L — Firma, E-posta, Ülke, Şehir, Ürünler, Telefon, Web, Kaynak, Not, Kilit kişi(ler), Unvan, Kişi kaynağı), "Bakılan kaynaklar".
-Yeni firmalar Firmalar'ın sonuna eklenir (Claude Docs connector, workbook engine).
+## Tablo
+Claude Sheets: https://claude.ai/artifact/Hcdamso9C3xAwJaFmdBNm9 — TEK sayfa "Firma ve E-posta": **Firma adı · E-posta · Kilit kişi** (sabit değerler, formül yok). Kullanıcı başka bilgi istemiyor (2026-12-04); "Firmalar" ve "Bakılan kaynaklar" sayfaları silindi.
+**Ayrıntılar (ülke, web, unvan, not) burada:** `vault/00-Inbox/satis-arastirmasi/firmalar-master.tsv` — mükerrer kontrolü buradan; yeni firmalar önce buraya, sonra tablonun sonuna (yalnızca e-postalılar) eklenir.
 
 ## Kullanıcı kuralları (kalıcı)
 - Sadece yayımlanmış e-posta; tahmin/üretilmiş adres YOK. Birden çok adres "; " ile.
@@ -12,7 +12,7 @@ Yeni firmalar Firmalar'ın sonuna eklenir (Claude Docs connector, workbook engin
 - Kilit kişiler de istenir (2026-12-04): direktör, ihracat, satın alma, teknik/bakım.
 - **Tabloyu her bulguda güncelle ve yan panelde aç** (Artifact open); kullanıcı oradan kopyalıyor — 2026-12-04.
 - Yanıtlar Türkçe.
-- **Görünen tablo (2026-12-04): SADECE Firma · E-posta · Kilit kişi** (LinkedIn için isim). Sayfa adı "Firma ve E-posta" (FILTER: Firmalar A, B, J). "Firmalar" (ayrıntılar) ve "Bakılan kaynaklar" GİZLİ — veri kaynağı, silinmez.
+- **Görünen tablo (2026-12-04): SADECE Firma adı · E-posta · Kilit kişi** (LinkedIn için isim). Başka sayfa/sütun yok.
 - **Odak (2026-12-04): çikolata, şeker ve şekerleme ÜRETİCİLERİ.** Pastane/pasta-tatlı ağırlıklılar e-posta listesine girmez (Firmalar notunda kalır). Kullanıcıya lazım olan: firma adı + e-posta. "Ülke ve E-posta" sayfası artık A Ülke · B Firma · C E-posta (FILTER).
 - **Kaynaklar kullanıcıyı ilgilendirmiyor (2026-12-04):** "Bakılan kaynaklar" sayfası gizlendi; kaynak takibi bu notta / gizli sayfada. Kullanıcıya sadece sonuç (firma, e-posta, kilit kişi) göster, kaynak listesi verme.
 
