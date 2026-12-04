@@ -2948,6 +2948,214 @@ export const STORIES: Record<string, MyStory> = {
    "kt_yawn__catch": "AI-generated image",
    "kt_yawn__end": "AI-generated image"
   }
+ },
+ "kt_expiry": {
+  "title": "KNOW THIS IN 30 SECONDS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kt_expiry__hook",
+    "title": "Know this in 30 seconds",
+    "big": "",
+    "bigSub": "",
+    "text": "What do expiry dates really mean?",
+    "vsec": 5.12,
+    "sec": 5.88
+   },
+   {
+    "id": "useby",
+    "img": "kt_expiry__useby",
+    "title": "Use by",
+    "big": "1",
+    "bigSub": "safety",
+    "text": "Use by is about safety. After that date, do not eat the food.",
+    "vsec": 5.12,
+    "sec": 5.88
+   },
+   {
+    "id": "bestb",
+    "img": "kt_expiry__bestb",
+    "title": "Best before",
+    "big": "2",
+    "bigSub": "quality",
+    "text": "Best before is about quality. The food is often still safe, if it was stored properly.",
+    "vsec": 6.85,
+    "sec": 7.6
+   },
+   {
+    "id": "sellby",
+    "img": "kt_expiry__sellby",
+    "title": "Sell by",
+    "big": "3",
+    "bigSub": "for stores",
+    "text": "Sell by is for stores, not for you.",
+    "vsec": 3.02,
+    "sec": 3.77
+   },
+   {
+    "id": "end",
+    "img": "kt_expiry__end",
+    "title": "Now you know",
+    "big": "",
+    "bigSub": "",
+    "text": "For best before foods, check how they look and smell. For use by, trust the date.",
+    "vsec": 6.05,
+    "sec": 6.8
+   }
+  ],
+  "credits": {
+   "kt_expiry__hook": "AI-generated image",
+   "kt_expiry__useby": "AI-generated image",
+   "kt_expiry__bestb": "AI-generated image",
+   "kt_expiry__sellby": "AI-generated image",
+   "kt_expiry__end": "AI-generated image"
+  }
+ },
+ "unsolved_dance": {
+  "title": "STILL UNSOLVED",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "unsolved_dance__hook",
+    "title": "Still Unsolved",
+    "big": "1518",
+    "bigSub": "Strasbourg",
+    "text": "In 1518, a woman began dancing in a Strasbourg street, and could not stop.",
+    "vsec": 6.9,
+    "sec": 7.65
+   },
+   {
+    "id": "grow",
+    "img": "unsolved_dance__grow",
+    "title": "It spread",
+    "big": "50–400",
+    "bigSub": "dancers",
+    "text": "Within weeks, between fifty and four hundred people had joined her.",
+    "vsec": 5.08,
+    "sec": 5.83
+   },
+   {
+    "id": "died",
+    "img": "unsolved_dance__died",
+    "title": "Exhaustion",
+    "big": "",
+    "bigSub": "",
+    "text": "Some danced for days. Records suggest some may have died of exhaustion.",
+    "vsec": 5.72,
+    "sec": 6.47
+   },
+   {
+    "id": "shrine",
+    "img": "unsolved_dance__shrine",
+    "title": "A shrine",
+    "big": "",
+    "bigSub": "",
+    "text": "Officials sent the worst affected to a shrine of Saint Vitus, hoping for a cure.",
+    "vsec": 6.15,
+    "sec": 6.9
+   },
+   {
+    "id": "theory",
+    "img": "unsolved_dance__theory",
+    "title": "Theories",
+    "big": "",
+    "bigSub": "",
+    "text": "Historians point to famine, disease and mass stress. But no one has proven the cause.",
+    "vsec": 6.72,
+    "sec": 7.47
+   },
+   {
+    "id": "end",
+    "img": "unsolved_dance__end",
+    "title": "Still unsolved",
+    "big": "500+ years",
+    "bigSub": "and no proof",
+    "text": "Five hundred years later, it is still unsolved. What do you think happened?",
+    "vsec": 5.72,
+    "sec": 6.47
+   }
+  ],
+  "credits": {
+   "unsolved_dance__hook": "AI-generated image",
+   "unsolved_dance__grow": "AI-generated image",
+   "unsolved_dance__died": "AI-generated image",
+   "unsolved_dance__shrine": "AI-generated image",
+   "unsolved_dance__theory": "AI-generated image",
+   "unsolved_dance__end": "AI-generated image"
+  }
+ },
+ "ind_dabba": {
+  "title": "MUMBAI'S DABBAWALAS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "ind_dabba__hook",
+    "title": "Mumbai's dabbawalas",
+    "big": "200,000",
+    "bigSub": "lunches a day",
+    "text": "How do they deliver two hundred thousand lunches a day in Mumbai, almost without mistakes?",
+    "vsec": 6.95,
+    "sec": 7.7
+   },
+   {
+    "id": "who",
+    "img": "ind_dabba__who",
+    "title": "The dabbawalas",
+    "big": "1890",
+    "bigSub": "since about",
+    "text": "Meet the dabbawalas. Since about 1890, they have carried home-cooked lunches to office workers.",
+    "vsec": 7.88,
+    "sec": 8.62
+   },
+   {
+    "id": "scale",
+    "img": "ind_dabba__scale",
+    "title": "Huge scale",
+    "big": "5,000",
+    "bigSub": "people",
+    "text": "About five thousand of them move up to two hundred thousand lunch boxes every day.",
+    "vsec": 6.33,
+    "sec": 7.08
+   },
+   {
+    "id": "code",
+    "img": "ind_dabba__code",
+    "title": "Simple codes",
+    "big": "",
+    "bigSub": "",
+    "text": "No computers. Each box carries a simple code of marks, telling the next carrier where it goes.",
+    "vsec": 7.47,
+    "sec": 8.22
+   },
+   {
+    "id": "route",
+    "img": "ind_dabba__route",
+    "title": "Hand to hand",
+    "big": "",
+    "bigSub": "",
+    "text": "Boxes travel by hand, bicycle and train, passing through several hands before they reach the right desk.",
+    "vsec": 8.1,
+    "sec": 8.85
+   },
+   {
+    "id": "end",
+    "img": "ind_dabba__end",
+    "title": "The way back",
+    "big": "",
+    "bigSub": "",
+    "text": "Then the empty boxes make the whole trip back. Would you trust this system with your lunch?",
+    "vsec": 6.33,
+    "sec": 7.08
+   }
+  ],
+  "credits": {
+   "ind_dabba__hook": "AI-generated image",
+   "ind_dabba__who": "AI-generated image",
+   "ind_dabba__scale": "AI-generated image",
+   "ind_dabba__code": "AI-generated image",
+   "ind_dabba__route": "AI-generated image",
+   "ind_dabba__end": "AI-generated image"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);

@@ -2682,12 +2682,12 @@
   ]
  },
  "ind_dabba": {
-  "title": "INDIA UNCOVERED",
+  "title": "MUMBAI'S DABBAWALAS",
   "scenes": [
    {
     "id": "hook",
     "img": "ind_dabba__hook",
-    "title": "India Uncovered",
+    "title": "Mumbai's dabbawalas",
     "big": "200,000",
     "bigSub": "lunches a day",
     "text": "How do they deliver two hundred thousand lunches a day in Mumbai, almost without mistakes?"
@@ -2788,12 +2788,12 @@
   ]
  },
  "ind_ranivav": {
-  "title": "INDIA UNCOVERED",
+  "title": "RANI KI VAV",
   "scenes": [
    {
     "id": "hook",
     "img": "ind_ranivav__hook",
-    "title": "India Uncovered",
+    "title": "Rani ki Vav",
     "big": "",
     "bigSub": "Gujarat",
     "text": "What looks like an upside down temple hidden underground in India?"

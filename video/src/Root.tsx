@@ -605,6 +605,33 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="GizemKtExpiry"
+        component={GizemShort}
+        defaultProps={{ slug: "kt_expiry" }}
+        durationInFrames={gzFrames("kt_expiry")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GizemUnsolvedDance"
+        component={GizemShort}
+        defaultProps={{ slug: "unsolved_dance" }}
+        durationInFrames={gzFrames("unsolved_dance")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GizemIndDabba"
+        component={GizemShort}
+        defaultProps={{ slug: "ind_dabba" }}
+        durationInFrames={gzFrames("ind_dabba")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="GizemBloop"
         component={GizemShort}
         defaultProps={{ slug: "bloop" }}
