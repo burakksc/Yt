@@ -1,0 +1,9 @@
+---
+tags: [fikir, cozy]
+updated: 2026-12-04
+---
+# Cozy göl kenarı evi (kullanıcı isteği 2026-12-04)
+Göl kenarı ev, bahçede ateş yanan mangal/ateş çukuru, çatıya ara sıra konan kuşlar, sıcak aydınlatma, masada şarap kadehleri + mum. Önce tek görüntü, sonra bazı yerleri hareketlendir.
+Aday görseller: `projects/cozy-lake/opt/` (FLUX schnell, 1344x768): A=lakeB (mavi saat), B=lakeC (gün batımı + sis dağlar + ön planda kadeh), C=lake (alacakaranlık, 2. ev + ateş).
+Hareket planı: ateş alevi titremesi, mum alevi, kuş silüetleri uçup çatıya konma, göl dalgası/sis, sicim ışık parıltısı, duman. Wan 2.2 kotası günlük; yoksa yerel katmanlı animasyon (Remotion).
+Ses: ateş çıtırtısı + hafif doğa — CC0/CC-BY ücretsiz kaynaktan (kullanıcı veri vermek istemiyor).
