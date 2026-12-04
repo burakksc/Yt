@@ -77,4 +77,8 @@ There are modules in UNet2DConditionModel that should be kept in float32: []. Ca
 Loading weights:  95%|█████████▌| 187/196 [00:12<00:00, 14.75it/s][A
 Loading weights:  98%|█████████▊| 192/196 [00:12<00:00, 15.75it/s][ALoading weights: 100%|██████████| 196/196 [00:12<00:00, 16.00it/s]
 Loading pipeline components...:  57%|█████▋    | 4/7 [01:33<00:54, 18.32s/it]Loading pipeline components...:  71%|███████▏  | 5/7 [01:54<00:38, 19.24s/it]Loading pipeline components...:  86%|████████▌ | 6/7 [01:54<00:13, 13.28s/it]Loading pipeline components...: 100%|██████████| 7/7 [01:54<00:00,  9.14s/it]Loading pipeline components...: 100%|██████████| 7/7 [01:54<00:00, 16.42s/it]
-  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:15<00:47, 15.89s/it]
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:15<00:47, 15.89s/it] 50%|█████     | 2/4 [00:44<00:46, 23.41s/it] 75%|███████▌  | 3/4 [00:54<00:17, 17.03s/it]100%|██████████| 4/4 [01:14<00:00, 18.24s/it]100%|██████████| 4/4 [01:14<00:00, 18.52s/it]
+saved projects/gizem/ai/ind_dabba/imgs/ind_dabba__hook_s1.png 98
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:08<00:25,  8.42s/it] 50%|█████     | 2/4 [00:16<00:16,  8.24s/it] 75%|███████▌  | 3/4 [00:24<00:08,  8.11s/it]100%|██████████| 4/4 [00:34<00:00,  8.70s/it]100%|██████████| 4/4 [00:34<00:00,  8.52s/it]
+saved projects/gizem/ai/ind_dabba/imgs/ind_dabba__hook_s2.png 70
+  0%|          | 0/4 [00:00<?, ?it/s] 25%|██▌       | 1/4 [00:45<02:16, 45.34s/it] 50%|█████     | 2/4 [01:21<01:19, 39.78s/it]
