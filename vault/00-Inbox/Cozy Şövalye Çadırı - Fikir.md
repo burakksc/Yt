@@ -1,0 +1,6 @@
+# Cozy: nehir kenarı yorgun şövalye çadırı (2026-12-05)
+Kullanıcı atmosferi: nehir kenarı, yorgun şövalye çadırı, taş mangal üstünde Japon usulü çay demleniyor (tetsubin).
+Aday görseller (FLUX schnell, 1344x768): `projects/cozy-knight/opt/` — A gün batımı (altın nehir, zırhlı figür, taş ocak+tetsubin), B mavi saat/gece (dolunay, parlayan çadır, sisli nehir), C sisli şafak (orman, zırh, taş mangal).
+Kurallar: cozy = 4K (Real-ESRGAN → Remotion --scale=2), ses internetten CC0/CC-BY (ben bulurum), ateş = Mixkit gerçek ateş SCREEN blend, tek parça 1 saat 4K <400 MiB.
+Hareket planı: ateş/köz, çay buharı, nehir akışı + sis, kıvılcım/ateşböceği, hafif rüzgarda çadır/ot.
+Bekleyen: kullanıcı A/B/C seçimi + süre.
