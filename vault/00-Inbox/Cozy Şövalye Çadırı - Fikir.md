@@ -4,3 +4,6 @@ Aday görseller (FLUX schnell, 1344x768): `projects/cozy-knight/opt/` — A gün
 Kurallar: cozy = 4K (Real-ESRGAN → Remotion --scale=2), ses internetten CC0/CC-BY (ben bulurum), ateş = Mixkit gerçek ateş SCREEN blend, tek parça 1 saat 4K <400 MiB.
 Hareket planı: ateş/köz, çay buharı, nehir akışı + sis, kıvılcım/ateşböceği, hafif rüzgarda çadır/ot.
 Bekleyen: kullanıcı A/B/C seçimi + süre.
+
+## 2. tur (2026-12-05)
+Kullanıcı ilk turu (A/B/C) beğenmedi. Yeni aday: `projects/cozy-knight/opt2/` — D çay ön planda (tetsubin+kâseler, bulanık çadır/kalkan/nehir), E sonbahar (akçaağaç yaprakları, fener, çadır), F yağmur (çatılı mangal, zırh rafı), G kış (karlı çadır, kılıç+kalkan, ateş).
