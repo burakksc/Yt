@@ -6,43 +6,37 @@
   "baby_beat__hook": {
    "prompt": "a baby's tiny bare feet bouncing on a soft cream blanket in a cozy nursery, warm light, close-up",
    "seeds": [
-    1,
-    2
+    1
    ]
   },
   "baby_beat__beat": {
    "prompt": "a small wooden toy drum with two drumsticks on a nursery floor, warm light, close-up",
    "seeds": [
-    1,
-    2
+    1
    ]
   },
   "baby_beat__newborn": {
    "prompt": "a tiny newborn hand gripping an adult finger, soft blanket, close-up macro",
    "seeds": [
-    1,
-    2
+    1
    ]
   },
   "baby_beat__groove": {
    "prompt": "a baby's small hand shaking a colorful wooden rattle, soft light, close-up",
    "seeds": [
-    1,
-    2
+    1
    ]
   },
   "baby_beat__familiar": {
    "prompt": "a cozy living room with a small speaker on a shelf and an empty baby bouncer chair, warm lamp light, no people",
    "seeds": [
-    1,
-    2
+    1
    ]
   },
   "baby_beat__end": {
    "prompt": "a baby's small hand reaching toward a small speaker on the floor, shallow depth of field, close-up",
    "seeds": [
-    1,
-    2
+    1
    ]
   }
  }
