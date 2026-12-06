@@ -21,7 +21,7 @@ const rnd = (i: number, k: number) => {
 const cyc = (f: number, n: number, ph = 0) => Math.sin((TAU * n * f) / RIVER_FRAMES + ph);
 
 type Glow = { x: number; y: number; w: number; h: number; c: string; op: number; seed: number };
-type FireDef = { x: number; y: number; k: number; file: string; mirror?: boolean; clip?: [number, number, number, number]; opacity?: number };
+type FireDef = { x: number; y: number; k: number; file: string; mirror?: boolean; clip?: [number, number, number, number]; opacity?: number; sx?: number };
 type Water = { poly: [number, number][]; y0: number; y1: number; amp: number; step?: number };
 type SceneCfg = {
   img: string;
@@ -39,9 +39,10 @@ type SceneCfg = {
 const SCENES: Record<"H" | "K", SceneCfg> = {
   H: {
     img: "cozy-river/H.jpg",
-    fires: [{ x: 776, y: 618, k: 0.21, file: "cozy-lake/fire_loopA.mp4" }],
+    fires: [{ x: 776, y: 618, k: 0.21, sx: 1.3, file: "cozy-lake/fire_loopA.mp4" }],
     glows: [
       { x: 776, y: 600, w: 460, h: 300, c: "255,130,30", op: 0.85, seed: 1 },
+      { x: 776, y: 614, w: 250, h: 70, c: "255,90,20", op: 0.95, seed: 4 },
       { x: 738, y: 462, w: 170, h: 130, c: "255,150,50", op: 0.45, seed: 2 },
     ],
     water: [
@@ -76,7 +77,7 @@ const SCENES: Record<"H" | "K", SceneCfg> = {
   },
 };
 
-const FireClip: React.FC<FireDef> = ({ file, x, y, k, mirror, opacity, clip }) => {
+const FireClip: React.FC<FireDef> = ({ file, x, y, k, mirror, opacity, clip, sx }) => {
   const CX = mirror ? 1280 - 570 : 570;
   const inner = (
     <OffthreadVideo
@@ -85,6 +86,7 @@ const FireClip: React.FC<FireDef> = ({ file, x, y, k, mirror, opacity, clip }) =
       style={{
         position: "absolute", left: x - CX * k - (clip ? clip[0] : 0), top: y - 680 * k - (clip ? clip[1] : 0),
         width: 1280 * k, height: 720 * k, mixBlendMode: "screen", opacity: opacity ?? 1,
+        transform: sx ? `scaleX(${sx})` : undefined, transformOrigin: `${CX * k}px ${680 * k}px`,
         filter: "contrast(1.55) brightness(0.9) saturate(1.1)",
         WebkitMaskImage: "linear-gradient(to bottom, #000 0%, #000 62%, transparent 86%)",
         maskImage: "linear-gradient(to bottom, #000 0%, #000 62%, transparent 86%)",
