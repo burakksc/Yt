@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, dramatic natural light, 35mm lens, high detail, no faces, no people faces, no text, no logos",
+ "items": {
+  "gates_of_hell__hook": {
+   "prompt": "a huge glowing fiery crater in a dark desert at night, intense orange flames filling the pit, dramatic wide shot, black sky",
+   "seeds": [
+    1
+   ]
+  },
+  "gates_of_hell__size": {
+   "prompt": "aerial view of a large round crater with flames across its floor in a desert at dusk",
+   "seeds": [
+    1
+   ]
+  },
+  "gates_of_hell__story": {
+   "prompt": "a lone old industrial drilling rig silhouette in a flat desert at dusk, orange horizon",
+   "seeds": [
+    1
+   ]
+  },
+  "gates_of_hell__dispute": {
+   "prompt": "a dark desert at night seen from far away with one bright orange glowing crater on the horizon, stars above",
+   "seeds": [
+    1
+   ]
+  },
+  "gates_of_hell__explorer": {
+   "prompt": "a lone explorer in a silver heat-proof suit and helmet seen from behind standing at the edge of a burning crater at night",
+   "seeds": [
+    1
+   ]
+  },
+  "gates_of_hell__end": {
+   "prompt": "close-up of orange flames flickering at the rim of a desert crater, drifting embers, deep blue night sky",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}
