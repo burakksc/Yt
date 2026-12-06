@@ -3051,5 +3051,58 @@
     "text": "But some experts still disagree. What do you think happened that night?"
    }
   ]
+ },
+ "isdal_woman": {
+  "title": "ISDAL WOMAN",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "isdal_woman__hook",
+    "title": "Isdal Woman",
+    "big": "1970",
+    "bigSub": "Norway",
+    "text": "In 1970, a woman was found burned in a remote Norwegian valley, and no one has ever learned her name."
+   },
+   {
+    "id": "found",
+    "img": "isdal_woman__found",
+    "title": "Isdalen",
+    "big": "29 Nov 1970",
+    "bigSub": "near Bergen",
+    "text": "Hikers found her body in the Isdalen valley, near Bergen, on November twenty-ninth, nineteen seventy."
+   },
+   {
+    "id": "labels",
+    "img": "isdal_woman__labels",
+    "title": "No labels",
+    "big": "",
+    "bigSub": "",
+    "text": "Police found that the labels on her clothes and bottles had been scraped off."
+   },
+   {
+    "id": "hotels",
+    "img": "isdal_woman__hotels",
+    "title": "Many names",
+    "big": "",
+    "bigSub": "",
+    "text": "She had stayed in hotels across Norway under different names, and left two suitcases at a Bergen train station."
+   },
+   {
+    "id": "cause",
+    "img": "isdal_woman__cause",
+    "title": "The cause",
+    "big": "",
+    "bigSub": "",
+    "text": "She died of carbon monoxide poisoning and a sleeping pill overdose. Suicide, murder, espionage: no theory has been proven."
+   },
+   {
+    "id": "end",
+    "img": "isdal_woman__end",
+    "title": "Still unknown",
+    "big": "2016",
+    "bigSub": "",
+    "text": "Police reopened the case in twenty sixteen, hoping new DNA tests will reveal who she was."
+   }
+  ]
  }
 }

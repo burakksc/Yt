@@ -3448,6 +3448,79 @@ export const STORIES: Record<string, MyStory> = {
    "dyatlov__aval": "AI-generated illustration",
    "dyatlov__end": "AI-generated illustration"
   }
+ },
+ "isdal_woman": {
+  "title": "ISDAL WOMAN",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "isdal_woman__hook",
+    "title": "Isdal Woman",
+    "big": "1970",
+    "bigSub": "Norway",
+    "text": "In 1970, a woman was found burned in a remote Norwegian valley, and no one has ever learned her name.",
+    "vsec": 8.62,
+    "sec": 9.38
+   },
+   {
+    "id": "found",
+    "img": "isdal_woman__found",
+    "title": "Isdalen",
+    "big": "29 Nov 1970",
+    "bigSub": "near Bergen",
+    "text": "Hikers found her body in the Isdalen valley, near Bergen, on November twenty-ninth, nineteen seventy.",
+    "vsec": 7.92,
+    "sec": 8.68
+   },
+   {
+    "id": "labels",
+    "img": "isdal_woman__labels",
+    "title": "No labels",
+    "big": "",
+    "bigSub": "",
+    "text": "Police found that the labels on her clothes and bottles had been scraped off.",
+    "vsec": 5.47,
+    "sec": 6.22
+   },
+   {
+    "id": "hotels",
+    "img": "isdal_woman__hotels",
+    "title": "Many names",
+    "big": "",
+    "bigSub": "",
+    "text": "She had stayed in hotels across Norway under different names, and left two suitcases at a Bergen train station.",
+    "vsec": 8.15,
+    "sec": 8.9
+   },
+   {
+    "id": "cause",
+    "img": "isdal_woman__cause",
+    "title": "The cause",
+    "big": "",
+    "bigSub": "",
+    "text": "She died of carbon monoxide poisoning and a sleeping pill overdose. Suicide, murder, espionage: no theory has been proven.",
+    "vsec": 10.15,
+    "sec": 10.9
+   },
+   {
+    "id": "end",
+    "img": "isdal_woman__end",
+    "title": "Still unknown",
+    "big": "2016",
+    "bigSub": "",
+    "text": "Police reopened the case in twenty sixteen, hoping new DNA tests will reveal who she was.",
+    "vsec": 7.38,
+    "sec": 8.12
+   }
+  ],
+  "credits": {
+   "isdal_woman__hook": "AI-generated illustration",
+   "isdal_woman__found": "AI-generated illustration",
+   "isdal_woman__labels": "AI-generated illustration",
+   "isdal_woman__hotels": "AI-generated illustration",
+   "isdal_woman__cause": "AI-generated illustration",
+   "isdal_woman__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);

@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, cold moody blue hour, dramatic natural light, 35mm lens, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "isdal_woman__hook": {
+   "prompt": "a single old brown leather suitcase standing alone on a misty snowy rocky valley floor at dawn, cold fog, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "isdal_woman__found": {
+   "prompt": "a remote forested Norwegian valley with a rocky hillside and bare birch trees in thick fog, late November, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "isdal_woman__labels": {
+   "prompt": "close-up of an empty glass medicine bottle with a scraped blank label on a stone, cold blue light, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "isdal_woman__hotels": {
+   "prompt": "row of old brass hotel room keys on a dark wooden counter, dim lamp light, no text, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "isdal_woman__cause": {
+   "prompt": "a lonely empty hiking trail winding up a foggy hillside at dusk with a single faint light, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "isdal_woman__end": {
+   "prompt": "a train station locker row in a dim old railway station, one locker door slightly open, moody light, no text, no people",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}
