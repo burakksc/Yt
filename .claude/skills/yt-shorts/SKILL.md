@@ -32,3 +32,6 @@ Kaynak video notuna "Shorts" alt başlığıyla link + kendi video notu (`format
 
 ## Güvenli yayın standardı (zorunlu, 2026-11-21)
 Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kontrol Listesi.md` ile uyumlu olmalı: önce kamu malı/CC0 görsel, sonra CC BY; sahne sahne atıflı açıklama (`scripts/media/gizem_credits.py <slug> --nolinks`); AI/sentetik etiketi; başlık yanıltıcı değil; teslimde risk özeti. Lisansı doğrulanamayan görsel kullanılmaz.
+
+## Hızlı yol (2026-12-06)
+`scripts/shorts/make_short.sh <slug>`: stories.json + prompts.json hazırsa ses → görsel → hazırlık → render (crf 23, tek adım) → faststart remux. Aynı anda tek render; Shorts ≤60 sn.
