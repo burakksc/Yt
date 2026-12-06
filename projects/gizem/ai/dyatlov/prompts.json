@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, freezing blue hour, dramatic natural light, 35mm lens, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "dyatlov__hook": {
+   "prompt": "close-up photograph of a torn bright orange tent half-buried in deep snow on a dark mountain slope at dusk, one vivid orange object, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "dyatlov__trip": {
+   "prompt": "photorealistic wide shot of the snowy northern Ural mountain ridge at blue hour, cold haze, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "dyatlov__tent": {
+   "prompt": "single line of footprints in deep snow leading downhill toward a distant dark pine forest, moonlit, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "dyatlov__legend": {
+   "prompt": "old yellowed paperwork folder and a vintage desk lamp on a dark wooden desk, unreadable paper, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "dyatlov__aval": {
+   "prompt": "snow-covered mountain slope with a faint fresh crack line in the snow beneath a cloudy sky, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "dyatlov__end": {
+   "prompt": "empty snowy mountain pass at dawn with soft fog and a faint light on the horizon, no people",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

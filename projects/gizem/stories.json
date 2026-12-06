@@ -2998,5 +2998,58 @@
     "text": "So which one is truly first? Nobody can prove it."
    }
   ]
+ },
+ "dyatlov": {
+  "title": "DYATLOV PASS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "dyatlov__hook",
+    "title": "Dyatlov Pass",
+    "big": "1959",
+    "bigSub": "Northern Urals",
+    "text": "Why did nine hikers slash their own tent open from the inside, and run into the freezing dark?"
+   },
+   {
+    "id": "trip",
+    "img": "dyatlov__trip",
+    "title": "February 1959",
+    "big": "10",
+    "bigSub": "one turned back",
+    "text": "In February 1959, a student group was crossing the northern Urals. Ten set out, and one turned back."
+   },
+   {
+    "id": "tent",
+    "img": "dyatlov__tent",
+    "title": "The tent",
+    "big": "",
+    "bigSub": "",
+    "text": "Searchers later found the tent torn open and footprints heading downhill, some in socks, some barefoot."
+   },
+   {
+    "id": "legend",
+    "img": "dyatlov__legend",
+    "title": "Legends",
+    "big": "",
+    "bigSub": "no evidence",
+    "text": "The Soviet inquiry blamed a compelling natural force. Yetis, UFOs, secret weapons? Legends, with no evidence."
+   },
+   {
+    "id": "aval",
+    "img": "dyatlov__aval",
+    "title": "2020 / 2021",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2020, Russian prosecutors named an avalanche. In 2021, Swiss researchers showed a small slab avalanche was plausible."
+   },
+   {
+    "id": "end",
+    "img": "dyatlov__end",
+    "title": "Still debated",
+    "big": "",
+    "bigSub": "",
+    "text": "But some experts still disagree. What do you think happened that night?"
+   }
+  ]
  }
 }
