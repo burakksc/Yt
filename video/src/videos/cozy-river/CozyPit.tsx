@@ -13,7 +13,8 @@ export const CozyRiverN: React.FC = () => {
   const camS = 1.012 + 0.01 * cyc(f, 1), camX = 5 * cyc(f, 1, 1);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <div style={{ position: "absolute", left: 0, top: 0, width: 1344, height: 768, transform: `scale(${1.4286 * camS}) translateX(${camX}px)`, transformOrigin: "50% 60%", overflow: "hidden" }}>
+      <div style={{ position: "absolute", left: 0, top: 0, width: 1344, height: 768, transform: "scale(1.4286)", transformOrigin: "0 0", overflow: "hidden" }}>
+      <div style={{ position: "absolute", inset: 0, transform: `scale(${camS}) translateX(${camX}px)`, transformOrigin: "50% 60%" }}>
         <img src={staticFile("cozy-river/N4k.jpg")} style={{ position: "absolute", width: 1344, height: 768 }} />
         <div style={{ position: "absolute", left: FX - 330, top: 330, width: 660, height: 330, mixBlendMode: "screen", opacity: 0.6 * fl,
           background: "radial-gradient(ellipse at 50% 45%, rgba(255,130,40,0.55), rgba(255,100,20,0.1) 55%, transparent 72%)" }} />
@@ -29,6 +30,7 @@ export const CozyRiverN: React.FC = () => {
             boxShadow: "0 0 5px 1px rgba(255,140,40,0.9)", opacity: Math.sin(Math.PI * t) * 0.85 }} />;
         })}
         <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 58%, rgba(0,0,0,0.35))" }} />
+      </div>
       </div>
     </AbsoluteFill>
   );
