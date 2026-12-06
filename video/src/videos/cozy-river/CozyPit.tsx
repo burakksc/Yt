@@ -4,7 +4,7 @@ import { AbsoluteFill, OffthreadVideo, staticFile, useCurrentFrame } from "remot
 // Scene N: lake-shore stone fire pit, real bonfire footage (20 s seamless loop = 600 frames @ 30 fps)
 export const PIT_LOOP = 600;
 const TAU = Math.PI * 2;
-const FX = 700, FY = 480, K = 0.5, CX = 570;
+const FX = 700, FY = 529, K = 0.5, CX = 570;
 const cyc = (f: number, n: number, ph = 0) => Math.sin((TAU * n * f) / PIT_LOOP + ph);
 
 export const CozyRiverN: React.FC = () => {
@@ -20,9 +20,9 @@ export const CozyRiverN: React.FC = () => {
           background: "radial-gradient(ellipse at 50% 45%, rgba(255,130,40,0.55), rgba(255,100,20,0.1) 55%, transparent 72%)" }} />
         <OffthreadVideo src={staticFile("cozy-lake/fire_loopA.mp4")} muted
           style={{ position: "absolute", left: FX - CX * K, top: FY - 680 * K, width: 1280 * K, height: 720 * K, mixBlendMode: "screen",
-            filter: "contrast(1.4) brightness(0.95)",
-            WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 16%, #000 70%, transparent 90%)",
-            maskImage: "linear-gradient(to bottom, transparent 0%, #000 16%, #000 70%, transparent 90%)" }} />
+            filter: "contrast(1.7) brightness(0.9)",
+            WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 10%, #000 34%, transparent 50%)",
+            maskImage: "linear-gradient(to bottom, transparent 0%, #000 10%, #000 34%, transparent 50%)" }} />
         {Array.from({ length: 12 }, (_, i) => {
           const c = 1 + (i % 3), t = ((f * c) / PIT_LOOP + i * 0.137) % 1;
           const x = FX + 16 * Math.sin(TAU * (i * 0.37 + t * 2)) + (i % 5 - 2) * 8, y = 470 - t * 230;
