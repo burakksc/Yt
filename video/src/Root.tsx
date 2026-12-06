@@ -22,6 +22,7 @@ import { CozyRoom, ROOM_FPS, ROOM_FRAMES } from "./videos/cozy-room";
 import { CozyLakeB, LAKE_FPS, LAKE_FRAMES } from "./videos/cozy-lake";
 import { StovePreview, STOVE_FRAMES } from "./videos/cozy-river/StovePreview";
 import { PitPreview, PIT_FRAMES } from "./videos/cozy-river/PitPreview";
+import { CozyRiverN } from "./videos/cozy-river/CozyPit";
 import { FirePreview, PREV_FRAMES } from "./videos/cozy-river/FirePreview";
 import { CozyRiverH, CozyRiverK, RIVER_FPS, RIVER_FRAMES } from "./videos/cozy-river";
 import { BRAN_FPS, BRAN_FRAMES } from "./videos/bran/story";
@@ -65,6 +66,7 @@ export const RemotionRoot: React.FC = () => {
     <>
       <Composition id="StovePreview" component={StovePreview} durationInFrames={STOVE_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="PitPreview" component={PitPreview} durationInFrames={PIT_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="CozyRiverN" component={CozyRiverN} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="FirePreview" component={FirePreview} durationInFrames={PREV_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="CozyRiverH" component={CozyRiverH} durationInFrames={RIVER_FRAMES} fps={RIVER_FPS} width={1920} height={1080} />
       <Composition id="CozyRiverK" component={CozyRiverK} durationInFrames={RIVER_FRAMES} fps={RIVER_FPS} width={1920} height={1080} />
@@ -636,6 +638,15 @@ export const RemotionRoot: React.FC = () => {
         component={GizemShort}
         defaultProps={{ slug: "ind_dabba" }}
         durationInFrames={gzFrames("ind_dabba")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GizemBabyBeat"
+        component={GizemShort}
+        defaultProps={{ slug: "baby_beat" }}
+        durationInFrames={gzFrames("baby_beat")}
         fps={30}
         width={1080}
         height={1920}

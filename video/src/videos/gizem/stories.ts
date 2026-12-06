@@ -3156,6 +3156,79 @@ export const STORIES: Record<string, MyStory> = {
    "ind_dabba__route": "AI-generated image",
    "ind_dabba__end": "AI-generated image"
   }
+ },
+ "baby_beat": {
+  "title": "WHY BABIES REACT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "baby_beat__hook",
+    "title": "Why babies react",
+    "big": "",
+    "bigSub": "",
+    "text": "Why do babies freeze, bounce, or light up the moment a certain song starts?",
+    "vsec": 5.72,
+    "sec": 6.47
+   },
+   {
+    "id": "beat",
+    "img": "baby_beat__beat",
+    "title": "The beat",
+    "big": "",
+    "bigSub": "",
+    "text": "Research suggests it's less about the melody, and more about the beat.",
+    "vsec": 5.42,
+    "sec": 6.17
+   },
+   {
+    "id": "newborn",
+    "img": "baby_beat__newborn",
+    "title": "Newborns",
+    "big": "",
+    "bigSub": "",
+    "text": "Even newborns can pick out a steady pulse. In one study, their brains reacted when an expected beat went missing.",
+    "vsec": 8.78,
+    "sec": 9.53
+   },
+   {
+    "id": "groove",
+    "img": "baby_beat__groove",
+    "title": "Groove",
+    "big": "",
+    "bigSub": "",
+    "text": "Rhythms with a little surprise, at a pace close to natural tapping, make the body want to move. Scientists call it groove.",
+    "vsec": 9.05,
+    "sec": 9.8
+   },
+   {
+    "id": "familiar",
+    "img": "baby_beat__familiar",
+    "title": "Familiar songs",
+    "big": "",
+    "bigSub": "",
+    "text": "And familiar songs get even more movement, like the ones playing at home all day.",
+    "vsec": 6.08,
+    "sec": 6.83
+   },
+   {
+    "id": "end",
+    "img": "baby_beat__end",
+    "title": "They just react",
+    "big": "",
+    "bigSub": "",
+    "text": "But babies don't actually keep time, they just react. Which song grabs your attention?",
+    "vsec": 6.35,
+    "sec": 7.1
+   }
+  ],
+  "credits": {
+   "baby_beat__hook": "AI-generated illustration",
+   "baby_beat__beat": "AI-generated illustration",
+   "baby_beat__newborn": "AI-generated illustration",
+   "baby_beat__groove": "AI-generated illustration",
+   "baby_beat__familiar": "AI-generated illustration",
+   "baby_beat__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
