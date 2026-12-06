@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, ultra high detail, 35mm lens, no faces, no people, no text, no logos",
+ "items": {
+  "game_realism__hook": {
+   "prompt": "photorealistic rainy neon-lit city street at night, wet asphalt with sharp reflections of lights, a parked car, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "game_realism__light": {
+   "prompt": "a single sharp sunbeam through a window lighting floating dust in a dim old room, realistic light and shadow, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "game_realism__lumen": {
+   "prompt": "a sunlit living room with warm sunset light and long soft shadows across the floor and furniture, realistic global illumination, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "game_realism__nanite": {
+   "prompt": "extreme macro close-up of weathered ancient carved stone surface with incredibly fine detail and cracks, sharp focus, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "game_realism__ai": {
+   "prompt": "close-up of a glowing modern graphics card inside a dark computer case with soft cyan lights, product photo, no text, no logos",
+   "seeds": [
+    1
+   ]
+  },
+  "game_realism__end": {
+   "prompt": "a wet rainy street corner at night with glowing shop windows and a car headlights reflections, ultra realistic photo, no people",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

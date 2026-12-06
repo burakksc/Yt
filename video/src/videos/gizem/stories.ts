@@ -3521,6 +3521,79 @@ export const STORIES: Record<string, MyStory> = {
    "isdal_woman__cause": "AI-generated illustration",
    "isdal_woman__end": "AI-generated illustration"
   }
+ },
+ "game_realism": {
+  "title": "GAMES LOOK REAL",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "game_realism__hook",
+    "title": "Games vs Reality",
+    "big": "",
+    "bigSub": "",
+    "text": "Modern games can look almost like real life. What is the technology behind it?",
+    "vsec": 6.3,
+    "sec": 7.05
+   },
+   {
+    "id": "light",
+    "img": "game_realism__light",
+    "title": "Ray tracing",
+    "big": "",
+    "bigSub": "light simulation",
+    "text": "First, light. Ray tracing simulates how light bounces, and path tracing follows its whole journey through a scene.",
+    "vsec": 8.5,
+    "sec": 9.25
+   },
+   {
+    "id": "lumen",
+    "img": "game_realism__lumen",
+    "title": "Lumen",
+    "big": "UE5",
+    "bigSub": "dynamic lighting",
+    "text": "Unreal Engine 5's Lumen updates lighting on the fly, so light can change as the scene changes.",
+    "vsec": 7.53,
+    "sec": 8.28
+   },
+   {
+    "id": "nanite",
+    "img": "game_realism__nanite",
+    "title": "Nanite",
+    "big": "",
+    "bigSub": "film-quality detail",
+    "text": "Nanite lets games use film-quality models with extremely fine detail.",
+    "vsec": 5.88,
+    "sec": 6.62
+   },
+   {
+    "id": "ai",
+    "img": "game_realism__ai",
+    "title": "DLSS",
+    "big": "AI",
+    "bigSub": "neural rendering",
+    "text": "Then AI steps in. DLSS began as a speed boost, and Nvidia now calls DLSS 5 neural rendering, though early previews drew uncanny valley complaints.",
+    "vsec": 13.35,
+    "sec": 14.1
+   },
+   {
+    "id": "end",
+    "img": "game_realism__end",
+    "title": "Real or game?",
+    "big": "",
+    "bigSub": "",
+    "text": "Games keep getting closer to real life. Can you still tell the difference?",
+    "vsec": 5.53,
+    "sec": 6.28
+   }
+  ],
+  "credits": {
+   "game_realism__hook": "AI-generated illustration",
+   "game_realism__light": "AI-generated illustration",
+   "game_realism__lumen": "AI-generated illustration",
+   "game_realism__nanite": "AI-generated illustration",
+   "game_realism__ai": "AI-generated illustration",
+   "game_realism__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);

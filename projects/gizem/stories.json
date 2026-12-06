@@ -3104,5 +3104,58 @@
     "text": "Police reopened the case in twenty sixteen, hoping new DNA tests will reveal who she was."
    }
   ]
+ },
+ "game_realism": {
+  "title": "GAMES LOOK REAL",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "game_realism__hook",
+    "title": "Games vs Reality",
+    "big": "",
+    "bigSub": "",
+    "text": "Modern games can look almost like real life. What is the technology behind it?"
+   },
+   {
+    "id": "light",
+    "img": "game_realism__light",
+    "title": "Ray tracing",
+    "big": "",
+    "bigSub": "light simulation",
+    "text": "First, light. Ray tracing simulates how light bounces, and path tracing follows its whole journey through a scene."
+   },
+   {
+    "id": "lumen",
+    "img": "game_realism__lumen",
+    "title": "Lumen",
+    "big": "UE5",
+    "bigSub": "dynamic lighting",
+    "text": "Unreal Engine 5's Lumen updates lighting on the fly, so light can change as the scene changes."
+   },
+   {
+    "id": "nanite",
+    "img": "game_realism__nanite",
+    "title": "Nanite",
+    "big": "",
+    "bigSub": "film-quality detail",
+    "text": "Nanite lets games use film-quality models with extremely fine detail."
+   },
+   {
+    "id": "ai",
+    "img": "game_realism__ai",
+    "title": "DLSS",
+    "big": "AI",
+    "bigSub": "neural rendering",
+    "text": "Then AI steps in. DLSS began as a speed boost, and Nvidia now calls DLSS 5 neural rendering, though early previews drew uncanny valley complaints."
+   },
+   {
+    "id": "end",
+    "img": "game_realism__end",
+    "title": "Real or game?",
+    "big": "",
+    "bigSub": "",
+    "text": "Games keep getting closer to real life. Can you still tell the difference?"
+   }
+  ]
  }
 }
