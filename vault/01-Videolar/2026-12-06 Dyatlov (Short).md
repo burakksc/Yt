@@ -1,6 +1,6 @@
 ---
 tags: [video, short, gizem]
-durum: yapıldı ve gönderildi (2026-12-06)
+durum: senaryo hazır; ses, görsel ve render bekliyor
 tarih: 2026-12-06
 konu: Dyatlov Geçidi (1959)
 format: YouTube Short (EN AI ses, ≤46 sn)
