@@ -1,3 +1,11 @@
+---
+tags: [skill-feedback]
+skill: yt-video
+date: 2026-12-06
+type: kullanıcı-düzeltmesi
+severity: yüksek
+status: açık
+---
 # Feedback — Cozy video ateş kompozisyonu
 - Skill: yt-video
 - Olay: Boyalı sahnenin üstüne gerçek ateş klibini screen blend ile bindirmek 3 denemede de "şeffaf odun / yapay" çıktı.
