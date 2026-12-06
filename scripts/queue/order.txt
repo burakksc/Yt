@@ -49,4 +49,3 @@ unsolved_dance
 ind_dabba
 ind_kuldhara
 ind_ranivav
-baby_beat

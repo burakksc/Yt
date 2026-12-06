@@ -1,7 +1,7 @@
 ---
 tags: [video, short, bilim]
 slug: baby_beat
-durum: senaryo onay bekliyor
+durum: İPTAL (kullanıcı 2026-12-06)
 ---
 # Bebekler neden bazı şarkılara tepki verir (Short)
 Fikir: kullanıcı — "güncel rap/hiphop şarkıları bebeklerin ilgisini çekiyor, neden?" Doğrudan rap çalışması YOK; "güçlü ritim" olarak anlat. Şarkı çalma (telif). Studio: çocuklara özel = Hayır (anlatım ebeveynlere).
