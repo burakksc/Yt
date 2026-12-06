@@ -60,9 +60,9 @@ const SCENES: Record<"H" | "K", SceneCfg> = {
   },
   K: {
     img: "cozy-river/K.jpg",
-    fires: [{ x: 905, y: 392, k: 0.07, file: "cozy-lake/fire_loopB.mp4", clip: [880, 340, 50, 58], opacity: 0.6 }],
+    fires: [],
     glows: [
-      { x: 905, y: 365, w: 260, h: 220, c: "255,150,50", op: 0.4, seed: 3 },
+      { x: 905, y: 375, w: 240, h: 200, c: "255,165,70", op: 0.5, seed: 3 },
       { x: 487, y: 405, w: 110, h: 110, c: "255,190,100", op: 0.7, seed: 5 },
       { x: 642, y: 394, w: 100, h: 100, c: "255,190,100", op: 0.7, seed: 6 },
       { x: 1155, y: 540, w: 190, h: 190, c: "255,170,60", op: 0.5, seed: 7 },
