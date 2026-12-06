@@ -3375,6 +3375,79 @@ export const STORIES: Record<string, MyStory> = {
    "oldest_xmas_market__strasbourg": "AI-generated illustration",
    "oldest_xmas_market__end": "AI-generated illustration"
   }
+ },
+ "dyatlov": {
+  "title": "DYATLOV PASS",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "dyatlov__hook",
+    "title": "Dyatlov Pass",
+    "big": "1959",
+    "bigSub": "Northern Urals",
+    "text": "Why did nine hikers slash their own tent open from the inside, and run into the freezing dark?",
+    "vsec": 7.38,
+    "sec": 8.12
+   },
+   {
+    "id": "trip",
+    "img": "dyatlov__trip",
+    "title": "February 1959",
+    "big": "10",
+    "bigSub": "one turned back",
+    "text": "In February 1959, a student group was crossing the northern Urals. Ten set out, and one turned back.",
+    "vsec": 9.12,
+    "sec": 9.88
+   },
+   {
+    "id": "tent",
+    "img": "dyatlov__tent",
+    "title": "The tent",
+    "big": "",
+    "bigSub": "",
+    "text": "Searchers later found the tent torn open and footprints heading downhill, some in socks, some barefoot.",
+    "vsec": 7.75,
+    "sec": 8.5
+   },
+   {
+    "id": "legend",
+    "img": "dyatlov__legend",
+    "title": "Legends",
+    "big": "",
+    "bigSub": "no evidence",
+    "text": "The Soviet inquiry blamed a compelling natural force. Yetis, UFOs, secret weapons? Legends, with no evidence.",
+    "vsec": 9.65,
+    "sec": 10.4
+   },
+   {
+    "id": "aval",
+    "img": "dyatlov__aval",
+    "title": "2020 / 2021",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2020, Russian prosecutors named an avalanche. In 2021, Swiss researchers showed a small slab avalanche was plausible.",
+    "vsec": 11.05,
+    "sec": 11.8
+   },
+   {
+    "id": "end",
+    "img": "dyatlov__end",
+    "title": "Still debated",
+    "big": "",
+    "bigSub": "",
+    "text": "But some experts still disagree. What do you think happened that night?",
+    "vsec": 4.95,
+    "sec": 5.7
+   }
+  ],
+  "credits": {
+   "dyatlov__hook": "AI-generated illustration",
+   "dyatlov__trip": "AI-generated illustration",
+   "dyatlov__tent": "AI-generated illustration",
+   "dyatlov__legend": "AI-generated illustration",
+   "dyatlov__aval": "AI-generated illustration",
+   "dyatlov__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
