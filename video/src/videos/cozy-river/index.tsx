@@ -39,9 +39,9 @@ type SceneCfg = {
 const SCENES: Record<"H" | "K", SceneCfg> = {
   H: {
     img: "cozy-river/H.jpg",
-    fires: [{ x: 776, y: 608, k: 0.22, file: "cozy-lake/fire_loopA.mp4" }],
+    fires: [{ x: 776, y: 618, k: 0.21, file: "cozy-lake/fire_loopA.mp4" }],
     glows: [
-      { x: 776, y: 585, w: 380, h: 300, c: "255,140,40", op: 0.5, seed: 1 },
+      { x: 776, y: 600, w: 460, h: 300, c: "255,130,30", op: 0.85, seed: 1 },
       { x: 738, y: 462, w: 170, h: 130, c: "255,150,50", op: 0.45, seed: 2 },
     ],
     water: [
@@ -85,6 +85,9 @@ const FireClip: React.FC<FireDef> = ({ file, x, y, k, mirror, opacity, clip }) =
       style={{
         position: "absolute", left: x - CX * k - (clip ? clip[0] : 0), top: y - 680 * k - (clip ? clip[1] : 0),
         width: 1280 * k, height: 720 * k, mixBlendMode: "screen", opacity: opacity ?? 1,
+        filter: "contrast(1.55) brightness(0.9) saturate(1.1)",
+        WebkitMaskImage: "linear-gradient(to bottom, #000 0%, #000 62%, transparent 86%)",
+        maskImage: "linear-gradient(to bottom, #000 0%, #000 62%, transparent 86%)",
       }}
     />
   );
