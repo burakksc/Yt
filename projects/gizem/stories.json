@@ -2839,5 +2839,58 @@
     "text": "Today it is a UNESCO World Heritage Site. Would you walk down these steps?"
    }
   ]
+ },
+ "baby_beat": {
+  "title": "WHY BABIES REACT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "baby_beat__hook",
+    "title": "Why babies react",
+    "big": "",
+    "bigSub": "",
+    "text": "Why do babies freeze, bounce, or light up the moment a certain song starts?"
+   },
+   {
+    "id": "beat",
+    "img": "baby_beat__beat",
+    "title": "The beat",
+    "big": "",
+    "bigSub": "",
+    "text": "Research suggests it's less about the melody, and more about the beat."
+   },
+   {
+    "id": "newborn",
+    "img": "baby_beat__newborn",
+    "title": "Newborns",
+    "big": "",
+    "bigSub": "",
+    "text": "Even newborns can pick out a steady pulse. In one study, their brains reacted when an expected beat went missing."
+   },
+   {
+    "id": "groove",
+    "img": "baby_beat__groove",
+    "title": "Groove",
+    "big": "",
+    "bigSub": "",
+    "text": "Rhythms with a little surprise, at a pace close to natural tapping, make the body want to move. Scientists call it groove."
+   },
+   {
+    "id": "familiar",
+    "img": "baby_beat__familiar",
+    "title": "Familiar songs",
+    "big": "",
+    "bigSub": "",
+    "text": "And familiar songs get even more movement, like the ones playing at home all day."
+   },
+   {
+    "id": "end",
+    "img": "baby_beat__end",
+    "title": "They just react",
+    "big": "",
+    "bigSub": "",
+    "text": "But babies don't actually keep time, they just react. Which song grabs your attention?"
+   }
+  ]
  }
 }

@@ -1,0 +1,49 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "flat children's picture-book gouache painting, bold simple shapes, visible brush strokes, limited warm palette, illustration, no text, no letters, no faces",
+ "items": {
+  "baby_beat__hook": {
+   "prompt": "a baby bouncing in a wooden crib seen from behind, colorful sound waves swirling around, warm nursery",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "baby_beat__beat": {
+   "prompt": "a small toy drum on a wooden floor with glowing rings spreading outward from it",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "baby_beat__newborn": {
+   "prompt": "a swaddled newborn asleep seen from above with the face turned away, soft rhythmic ripples in the air",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "baby_beat__groove": {
+   "prompt": "a toy xylophone and a shaker with zigzag musical notes floating in the air, playful",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "baby_beat__familiar": {
+   "prompt": "cozy living room with a speaker on a shelf and a baby in a bouncer seen from behind",
+   "seeds": [
+    1,
+    2
+   ]
+  },
+  "baby_beat__end": {
+   "prompt": "a tiny baby hand reaching toward a speaker with scattered glowing beat dots around",
+   "seeds": [
+    1,
+    2
+   ]
+  }
+ }
+}
