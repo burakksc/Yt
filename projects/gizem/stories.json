@@ -2945,5 +2945,58 @@
     "text": "Now its flames are weakening as gas is captured nearby. Will the Door to Hell finally go out?"
    }
   ]
+ },
+ "oldest_xmas_market": {
+  "title": "OLDEST CHRISTMAS MARKET",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "oldest_xmas_market__hook",
+    "title": "Oldest?",
+    "big": "",
+    "bigSub": "Europe",
+    "text": "Which Christmas market is the oldest? Historians still argue."
+   },
+   {
+    "id": "vienna",
+    "img": "oldest_xmas_market__vienna",
+    "title": "Vienna",
+    "big": "1298",
+    "bigSub": "December market, disputed",
+    "text": "Vienna is said to have held a December market in 1298, though the city itself questions that."
+   },
+   {
+    "id": "bautzen",
+    "img": "oldest_xmas_market__bautzen",
+    "title": "Bautzen",
+    "big": "1384",
+    "bigSub": "",
+    "text": "Bautzen's market is tied to the year 1384."
+   },
+   {
+    "id": "dresden",
+    "img": "oldest_xmas_market__dresden",
+    "title": "Dresden",
+    "big": "1434",
+    "bigSub": "Striezelmarkt",
+    "text": "Dresden's Striezelmarkt was first recorded in 1434, and is often called the oldest."
+   },
+   {
+    "id": "strasbourg",
+    "img": "oldest_xmas_market__strasbourg",
+    "title": "Strasbourg",
+    "big": "1570",
+    "bigSub": "",
+    "text": "Strasbourg has held its Christmas market since 1570."
+   },
+   {
+    "id": "end",
+    "img": "oldest_xmas_market__end",
+    "title": "Which is first?",
+    "big": "",
+    "bigSub": "",
+    "text": "So which one is truly first? Nobody can prove it."
+   }
+  ]
  }
 }

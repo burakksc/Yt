@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, snowy winter night, warm lantern light, 35mm lens, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "oldest_xmas_market__hook": {
+   "prompt": "a single glowing wooden Christmas market stall in deep snow at night, warm golden lights, steam rising, dramatic close shot",
+   "seeds": [
+    1
+   ]
+  },
+  "oldest_xmas_market__vienna": {
+   "prompt": "snowy old European town hall square at dusk with rows of small wooden Christmas stalls, warm lights, medieval gothic tower, empty street",
+   "seeds": [
+    1
+   ]
+  },
+  "oldest_xmas_market__bautzen": {
+   "prompt": "medieval stone town gate and tower with a small Christmas market in the snow at night, warm lanterns, empty",
+   "seeds": [
+    1
+   ]
+  },
+  "oldest_xmas_market__dresden": {
+   "prompt": "long row of red and white wooden Christmas stalls under a giant star-shaped lantern in snow at night, glowing, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "oldest_xmas_market__strasbourg": {
+   "prompt": "half-timbered houses and a huge pink sandstone gothic cathedral tower above snowy Christmas market stalls at night, warm lights",
+   "seeds": [
+    1
+   ]
+  },
+  "oldest_xmas_market__end": {
+   "prompt": "close-up of a lit wooden Christmas market stall roof covered in snow with golden string lights bokeh, night",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

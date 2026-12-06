@@ -3302,6 +3302,79 @@ export const STORIES: Record<string, MyStory> = {
    "gates_of_hell__explorer": "AI-generated illustration",
    "gates_of_hell__end": "AI-generated illustration"
   }
+ },
+ "oldest_xmas_market": {
+  "title": "OLDEST CHRISTMAS MARKET",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "oldest_xmas_market__hook",
+    "title": "Oldest?",
+    "big": "",
+    "bigSub": "Europe",
+    "text": "Which Christmas market is the oldest? Historians still argue.",
+    "vsec": 5.08,
+    "sec": 5.83
+   },
+   {
+    "id": "vienna",
+    "img": "oldest_xmas_market__vienna",
+    "title": "Vienna",
+    "big": "1298",
+    "bigSub": "December market, disputed",
+    "text": "Vienna is said to have held a December market in 1298, though the city itself questions that.",
+    "vsec": 7.55,
+    "sec": 8.3
+   },
+   {
+    "id": "bautzen",
+    "img": "oldest_xmas_market__bautzen",
+    "title": "Bautzen",
+    "big": "1384",
+    "bigSub": "",
+    "text": "Bautzen's market is tied to the year 1384.",
+    "vsec": 4.6,
+    "sec": 5.35
+   },
+   {
+    "id": "dresden",
+    "img": "oldest_xmas_market__dresden",
+    "title": "Dresden",
+    "big": "1434",
+    "bigSub": "Striezelmarkt",
+    "text": "Dresden's Striezelmarkt was first recorded in 1434, and is often called the oldest.",
+    "vsec": 7.6,
+    "sec": 8.35
+   },
+   {
+    "id": "strasbourg",
+    "img": "oldest_xmas_market__strasbourg",
+    "title": "Strasbourg",
+    "big": "1570",
+    "bigSub": "",
+    "text": "Strasbourg has held its Christmas market since 1570.",
+    "vsec": 4.78,
+    "sec": 5.53
+   },
+   {
+    "id": "end",
+    "img": "oldest_xmas_market__end",
+    "title": "Which is first?",
+    "big": "",
+    "bigSub": "",
+    "text": "So which one is truly first? Nobody can prove it.",
+    "vsec": 4.33,
+    "sec": 5.08
+   }
+  ],
+  "credits": {
+   "oldest_xmas_market__hook": "AI-generated illustration",
+   "oldest_xmas_market__vienna": "AI-generated illustration",
+   "oldest_xmas_market__bautzen": "AI-generated illustration",
+   "oldest_xmas_market__dresden": "AI-generated illustration",
+   "oldest_xmas_market__strasbourg": "AI-generated illustration",
+   "oldest_xmas_market__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
