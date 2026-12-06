@@ -10,3 +10,9 @@ hyperframes (9 skills from skills/): https://github.com/heygen-com/hyperframes (
 ffmpeg-skill: https://github.com/kajisho5/ffmpeg-skill (MIT) — root SKILL.md + scripts/references/templates
 blender-* (23 of 28 skills; skipped addon-development, game-optimization, video-editing, time-of-day, weather-fx): https://github.com/EL4CTEO/blender-skills (MIT)
 Referenced, not installed: Tripo-Developer/tripo-mcp (needs Tripo key), ahujasid/mcp-for-blender (needs desktop Blender), arjun988/blender-skills (overlaps EL4CTEO)
+gsap-* (8 skills, 2D/web animation): https://github.com/greensock/gsap-skills @ aed9cfd (MIT, official GreenSock)
+manim composer + manimce/manimgl best practices (3 skills, 2D/3D math explainers): https://github.com/adithya-s-k/manim_skill @ cef0450 (MIT)
+threejs-* (13 skills, 3D): https://github.com/CloudAI-X/threejs-skills @ 0e18186 (MIT) — Remotion'da @remotion/three ile kullan
+text-to-lottie (1 skill, Lottie/Skottie; Diffusion Studio local player gerekir): https://github.com/diffusionstudio/lottie @ 3c72912 (MIT)
+pixijs-2d, lottie-animations, animejs, react-three-fiber (4 of 24 skills): https://github.com/freshtechbro/claudedesignskills @ 1da73fe (MIT)
+Referenced, not installed: Cerfio/awesome-motion-design-agent-skills, zhuyansen/awesome-claude-video-skills (curated lists)
