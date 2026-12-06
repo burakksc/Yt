@@ -24,3 +24,4 @@ for n in units: cmd += ['-stream_loop','-1','-i',n]
 cmd += ['-filter_complex', f"amix=inputs={len(units)}:normalize=0:duration=longest,atrim=0:{secs},afade=t=in:d=3,afade=t=out:st={secs-6}:d=6", '-c:a','aac','-b:a','96k', out]
 subprocess.run(cmd, check=True)
 print(out, os.path.getsize(out))
+import shutil; shutil.rmtree(tmp, ignore_errors=True)
