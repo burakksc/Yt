@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # Idempotent sequential pipeline (survives container restarts: just run it again).
 # K 1h 4K -> upscale N -> baby Short (redo newborn, build, render). N 1h chain is started by hand after K is delivered (disk).
+set -u
 cd /home/user/Yt
+retry(){ for i in 1 2 3; do "$@" && return 0; echo "RETRY $i: $*"; sleep 20; done; echo FAILED "$@"; exit 1; }
 S=/tmp/claude-0/-home-user-Yt/c0ed126b-6344-535b-9708-226fcfc689ac/scratchpad
 mkdir -p $S/final video/out/ready
-[ -s $S/final/cozy_river_K_1h_4k.mp4 ] || bash scripts/ambience/make_river_1h.sh K $S/knight_audio/bed_K_1h.m4a $S/final/cozy_river_K_1h_4k.mp4
+[ -s $S/final/cozy_river_K_1h_4k.mp4 ] || retry bash scripts/ambience/make_river_1h.sh K $S/knight_audio/bed_K_1h.m4a $S/final/cozy_river_K_1h_4k.mp4
 echo STEP_K_DONE
 [ "$(python3 -c "from PIL import Image;print(Image.open('video/public/cozy-river/N4k.jpg').size[0])")" -ge 4000 ] || bash scripts/queue/heavy.sh upN bash /tmp/upN.sh
 echo STEP_UPN_DONE
