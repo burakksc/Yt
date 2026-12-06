@@ -1,6 +1,6 @@
 ---
 tags: [video, short, gizem]
-durum: taslak
+durum: yapıldı ve gönderildi (2026-12-06)
 tarih: 2026-12-06
 konu: Dyatlov Geçidi (1959)
 format: YouTube Short (EN AI ses, ≤46 sn)
