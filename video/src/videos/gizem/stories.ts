@@ -3229,6 +3229,79 @@ export const STORIES: Record<string, MyStory> = {
    "baby_beat__familiar": "AI-generated illustration",
    "baby_beat__end": "AI-generated illustration"
   }
+ },
+ "gates_of_hell": {
+  "title": "DOOR TO HELL",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "gates_of_hell__hook",
+    "title": "The Door to Hell",
+    "big": "",
+    "bigSub": "Turkmenistan",
+    "text": "In the Karakum Desert, a pit has been on fire for decades.",
+    "vsec": 4.83,
+    "sec": 5.58
+   },
+   {
+    "id": "size",
+    "img": "gates_of_hell__size",
+    "title": "Darvaza",
+    "big": "70 m",
+    "bigSub": "wide, 30 m deep",
+    "text": "The Darvaza gas crater is seventy meters wide and thirty deep.",
+    "vsec": 5.28,
+    "sec": 6.03
+   },
+   {
+    "id": "story",
+    "img": "gates_of_hell__story",
+    "title": "The popular story",
+    "big": "1971",
+    "bigSub": "",
+    "text": "The popular story says geologists drilling for gas in 1971 hit a cavern that collapsed, then set it alight to burn off the gas.",
+    "vsec": 10.95,
+    "sec": 11.7
+   },
+   {
+    "id": "dispute",
+    "img": "gates_of_hell__dispute",
+    "title": "Disputed",
+    "big": "",
+    "bigSub": "",
+    "text": "A recent satellite study suggests it may have started in the late 1980s.",
+    "vsec": 6.1,
+    "sec": 6.85
+   },
+   {
+    "id": "explorer",
+    "img": "gates_of_hell__explorer",
+    "title": "2013",
+    "big": "2013",
+    "bigSub": "George Kourounis",
+    "text": "In 2013, George Kourounis became the first known person to enter it, and found bacteria in the soil.",
+    "vsec": 8.57,
+    "sec": 9.32
+   },
+   {
+    "id": "end",
+    "img": "gates_of_hell__end",
+    "title": "Fading",
+    "big": "",
+    "bigSub": "",
+    "text": "Now its flames are weakening as gas is captured nearby. Will the Door to Hell finally go out?",
+    "vsec": 7.03,
+    "sec": 7.78
+   }
+  ],
+  "credits": {
+   "gates_of_hell__hook": "AI-generated illustration",
+   "gates_of_hell__size": "AI-generated illustration",
+   "gates_of_hell__story": "AI-generated illustration",
+   "gates_of_hell__dispute": "AI-generated illustration",
+   "gates_of_hell__explorer": "AI-generated illustration",
+   "gates_of_hell__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
