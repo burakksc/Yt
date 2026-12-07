@@ -3594,6 +3594,79 @@ export const STORIES: Record<string, MyStory> = {
    "game_realism__ai": "AI-generated illustration",
    "game_realism__end": "AI-generated illustration"
   }
+ },
+ "woolpit": {
+  "title": "GREEN CHILDREN OF WOOLPIT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "woolpit__hook",
+    "title": "Woolpit",
+    "big": "12th century",
+    "bigSub": "England",
+    "text": "Two green children appeared in a medieval English village, speaking a language no one knew.",
+    "vsec": 6.92,
+    "sec": 7.67
+   },
+   {
+    "id": "chron",
+    "img": "woolpit__chron",
+    "title": "Two chroniclers",
+    "big": "",
+    "bigSub": "neither saw it",
+    "text": "Two chroniclers wrote about it in the twelfth century, though neither saw it happen.",
+    "vsec": 5.62,
+    "sec": 6.38
+   },
+   {
+    "id": "beans",
+    "img": "woolpit__beans",
+    "title": "Raw beans",
+    "big": "",
+    "bigSub": "",
+    "text": "The children refused all food, until they found raw beans.",
+    "vsec": 5.03,
+    "sec": 5.78
+   },
+   {
+    "id": "land",
+    "img": "woolpit__land",
+    "title": "St Martin's Land",
+    "big": "",
+    "bigSub": "",
+    "text": "Slowly they lost their green color. The girl said they came from a place called St Martin's Land.",
+    "vsec": 7.15,
+    "sec": 7.9
+   },
+   {
+    "id": "debate",
+    "img": "woolpit__debate",
+    "title": "Debated",
+    "big": "",
+    "bigSub": "",
+    "text": "Historians still debate it: a folk tale, lost foreign children, or something else.",
+    "vsec": 6.4,
+    "sec": 7.15
+   },
+   {
+    "id": "end",
+    "img": "woolpit__end",
+    "title": "Where from?",
+    "big": "",
+    "bigSub": "",
+    "text": "So where did the green children really come from?",
+    "vsec": 3.58,
+    "sec": 4.33
+   }
+  ],
+  "credits": {
+   "woolpit__hook": "AI-generated illustration",
+   "woolpit__chron": "AI-generated illustration",
+   "woolpit__beans": "AI-generated illustration",
+   "woolpit__land": "AI-generated illustration",
+   "woolpit__debate": "AI-generated illustration",
+   "woolpit__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
