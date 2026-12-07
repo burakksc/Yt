@@ -1,34 +1,34 @@
 {
  "w": 768,
  "h": 1344,
- "style": "photorealistic cinematic photograph, moody dramatic light, 35mm lens, high detail, no faces, no people, no text, no logos",
+ "style": "simple minimalist photograph, single object centered, plain dark background, soft light, clean composition, no faces, no people, no text, no logos",
  "items": {
   "kaspar_hauser__hook": {
-   "prompt": "a narrow empty cobblestone street in old Nuremberg at dawn with half-timbered houses and fog, a single sealed letter lying on the stones, no people",
+   "prompt": "a single old sealed letter lying alone on a plain dark wooden surface",
    "seeds": [
     1
    ]
   },
   "kaspar_hauser__letter": {
-   "prompt": "an old sealed letter with a red wax seal on a worn wooden table in candle light, no readable text, no people",
+   "prompt": "a single red wax seal on aged paper, close-up, plain background",
    "seeds": [
     1
    ]
   },
   "kaspar_hauser__prince": {
-   "prompt": "an empty ornate royal palace corridor with a locked door at dusk, dim light, no people",
+   "prompt": "a single golden crown on a plain dark velvet cloth",
    "seeds": [
     1
    ]
   },
   "kaspar_hauser__stab": {
-   "prompt": "an empty snowy 19th century park path with bare trees and a bench at dusk in Germany, fog, no people",
+   "prompt": "a single bare tree on a plain snowy field at dusk, minimal",
    "seeds": [
     1
    ]
   },
   "kaspar_hauser__end": {
-   "prompt": "a lone old stone monument in a quiet snowy park at twilight, mist, no people",
+   "prompt": "a single old stone monument against a plain foggy gray background",
    "seeds": [
     1
    ]
