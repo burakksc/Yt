@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, moody dramatic light, 35mm lens, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "woolpit__hook": {
+   "prompt": "two small glowing green-tinted footprints and a deep medieval wolf pit in a misty English field at dawn, eerie, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "woolpit__chron": {
+   "prompt": "an old medieval manuscript page with illuminated ink and a quill on a dark wooden desk, candle light, unreadable text, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "woolpit__beans": {
+   "prompt": "a wooden bowl of raw green broad beans on a rough stone table in a dim medieval cottage, warm candle light, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "woolpit__land": {
+   "prompt": "an eerie green-lit twilight landscape with a dark cave entrance and fog, fantasy realistic photo, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "woolpit__debate": {
+   "prompt": "a misty old English village church and cottages at dusk, quiet empty lane, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "woolpit__end": {
+   "prompt": "a lone deep pit in an overgrown field under a pale moon with fog, no people",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

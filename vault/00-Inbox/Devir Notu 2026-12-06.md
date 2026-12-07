@@ -22,3 +22,7 @@ tarih: 2026-12-06
 - Ateşli cozy sahnede bindirme hack'i yapma; tam kare gerçek ateş ya da ateşsiz.
 - Kullanıcı "olmamış" derse hangisi olduğunu sor.
 - Aynı anda tek render; kalan süreçleri pkill ile temizle.
+
+## 2026-12-07
+- Kullanıcı 3 Short istedi: woolpit, max_headroom, kaspar_hauser (zincir: /tmp/chain3.sh → make_short.sh). Sonra "Doğada hayatta kalma serisi" video fikri.
+- Kullanıcı: önceki gizem listelerinin çoğunu zaten yapmış; yeni konu önerirken az bilinenlere bak.

@@ -1,0 +1,37 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic cinematic photograph, moody dramatic light, 35mm lens, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "max_headroom__hook": {
+   "prompt": "an old cathode ray tube television in a dark room showing static noise, glowing screen, 1980s living room, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "max_headroom__wgn": {
+   "prompt": "a television screen glitching with horizontal lines and black signal loss in a dim room, 1980s, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "max_headroom__wttw": {
+   "prompt": "a tall broadcast tower on a city skyline at night with red warning lights, Chicago skyline, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "max_headroom__mask": {
+   "prompt": "a plain white featureless theatrical mask on a dark table in front of a glowing old TV, eerie light, no people, no text",
+   "seeds": [
+    1
+   ]
+  },
+  "max_headroom__end": {
+   "prompt": "close-up of a vintage television screen full of static in a dark room, blue glow, no people",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

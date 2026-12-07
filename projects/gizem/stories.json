@@ -3157,5 +3157,148 @@
     "text": "Games keep getting closer to real life. Can you still tell the difference?"
    }
   ]
+ },
+ "woolpit": {
+  "title": "GREEN CHILDREN OF WOOLPIT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "woolpit__hook",
+    "title": "Woolpit",
+    "big": "12th century",
+    "bigSub": "England",
+    "text": "Two green children appeared in a medieval English village, speaking a language no one knew."
+   },
+   {
+    "id": "chron",
+    "img": "woolpit__chron",
+    "title": "Two chroniclers",
+    "big": "",
+    "bigSub": "neither saw it",
+    "text": "Two chroniclers wrote about it in the twelfth century, though neither saw it happen."
+   },
+   {
+    "id": "beans",
+    "img": "woolpit__beans",
+    "title": "Raw beans",
+    "big": "",
+    "bigSub": "",
+    "text": "The children refused all food, until they found raw beans."
+   },
+   {
+    "id": "land",
+    "img": "woolpit__land",
+    "title": "St Martin's Land",
+    "big": "",
+    "bigSub": "",
+    "text": "Slowly they lost their green color. The girl said they came from a place called St Martin's Land."
+   },
+   {
+    "id": "debate",
+    "img": "woolpit__debate",
+    "title": "Debated",
+    "big": "",
+    "bigSub": "",
+    "text": "Historians still debate it: a folk tale, lost foreign children, or something else."
+   },
+   {
+    "id": "end",
+    "img": "woolpit__end",
+    "title": "Where from?",
+    "big": "",
+    "bigSub": "",
+    "text": "So where did the green children really come from?"
+   }
+  ]
+ },
+ "max_headroom": {
+  "title": "MAX HEADROOM INCIDENT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "max_headroom__hook",
+    "title": "1987",
+    "big": "Chicago",
+    "bigSub": "",
+    "text": "In 1987, someone hijacked two Chicago TV stations, and has never been found."
+   },
+   {
+    "id": "wgn",
+    "img": "max_headroom__wgn",
+    "title": "WGN",
+    "big": "9:14 pm",
+    "bigSub": "sports news",
+    "text": "On November twenty-second, the picture on WGN suddenly went dark during the sports news."
+   },
+   {
+    "id": "wttw",
+    "img": "max_headroom__wttw",
+    "title": "WTTW",
+    "big": "90 sec",
+    "bigSub": "during Doctor Who",
+    "text": "Later that night, a masked figure took over a public TV station for about ninety seconds."
+   },
+   {
+    "id": "mask",
+    "img": "max_headroom__mask",
+    "title": "The mask",
+    "big": "",
+    "bigSub": "",
+    "text": "The mask looked like a fictional TV character, but the people behind it were never identified."
+   },
+   {
+    "id": "end",
+    "img": "max_headroom__end",
+    "title": "Unsolved",
+    "big": "",
+    "bigSub": "",
+    "text": "The case is still unsolved. Who was behind the mask?"
+   }
+  ]
+ },
+ "kaspar_hauser": {
+  "title": "KASPAR HAUSER",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kaspar_hauser__hook",
+    "title": "1828",
+    "big": "Nuremberg",
+    "bigSub": "",
+    "text": "In 1828, a teenage boy appeared in Nuremberg, holding a letter, and no one could explain who he was."
+   },
+   {
+    "id": "letter",
+    "img": "kaspar_hauser__letter",
+    "title": "26 May 1828",
+    "big": "",
+    "bigSub": "",
+    "text": "He arrived on May twenty-sixth, carrying a letter addressed to a cavalry captain."
+   },
+   {
+    "id": "prince",
+    "img": "kaspar_hauser__prince",
+    "title": "Hidden prince?",
+    "big": "",
+    "bigSub": "",
+    "text": "He became famous across Germany, and rumors said he was a hidden prince."
+   },
+   {
+    "id": "stab",
+    "img": "kaspar_hauser__stab",
+    "title": "1833",
+    "big": "Ansbach",
+    "bigSub": "",
+    "text": "In 1833, he was stabbed in a park in Ansbach, and died."
+   },
+   {
+    "id": "end",
+    "img": "kaspar_hauser__end",
+    "title": "Who was he?",
+    "big": "",
+    "bigSub": "",
+    "text": "The attacker was never found, and some even suspected the wound was self-inflicted. Who was Kaspar Hauser?"
+   }
+  ]
  }
 }
