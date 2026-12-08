@@ -73,3 +73,9 @@ Video notu "4. Üretim" (komp. id, render komutu) + `status: üretim`. Yeni tuza
 - 1.2.0 (2026-11-13): Türkçe büyük harf kuralı (`toLocaleUpperCase("tr-TR")`, CSS uppercase yasak) + kontrol maddesi; eval E8. — kaynak: [[2026-11-13-yt-video-turkce-buyuk-harf]]
 - 1.1.0 (2026-11-13): Görsel stil varsayılanı (illüstrasyon+hikâye+maskot, hibrit AI arka plan, stil testi), 9:16 bölge planı, referans video analizi akışı, render süre ölçümü ve blur optimizasyonu, altyazı-yüz kontrolü. Eval E4–E7 eklendi. — kaynak: [[2026-11-13-yt-video-stil-cok-basit]], [[2026-11-13-yt-video-referanstan-yeniden-uretim]], [[2026-11-13-yt-video-blur-render-yavas]], [[2026-11-13-yt-video-altyazi-yuz-kapatiyor]]
 - 1.0.0 (2026-11-13): ilk sürüm.
+
+## Kural: uzun işleri bitene kadar takip et (kullanıcı, 2026-12-08)
+- Render/görsel üretimi gibi uzun işleri başlatınca **ya turu bitene kadar açık tut** (≤590 sn bekleme döngüleri) **ya da arka planda bekçi ajan başlat**: kuyruk ölürse (konteyner yeniden başlatma, Chrome zaman aşımı) yeniden başlatır, bitince haber verir.
+- Kuyruk scriptleri idempotent olmalı (scripts/shorts/make_short.sh, scripts/queue/run_*.sh).
+- Aynı anda tek ağır iş (bir render veya bir SDXL); ikisi birden bellek yetmezliği yapar.
+- Biten her videoyu hemen kontrol edip gönder; kullanıcı "biten var mı" diye sormak zorunda kalmasın.

@@ -39,3 +39,9 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 ## Kural (2026-12-08, kullanıcı)
 - Her Short **10 sahne / 10 görsel**; kısa cümleler (sahne başı ~3–5 sn).
 - Başlıkta emoji + `#shorts`.
+
+## Kural: uzun işleri bitene kadar takip et (kullanıcı, 2026-12-08)
+- Render/görsel üretimi gibi uzun işleri başlatınca **ya turu bitene kadar açık tut** (≤590 sn bekleme döngüleri) **ya da arka planda bekçi ajan başlat**: kuyruk ölürse (konteyner yeniden başlatma, Chrome zaman aşımı) yeniden başlatır, bitince haber verir.
+- Kuyruk scriptleri idempotent olmalı (scripts/shorts/make_short.sh, scripts/queue/run_*.sh).
+- Aynı anda tek ağır iş (bir render veya bir SDXL); ikisi birden bellek yetmezliği yapar.
+- Biten her videoyu hemen kontrol edip gönder; kullanıcı "biten var mı" diye sormak zorunda kalmasın.
