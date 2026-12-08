@@ -9,25 +9,49 @@
     1
    ]
   },
-  "survival_moss__fact": {
-   "prompt": "a mossy tree trunk with soft shade on one side, quiet forest, morning light",
+  "survival_moss__not": {
+   "prompt": "a mossy rock in a dim forest, moody light",
    "seeds": [
     1
    ]
   },
-  "survival_moss__but": {
+  "survival_moss__partly": {
+   "prompt": "a mossy tree trunk with soft shade on one side, morning light",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__why": {
+   "prompt": "water droplets on green moss, macro close-up",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__any": {
    "prompt": "a tree trunk completely covered in moss on all sides in a damp rainforest",
    "seeds": [
     1
    ]
   },
-  "survival_moss__local": {
+  "survival_moss__fork": {
    "prompt": "rain water running down from a fork of a mossy tree, wet bark",
    "seeds": [
     1
    ]
   },
-  "survival_moss__rule": {
+  "survival_moss__wet": {
+   "prompt": "a lush rainforest with many moss covered trunks, fog",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__fool": {
+   "prompt": "a foggy forest with paths going in different directions",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__compass": {
    "prompt": "a single old brass compass lying on a mossy forest floor",
    "seeds": [
     1

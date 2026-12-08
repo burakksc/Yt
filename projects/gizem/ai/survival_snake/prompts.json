@@ -9,26 +9,50 @@
     1
    ]
   },
-  "survival_snake__why": {
-   "prompt": "a first aid kit lying open on a rocky trail, plain background",
+  "survival_snake__no": {
+   "prompt": "close-up of a snake head with open mouth showing fangs, dark background",
    "seeds": [
     1
    ]
   },
-  "survival_snake__more": {
-   "prompt": "a single ice pack and a rope on a wooden table with a red cross symbol crossed out, minimal",
+  "survival_snake__agencies": {
+   "prompt": "a first aid kit lying open on a rocky trail",
    "seeds": [
     1
    ]
   },
-  "survival_snake__do": {
-   "prompt": "a smartphone lying on a dusty hiking trail with a backpack, minimal",
+  "survival_snake__cut": {
+   "prompt": "a small pocket knife lying closed on a flat stone, crossed out feeling, minimal",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__tourniquet": {
+   "prompt": "a coiled rope on a wooden table, minimal",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__ice": {
+   "prompt": "a single ice pack on a wooden table, minimal",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__call": {
+   "prompt": "a smartphone lying on a dusty hiking trail next to a backpack",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__calm": {
+   "prompt": "an empty calm desert trail with a small rock to sit on",
    "seeds": [
     1
    ]
   },
   "survival_snake__swell": {
-   "prompt": "a silver ring and a wristwatch on a flat stone, minimal",
+   "prompt": "a silver ring and a wristwatch on a flat stone",
    "seeds": [
     1
    ]

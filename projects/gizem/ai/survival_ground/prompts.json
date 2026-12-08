@@ -4,25 +4,49 @@
  "style": "photorealistic simple photograph, single subject centered, clean uncluttered background, natural soft light, high detail, no faces, no people, no text, no logos",
  "items": {
   "survival_ground__hook": {
-   "prompt": "frost covered forest ground at night with a lone small tent, cold blue light",
+   "prompt": "a lone small tent on frosty forest ground at night, cold blue light",
    "seeds": [
     1
    ]
   },
-  "survival_ground__why": {
+  "survival_ground__steal": {
    "prompt": "close-up of frozen ground with ice crystals on dead leaves",
    "seeds": [
     1
    ]
   },
-  "survival_ground__fix": {
-   "prompt": "a thick bed of fresh pine boughs and dry leaves on the forest floor",
+  "survival_ground__why": {
+   "prompt": "a frosty flat rock surface in moonlight, macro",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_ground__sleep": {
+   "prompt": "an empty sleeping spot on frozen soil with frost",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_ground__layer": {
+   "prompt": "a thick bed of dry leaves on the forest floor",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_ground__boughs": {
+   "prompt": "a pile of fresh green pine boughs on snow",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_ground__leaves": {
+   "prompt": "a bundle of dry golden grass on the ground",
    "seeds": [
     1
    ]
   },
   "survival_ground__pad": {
-   "prompt": "a rolled foam sleeping pad on a cold rocky ground, minimal",
+   "prompt": "a rolled foam sleeping pad on cold rocky ground",
    "seeds": [
     1
    ]

@@ -4,24 +4,54 @@
  "style": "photorealistic simple photograph, single subject centered, clean uncluttered background, natural soft light, high detail, no faces, no people, no text, no logos",
  "items": {
   "survival_stay__hook": {
-   "prompt": "a dense foggy forest with paths going in all directions, no people",
+   "prompt": "a dense foggy forest with paths going in all directions",
    "seeds": [
     1
    ]
   },
-  "survival_stay__why": {
+  "survival_stay__stop": {
+   "prompt": "a single hiking boot print on a muddy forest trail",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__start": {
    "prompt": "a forest trail junction with an old wooden signpost, fog",
    "seeds": [
     1
    ]
   },
-  "survival_stay__tree": {
+  "survival_stay__wander": {
+   "prompt": "a winding endless forest path disappearing into fog",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__rule": {
    "prompt": "a single large old tree in a quiet forest clearing, soft light",
    "seeds": [
     1
    ]
   },
-  "survival_stay__signal": {
+  "survival_stay__pick": {
+   "prompt": "a big mossy boulder in a forest clearing",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__stay": {
+   "prompt": "an old wooden bench in a quiet forest",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__seen": {
+   "prompt": "a bright orange jacket hanging on a tree branch in a green forest",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__whistle": {
    "prompt": "a bright orange safety whistle hanging on a tree branch",
    "seeds": [
     1

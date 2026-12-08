@@ -3309,40 +3309,72 @@
     "img": "survival_moss__hook",
     "title": "Moss = North?",
     "big": "",
-    "bigSub": "myth check",
-    "text": "Does moss always grow on the north side of trees? Not really."
+    "bigSub": "",
+    "text": "Does moss always grow on the north side of trees?"
    },
    {
-    "id": "fact",
-    "img": "survival_moss__fact",
+    "id": "not",
+    "img": "survival_moss__not",
+    "title": "Not really",
+    "big": "",
+    "bigSub": "",
+    "text": "Not really."
+   },
+   {
+    "id": "partly",
+    "img": "survival_moss__partly",
     "title": "Partly true",
     "big": "",
-    "bigSub": "northern hemisphere",
-    "text": "In the northern hemisphere, moss often favors the north side, because it is shadier and damper."
+    "bigSub": "",
+    "text": "In the northern hemisphere, moss often favors the north side."
    },
    {
-    "id": "but",
-    "img": "survival_moss__but",
+    "id": "why",
+    "img": "survival_moss__why",
+    "title": "Shade + damp",
+    "big": "",
+    "bigSub": "",
+    "text": "Because that side is usually shadier and damper."
+   },
+   {
+    "id": "any",
+    "img": "survival_moss__any",
     "title": "Any side",
     "big": "",
-    "bigSub": "moisture + shade",
+    "bigSub": "",
     "text": "But moss grows wherever it is moist and shady, on any side of a tree."
    },
    {
-    "id": "local",
-    "img": "survival_moss__local",
+    "id": "fork",
+    "img": "survival_moss__fork",
     "title": "Rain & forks",
     "big": "",
     "bigSub": "",
-    "text": "Rain running down from a fork, or a very wet forest, can put moss all around the trunk."
+    "text": "Rain running down from a fork can put moss on the sunny side too."
    },
    {
-    "id": "rule",
-    "img": "survival_moss__rule",
+    "id": "wet",
+    "img": "survival_moss__wet",
+    "title": "Wet forests",
+    "big": "",
+    "bigSub": "",
+    "text": "In very wet forests, moss can cover the whole trunk."
+   },
+   {
+    "id": "fool",
+    "img": "survival_moss__fool",
+    "title": "It fools you",
+    "big": "",
+    "bigSub": "",
+    "text": "Experts say it can fool you as often as it helps."
+   },
+   {
+    "id": "compass",
+    "img": "survival_moss__compass",
     "title": "Use a compass",
     "big": "",
     "bigSub": "",
-    "text": "Experts say it can fool you as often as it helps. Carry a compass, and learn to use it."
+    "text": "So carry a compass, and learn to use it."
    },
    {
     "id": "end",
@@ -3363,31 +3395,63 @@
     "title": "Suck the venom?",
     "big": "NO",
     "bigSub": "",
-    "text": "Snake bite? Should you suck out the venom? No."
+    "text": "Snake bite? Should you suck out the venom?"
    },
    {
-    "id": "why",
-    "img": "survival_snake__why",
+    "id": "no",
+    "img": "survival_snake__no",
+    "title": "Myth",
+    "big": "",
+    "bigSub": "",
+    "text": "No. That is a movie myth."
+   },
+   {
+    "id": "agencies",
+    "img": "survival_snake__agencies",
+    "title": "CDC + Mayo",
+    "big": "",
+    "bigSub": "",
+    "text": "Health agencies like the CDC and Mayo Clinic agree."
+   },
+   {
+    "id": "cut",
+    "img": "survival_snake__cut",
     "title": "Don't cut",
     "big": "",
-    "bigSub": "CDC + Mayo Clinic",
-    "text": "Health agencies like the CDC and Mayo Clinic say: do not suck out the venom, and do not cut the bite."
+    "bigSub": "",
+    "text": "Do not suck out the venom, and do not cut the bite."
    },
    {
-    "id": "more",
-    "img": "survival_snake__more",
+    "id": "tourniquet",
+    "img": "survival_snake__tourniquet",
     "title": "No tourniquet",
     "big": "",
-    "bigSub": "no ice",
-    "text": "Do not use a tourniquet, and do not put ice on it."
+    "bigSub": "",
+    "text": "Do not use a tourniquet."
    },
    {
-    "id": "do",
-    "img": "survival_snake__do",
+    "id": "ice",
+    "img": "survival_snake__ice",
+    "title": "No ice",
+    "big": "",
+    "bigSub": "",
+    "text": "And do not put ice on it."
+   },
+   {
+    "id": "call",
+    "img": "survival_snake__call",
     "title": "Call for help",
     "big": "",
-    "bigSub": "stay calm",
-    "text": "Instead, call emergency services right away, move away from the snake, and stay still and calm."
+    "bigSub": "",
+    "text": "Instead, call emergency services right away."
+   },
+   {
+    "id": "calm",
+    "img": "survival_snake__calm",
+    "title": "Stay calm",
+    "big": "",
+    "bigSub": "",
+    "text": "Move away from the snake, and stay still and calm."
    },
    {
     "id": "swell",
@@ -3403,7 +3467,7 @@
     "title": "Myth busted",
     "big": "",
     "bigSub": "",
-    "text": "Movies got this one wrong. This is general information, not medical advice."
+    "text": "This is general information, not medical advice. Would you have known?"
    }
   ]
  },
@@ -3416,7 +3480,15 @@
     "title": "Cold ground",
     "big": "",
     "bigSub": "",
-    "text": "Stuck outside on a cold night? The ground can steal your heat faster than the air."
+    "text": "Stuck outside on a cold night?"
+   },
+   {
+    "id": "steal",
+    "img": "survival_ground__steal",
+    "title": "Heat thief",
+    "big": "",
+    "bigSub": "",
+    "text": "The ground can steal your heat faster than the air."
    },
    {
     "id": "why",
@@ -3427,12 +3499,36 @@
     "text": "Solid ground pulls heat away from your body faster than the air around you."
    },
    {
-    "id": "fix",
-    "img": "survival_ground__fix",
+    "id": "sleep",
+    "img": "survival_ground__sleep",
+    "title": "Lying down",
+    "big": "",
+    "bigSub": "",
+    "text": "That is why lying directly on cold ground is so dangerous."
+   },
+   {
+    "id": "layer",
+    "img": "survival_ground__layer",
     "title": "Build a layer",
     "big": "",
-    "bigSub": "boughs, leaves, grass",
-    "text": "So put a thick layer between you and the ground: pine boughs, dry leaves, or grass."
+    "bigSub": "",
+    "text": "So put a thick layer between you and the ground."
+   },
+   {
+    "id": "boughs",
+    "img": "survival_ground__boughs",
+    "title": "Pine boughs",
+    "big": "",
+    "bigSub": "",
+    "text": "Pine boughs work well."
+   },
+   {
+    "id": "leaves",
+    "img": "survival_ground__leaves",
+    "title": "Leaves, grass",
+    "big": "",
+    "bigSub": "",
+    "text": "So do dry leaves, or grass."
    },
    {
     "id": "pad",
@@ -3469,31 +3565,71 @@
     "title": "Lost?",
     "big": "",
     "bigSub": "",
-    "text": "Lost in the woods? The best move might be to stop moving."
+    "text": "Lost in the woods?"
    },
    {
-    "id": "why",
-    "img": "survival_stay__why",
+    "id": "stop",
+    "img": "survival_stay__stop",
+    "title": "Stop moving",
+    "big": "",
+    "bigSub": "",
+    "text": "The best move might be to stop moving."
+   },
+   {
+    "id": "start",
+    "img": "survival_stay__start",
     "title": "Last known spot",
     "big": "",
     "bigSub": "",
-    "text": "Searchers start at your last known location. The more you wander, the harder you are to find."
+    "text": "Searchers start looking at your last known location."
    },
    {
-    "id": "tree",
-    "img": "survival_stay__tree",
+    "id": "wander",
+    "img": "survival_stay__wander",
+    "title": "Don't wander",
+    "big": "",
+    "bigSub": "",
+    "text": "The more you wander, the harder you are to find."
+   },
+   {
+    "id": "rule",
+    "img": "survival_stay__rule",
     "title": "Hug a tree",
     "big": "",
-    "bigSub": "park rangers",
-    "text": "Park rangers teach a simple rule: hug a tree. Pick a tree, a big rock, or a bench, and stay there."
+    "bigSub": "",
+    "text": "Park rangers teach a simple rule: hug a tree."
    },
    {
-    "id": "signal",
-    "img": "survival_stay__signal",
+    "id": "pick",
+    "img": "survival_stay__pick",
+    "title": "Pick a spot",
+    "big": "",
+    "bigSub": "",
+    "text": "Pick a tree, a big rock, or a bench."
+   },
+   {
+    "id": "stay",
+    "img": "survival_stay__stay",
+    "title": "Stay there",
+    "big": "",
+    "bigSub": "",
+    "text": "Then stay there."
+   },
+   {
+    "id": "seen",
+    "img": "survival_stay__seen",
     "title": "Be seen",
     "big": "",
     "bigSub": "",
-    "text": "Stay visible and make noise. A whistle carries much farther than your voice."
+    "text": "Stay visible, and make noise."
+   },
+   {
+    "id": "whistle",
+    "img": "survival_stay__whistle",
+    "title": "Whistle",
+    "big": "",
+    "bigSub": "",
+    "text": "A whistle carries much farther than your voice."
    },
    {
     "id": "end",

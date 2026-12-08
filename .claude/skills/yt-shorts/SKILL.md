@@ -35,3 +35,7 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 
 ## Hızlı yol (2026-12-06)
 `scripts/shorts/make_short.sh <slug>`: stories.json + prompts.json hazırsa ses → görsel → hazırlık → render (crf 23, tek adım) → faststart remux. Aynı anda tek render; Shorts ≤60 sn.
+
+## Kural (2026-12-08, kullanıcı)
+- Her Short **10 sahne / 10 görsel**; kısa cümleler (sahne başı ~3–5 sn).
+- Başlıkta emoji + `#shorts`.
