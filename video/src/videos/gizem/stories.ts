@@ -3791,6 +3791,123 @@ export const STORIES: Record<string, MyStory> = {
    "kaspar_hauser__stab": "AI-generated illustration",
    "kaspar_hauser__end": "AI-generated illustration"
   }
+ },
+ "survival_snake": {
+  "title": "SNAKE BITE MYTH",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_snake__hook",
+    "title": "Suck the venom?",
+    "big": "NO",
+    "bigSub": "",
+    "text": "Snake bite? Should you suck out the venom?",
+    "vsec": 3.33,
+    "sec": 4.08
+   },
+   {
+    "id": "no",
+    "img": "survival_snake__no",
+    "title": "Myth",
+    "big": "",
+    "bigSub": "",
+    "text": "No. That is a movie myth.",
+    "vsec": 2.52,
+    "sec": 3.27
+   },
+   {
+    "id": "agencies",
+    "img": "survival_snake__agencies",
+    "title": "CDC + Mayo",
+    "big": "",
+    "bigSub": "",
+    "text": "Health agencies like the CDC and Mayo Clinic agree.",
+    "vsec": 4.83,
+    "sec": 5.58
+   },
+   {
+    "id": "cut",
+    "img": "survival_snake__cut",
+    "title": "Don't cut",
+    "big": "",
+    "bigSub": "",
+    "text": "Do not suck out the venom, and do not cut the bite.",
+    "vsec": 4.05,
+    "sec": 4.8
+   },
+   {
+    "id": "tourniquet",
+    "img": "survival_snake__tourniquet",
+    "title": "No tourniquet",
+    "big": "",
+    "bigSub": "",
+    "text": "Do not use a tourniquet.",
+    "vsec": 2.45,
+    "sec": 3.2
+   },
+   {
+    "id": "ice",
+    "img": "survival_snake__ice",
+    "title": "No ice",
+    "big": "",
+    "bigSub": "",
+    "text": "And do not put ice on it.",
+    "vsec": 2.45,
+    "sec": 3.2
+   },
+   {
+    "id": "call",
+    "img": "survival_snake__call",
+    "title": "Call for help",
+    "big": "",
+    "bigSub": "",
+    "text": "Instead, call emergency services right away.",
+    "vsec": 4.08,
+    "sec": 4.83
+   },
+   {
+    "id": "calm",
+    "img": "survival_snake__calm",
+    "title": "Stay calm",
+    "big": "",
+    "bigSub": "",
+    "text": "Move away from the snake, and stay still and calm.",
+    "vsec": 4.1,
+    "sec": 4.85
+   },
+   {
+    "id": "swell",
+    "img": "survival_snake__swell",
+    "title": "Before swelling",
+    "big": "",
+    "bigSub": "",
+    "text": "Remove rings or tight clothing before swelling starts, and do not drive yourself.",
+    "vsec": 6.42,
+    "sec": 7.17
+   },
+   {
+    "id": "end",
+    "img": "survival_snake__end",
+    "title": "Myth busted",
+    "big": "",
+    "bigSub": "",
+    "text": "This is general information, not medical advice. Would you have known?",
+    "vsec": 5.65,
+    "sec": 6.4
+   }
+  ],
+  "credits": {
+   "survival_snake__hook": "AI-generated illustration",
+   "survival_snake__no": "AI-generated illustration",
+   "survival_snake__agencies": "AI-generated illustration",
+   "survival_snake__cut": "AI-generated illustration",
+   "survival_snake__tourniquet": "AI-generated illustration",
+   "survival_snake__ice": "AI-generated illustration",
+   "survival_snake__call": "AI-generated illustration",
+   "survival_snake__calm": "AI-generated illustration",
+   "survival_snake__swell": "AI-generated illustration",
+   "survival_snake__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
