@@ -1,0 +1,37 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic simple photograph, single subject centered, clean uncluttered background, natural soft light, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "survival_stay__hook": {
+   "prompt": "a dense foggy forest with paths going in all directions, no people",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__why": {
+   "prompt": "a forest trail junction with an old wooden signpost, fog",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__tree": {
+   "prompt": "a single large old tree in a quiet forest clearing, soft light",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__signal": {
+   "prompt": "a bright orange safety whistle hanging on a tree branch",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_stay__end": {
+   "prompt": "a forest trail opening toward a warm sunset, hopeful light",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

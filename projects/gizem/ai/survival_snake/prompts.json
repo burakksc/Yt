@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic simple photograph, single subject centered, clean uncluttered background, natural soft light, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "survival_snake__hook": {
+   "prompt": "a coiled rattlesnake on a desert rock, sharp focus, dramatic light",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__why": {
+   "prompt": "a first aid kit lying open on a rocky trail, plain background",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__more": {
+   "prompt": "a single ice pack and a rope on a wooden table with a red cross symbol crossed out, minimal",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__do": {
+   "prompt": "a smartphone lying on a dusty hiking trail with a backpack, minimal",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__swell": {
+   "prompt": "a silver ring and a wristwatch on a flat stone, minimal",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_snake__end": {
+   "prompt": "an empty winding desert hiking trail at sunset",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

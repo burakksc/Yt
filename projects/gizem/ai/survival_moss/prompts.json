@@ -1,0 +1,43 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "photorealistic simple photograph, single subject centered, clean uncluttered background, natural soft light, high detail, no faces, no people, no text, no logos",
+ "items": {
+  "survival_moss__hook": {
+   "prompt": "close-up of a single tree trunk covered in bright green moss in a misty forest",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__fact": {
+   "prompt": "a mossy tree trunk with soft shade on one side, quiet forest, morning light",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__but": {
+   "prompt": "a tree trunk completely covered in moss on all sides in a damp rainforest",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__local": {
+   "prompt": "rain water running down from a fork of a mossy tree, wet bark",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__rule": {
+   "prompt": "a single old brass compass lying on a mossy forest floor",
+   "seeds": [
+    1
+   ]
+  },
+  "survival_moss__end": {
+   "prompt": "a lone mossy tree in a foggy forest clearing",
+   "seeds": [
+    1
+   ]
+  }
+ }
+}

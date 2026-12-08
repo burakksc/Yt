@@ -3300,5 +3300,209 @@
     "text": "The attacker was never found, and some even suspected the wound was self-inflicted. Who was Kaspar Hauser?"
    }
   ]
+ },
+ "survival_moss": {
+  "title": "MOSS MYTH",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_moss__hook",
+    "title": "Moss = North?",
+    "big": "",
+    "bigSub": "myth check",
+    "text": "Does moss always grow on the north side of trees? Not really."
+   },
+   {
+    "id": "fact",
+    "img": "survival_moss__fact",
+    "title": "Partly true",
+    "big": "",
+    "bigSub": "northern hemisphere",
+    "text": "In the northern hemisphere, moss often favors the north side, because it is shadier and damper."
+   },
+   {
+    "id": "but",
+    "img": "survival_moss__but",
+    "title": "Any side",
+    "big": "",
+    "bigSub": "moisture + shade",
+    "text": "But moss grows wherever it is moist and shady, on any side of a tree."
+   },
+   {
+    "id": "local",
+    "img": "survival_moss__local",
+    "title": "Rain & forks",
+    "big": "",
+    "bigSub": "",
+    "text": "Rain running down from a fork, or a very wet forest, can put moss all around the trunk."
+   },
+   {
+    "id": "rule",
+    "img": "survival_moss__rule",
+    "title": "Use a compass",
+    "big": "",
+    "bigSub": "",
+    "text": "Experts say it can fool you as often as it helps. Carry a compass, and learn to use it."
+   },
+   {
+    "id": "end",
+    "img": "survival_moss__end",
+    "title": "Trust it?",
+    "big": "",
+    "bigSub": "",
+    "text": "Would you have trusted the moss?"
+   }
+  ]
+ },
+ "survival_snake": {
+  "title": "SNAKE BITE MYTH",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_snake__hook",
+    "title": "Suck the venom?",
+    "big": "NO",
+    "bigSub": "",
+    "text": "Snake bite? Should you suck out the venom? No."
+   },
+   {
+    "id": "why",
+    "img": "survival_snake__why",
+    "title": "Don't cut",
+    "big": "",
+    "bigSub": "CDC + Mayo Clinic",
+    "text": "Health agencies like the CDC and Mayo Clinic say: do not suck out the venom, and do not cut the bite."
+   },
+   {
+    "id": "more",
+    "img": "survival_snake__more",
+    "title": "No tourniquet",
+    "big": "",
+    "bigSub": "no ice",
+    "text": "Do not use a tourniquet, and do not put ice on it."
+   },
+   {
+    "id": "do",
+    "img": "survival_snake__do",
+    "title": "Call for help",
+    "big": "",
+    "bigSub": "stay calm",
+    "text": "Instead, call emergency services right away, move away from the snake, and stay still and calm."
+   },
+   {
+    "id": "swell",
+    "img": "survival_snake__swell",
+    "title": "Before swelling",
+    "big": "",
+    "bigSub": "",
+    "text": "Remove rings or tight clothing before swelling starts, and do not drive yourself."
+   },
+   {
+    "id": "end",
+    "img": "survival_snake__end",
+    "title": "Myth busted",
+    "big": "",
+    "bigSub": "",
+    "text": "Movies got this one wrong. This is general information, not medical advice."
+   }
+  ]
+ },
+ "survival_ground": {
+  "title": "INSULATE FROM THE GROUND",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_ground__hook",
+    "title": "Cold ground",
+    "big": "",
+    "bigSub": "",
+    "text": "Stuck outside on a cold night? The ground can steal your heat faster than the air."
+   },
+   {
+    "id": "why",
+    "img": "survival_ground__why",
+    "title": "Conduction",
+    "big": "",
+    "bigSub": "",
+    "text": "Solid ground pulls heat away from your body faster than the air around you."
+   },
+   {
+    "id": "fix",
+    "img": "survival_ground__fix",
+    "title": "Build a layer",
+    "big": "",
+    "bigSub": "boughs, leaves, grass",
+    "text": "So put a thick layer between you and the ground: pine boughs, dry leaves, or grass."
+   },
+   {
+    "id": "pad",
+    "img": "survival_ground__pad",
+    "title": "Trapped air",
+    "big": "",
+    "bigSub": "",
+    "text": "That is why campers use sleeping pads. Trapped air slows the heat loss."
+   },
+   {
+    "id": "first",
+    "img": "survival_ground__first",
+    "title": "Priority",
+    "big": "",
+    "bigSub": "",
+    "text": "Many survival guides say: if you can do only one thing, insulate yourself from the ground."
+   },
+   {
+    "id": "end",
+    "img": "survival_ground__end",
+    "title": "Did you know?",
+    "big": "",
+    "bigSub": "",
+    "text": "Did you know the ground was the bigger danger?"
+   }
+  ]
+ },
+ "survival_stay": {
+  "title": "STAY PUT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_stay__hook",
+    "title": "Lost?",
+    "big": "",
+    "bigSub": "",
+    "text": "Lost in the woods? The best move might be to stop moving."
+   },
+   {
+    "id": "why",
+    "img": "survival_stay__why",
+    "title": "Last known spot",
+    "big": "",
+    "bigSub": "",
+    "text": "Searchers start at your last known location. The more you wander, the harder you are to find."
+   },
+   {
+    "id": "tree",
+    "img": "survival_stay__tree",
+    "title": "Hug a tree",
+    "big": "",
+    "bigSub": "park rangers",
+    "text": "Park rangers teach a simple rule: hug a tree. Pick a tree, a big rock, or a bench, and stay there."
+   },
+   {
+    "id": "signal",
+    "img": "survival_stay__signal",
+    "title": "Be seen",
+    "big": "",
+    "bigSub": "",
+    "text": "Stay visible and make noise. A whistle carries much farther than your voice."
+   },
+   {
+    "id": "end",
+    "img": "survival_stay__end",
+    "title": "Stay put",
+    "big": "",
+    "bigSub": "",
+    "text": "Moving feels right, but staying put can bring you home sooner."
+   }
+  ]
  }
 }

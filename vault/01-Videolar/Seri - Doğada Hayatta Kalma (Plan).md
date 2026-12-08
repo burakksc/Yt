@@ -1,6 +1,6 @@
 ---
 tags: [seri, short, plan]
-durum: plan (kullanıcı onayı bekliyor)
+durum: üretimde — snake, moss, ground, stay (2026-12-08)
 tarih: 2026-12-08
 ---
 # Seri: Doğada Hayatta Kalma (Shorts, EN)
