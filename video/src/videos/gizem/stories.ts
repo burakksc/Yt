@@ -4025,6 +4025,240 @@ export const STORIES: Record<string, MyStory> = {
    "survival_moss__compass": "AI-generated illustration",
    "survival_moss__end": "AI-generated illustration"
   }
+ },
+ "survival_ground": {
+  "title": "INSULATE FROM THE GROUND",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_ground__hook",
+    "title": "Cold ground",
+    "big": "",
+    "bigSub": "",
+    "text": "Stuck outside on a cold night?",
+    "vsec": 2.8,
+    "sec": 3.55
+   },
+   {
+    "id": "steal",
+    "img": "survival_ground__steal",
+    "title": "Heat thief",
+    "big": "",
+    "bigSub": "",
+    "text": "The ground can steal your heat faster than the air.",
+    "vsec": 3.75,
+    "sec": 4.5
+   },
+   {
+    "id": "why",
+    "img": "survival_ground__why",
+    "title": "Conduction",
+    "big": "",
+    "bigSub": "",
+    "text": "Solid ground pulls heat away from your body faster than the air around you.",
+    "vsec": 5.58,
+    "sec": 6.33
+   },
+   {
+    "id": "sleep",
+    "img": "survival_ground__sleep",
+    "title": "Lying down",
+    "big": "",
+    "bigSub": "",
+    "text": "That is why lying directly on cold ground is so dangerous.",
+    "vsec": 4.9,
+    "sec": 5.65
+   },
+   {
+    "id": "layer",
+    "img": "survival_ground__layer",
+    "title": "Build a layer",
+    "big": "",
+    "bigSub": "",
+    "text": "So put a thick layer between you and the ground.",
+    "vsec": 3.73,
+    "sec": 4.47
+   },
+   {
+    "id": "boughs",
+    "img": "survival_ground__boughs",
+    "title": "Pine boughs",
+    "big": "",
+    "bigSub": "",
+    "text": "Pine boughs work well.",
+    "vsec": 2.33,
+    "sec": 3.08
+   },
+   {
+    "id": "leaves",
+    "img": "survival_ground__leaves",
+    "title": "Leaves, grass",
+    "big": "",
+    "bigSub": "",
+    "text": "So do dry leaves, or grass.",
+    "vsec": 2.85,
+    "sec": 3.6
+   },
+   {
+    "id": "pad",
+    "img": "survival_ground__pad",
+    "title": "Trapped air",
+    "big": "",
+    "bigSub": "",
+    "text": "That is why campers use sleeping pads. Trapped air slows the heat loss.",
+    "vsec": 5.78,
+    "sec": 6.53
+   },
+   {
+    "id": "first",
+    "img": "survival_ground__first",
+    "title": "Priority",
+    "big": "",
+    "bigSub": "",
+    "text": "Many survival guides say: if you can do only one thing, insulate yourself from the ground.",
+    "vsec": 7.08,
+    "sec": 7.83
+   },
+   {
+    "id": "end",
+    "img": "survival_ground__end",
+    "title": "Did you know?",
+    "big": "",
+    "bigSub": "",
+    "text": "Did you know the ground was the bigger danger?",
+    "vsec": 3.55,
+    "sec": 4.3
+   }
+  ],
+  "credits": {
+   "survival_ground__hook": "AI-generated illustration",
+   "survival_ground__steal": "AI-generated illustration",
+   "survival_ground__why": "AI-generated illustration",
+   "survival_ground__sleep": "AI-generated illustration",
+   "survival_ground__layer": "AI-generated illustration",
+   "survival_ground__boughs": "AI-generated illustration",
+   "survival_ground__leaves": "AI-generated illustration",
+   "survival_ground__pad": "AI-generated illustration",
+   "survival_ground__first": "AI-generated illustration",
+   "survival_ground__end": "AI-generated illustration"
+  }
+ },
+ "survival_stay": {
+  "title": "STAY PUT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_stay__hook",
+    "title": "Lost?",
+    "big": "",
+    "bigSub": "",
+    "text": "Lost in the woods?",
+    "vsec": 2.15,
+    "sec": 2.9
+   },
+   {
+    "id": "stop",
+    "img": "survival_stay__stop",
+    "title": "Stop moving",
+    "big": "",
+    "bigSub": "",
+    "text": "The best move might be to stop moving.",
+    "vsec": 3.27,
+    "sec": 4.03
+   },
+   {
+    "id": "start",
+    "img": "survival_stay__start",
+    "title": "Last known spot",
+    "big": "",
+    "bigSub": "",
+    "text": "Searchers start looking at your last known location.",
+    "vsec": 3.98,
+    "sec": 4.72
+   },
+   {
+    "id": "wander",
+    "img": "survival_stay__wander",
+    "title": "Don't wander",
+    "big": "",
+    "bigSub": "",
+    "text": "The more you wander, the harder you are to find.",
+    "vsec": 3.92,
+    "sec": 4.67
+   },
+   {
+    "id": "rule",
+    "img": "survival_stay__rule",
+    "title": "Hug a tree",
+    "big": "",
+    "bigSub": "",
+    "text": "Park rangers teach a simple rule: hug a tree.",
+    "vsec": 4.1,
+    "sec": 4.85
+   },
+   {
+    "id": "pick",
+    "img": "survival_stay__pick",
+    "title": "Pick a spot",
+    "big": "",
+    "bigSub": "",
+    "text": "Pick a tree, a big rock, or a bench.",
+    "vsec": 3.25,
+    "sec": 4.0
+   },
+   {
+    "id": "stay",
+    "img": "survival_stay__stay",
+    "title": "Stay there",
+    "big": "",
+    "bigSub": "",
+    "text": "Then stay there.",
+    "vsec": 2.0,
+    "sec": 2.75
+   },
+   {
+    "id": "seen",
+    "img": "survival_stay__seen",
+    "title": "Be seen",
+    "big": "",
+    "bigSub": "",
+    "text": "Stay visible, and make noise.",
+    "vsec": 2.75,
+    "sec": 3.5
+   },
+   {
+    "id": "whistle",
+    "img": "survival_stay__whistle",
+    "title": "Whistle",
+    "big": "",
+    "bigSub": "",
+    "text": "A whistle carries much farther than your voice.",
+    "vsec": 3.67,
+    "sec": 4.42
+   },
+   {
+    "id": "end",
+    "img": "survival_stay__end",
+    "title": "Stay put",
+    "big": "",
+    "bigSub": "",
+    "text": "Moving feels right, but staying put can bring you home sooner.",
+    "vsec": 4.72,
+    "sec": 5.47
+   }
+  ],
+  "credits": {
+   "survival_stay__hook": "AI-generated illustration",
+   "survival_stay__stop": "AI-generated illustration",
+   "survival_stay__start": "AI-generated illustration",
+   "survival_stay__wander": "AI-generated illustration",
+   "survival_stay__rule": "AI-generated illustration",
+   "survival_stay__pick": "AI-generated illustration",
+   "survival_stay__stay": "AI-generated illustration",
+   "survival_stay__seen": "AI-generated illustration",
+   "survival_stay__whistle": "AI-generated illustration",
+   "survival_stay__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);

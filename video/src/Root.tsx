@@ -733,6 +733,24 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="GizemSurvivalGround"
+        component={GizemShort}
+        defaultProps={{ slug: "survival_ground" }}
+        durationInFrames={gzFrames("survival_ground")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="GizemSurvivalStay"
+        component={GizemShort}
+        defaultProps={{ slug: "survival_stay" }}
+        durationInFrames={gzFrames("survival_stay")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="GizemGatesOfHell"
         component={GizemShort}
         defaultProps={{ slug: "gates_of_hell" }}
