@@ -3667,6 +3667,68 @@ export const STORIES: Record<string, MyStory> = {
    "woolpit__debate": "AI-generated illustration",
    "woolpit__end": "AI-generated illustration"
   }
+ },
+ "max_headroom": {
+  "title": "MAX HEADROOM INCIDENT",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "max_headroom__hook",
+    "title": "1987",
+    "big": "Chicago",
+    "bigSub": "",
+    "text": "In 1987, someone hijacked two Chicago TV stations, and has never been found.",
+    "vsec": 7.65,
+    "sec": 8.4
+   },
+   {
+    "id": "wgn",
+    "img": "max_headroom__wgn",
+    "title": "WGN",
+    "big": "9:14 pm",
+    "bigSub": "sports news",
+    "text": "On November twenty-second, the picture on WGN suddenly went dark during the sports news.",
+    "vsec": 7.28,
+    "sec": 8.03
+   },
+   {
+    "id": "wttw",
+    "img": "max_headroom__wttw",
+    "title": "WTTW",
+    "big": "90 sec",
+    "bigSub": "during Doctor Who",
+    "text": "Later that night, a masked figure took over a public TV station for about ninety seconds.",
+    "vsec": 7.05,
+    "sec": 7.8
+   },
+   {
+    "id": "mask",
+    "img": "max_headroom__mask",
+    "title": "The mask",
+    "big": "",
+    "bigSub": "",
+    "text": "The mask looked like a fictional TV character, but the people behind it were never identified.",
+    "vsec": 7.22,
+    "sec": 7.97
+   },
+   {
+    "id": "end",
+    "img": "max_headroom__end",
+    "title": "Unsolved",
+    "big": "",
+    "bigSub": "",
+    "text": "The case is still unsolved. Who was behind the mask?",
+    "vsec": 4.58,
+    "sec": 5.33
+   }
+  ],
+  "credits": {
+   "max_headroom__hook": "AI-generated illustration",
+   "max_headroom__wgn": "AI-generated illustration",
+   "max_headroom__wttw": "AI-generated illustration",
+   "max_headroom__mask": "AI-generated illustration",
+   "max_headroom__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
