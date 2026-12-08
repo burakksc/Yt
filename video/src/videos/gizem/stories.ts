@@ -3908,6 +3908,123 @@ export const STORIES: Record<string, MyStory> = {
    "survival_snake__swell": "AI-generated illustration",
    "survival_snake__end": "AI-generated illustration"
   }
+ },
+ "survival_moss": {
+  "title": "MOSS MYTH",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "survival_moss__hook",
+    "title": "Moss = North?",
+    "big": "",
+    "bigSub": "",
+    "text": "Does moss always grow on the north side of trees?",
+    "vsec": 3.98,
+    "sec": 4.72
+   },
+   {
+    "id": "not",
+    "img": "survival_moss__not",
+    "title": "Not really",
+    "big": "",
+    "bigSub": "",
+    "text": "Not really.",
+    "vsec": 1.77,
+    "sec": 2.52
+   },
+   {
+    "id": "partly",
+    "img": "survival_moss__partly",
+    "title": "Partly true",
+    "big": "",
+    "bigSub": "",
+    "text": "In the northern hemisphere, moss often favors the north side.",
+    "vsec": 4.9,
+    "sec": 5.65
+   },
+   {
+    "id": "why",
+    "img": "survival_moss__why",
+    "title": "Shade + damp",
+    "big": "",
+    "bigSub": "",
+    "text": "Because that side is usually shadier and damper.",
+    "vsec": 3.9,
+    "sec": 4.65
+   },
+   {
+    "id": "any",
+    "img": "survival_moss__any",
+    "title": "Any side",
+    "big": "",
+    "bigSub": "",
+    "text": "But moss grows wherever it is moist and shady, on any side of a tree.",
+    "vsec": 5.67,
+    "sec": 6.42
+   },
+   {
+    "id": "fork",
+    "img": "survival_moss__fork",
+    "title": "Rain & forks",
+    "big": "",
+    "bigSub": "",
+    "text": "Rain running down from a fork can put moss on the sunny side too.",
+    "vsec": 5.2,
+    "sec": 5.95
+   },
+   {
+    "id": "wet",
+    "img": "survival_moss__wet",
+    "title": "Wet forests",
+    "big": "",
+    "bigSub": "",
+    "text": "In very wet forests, moss can cover the whole trunk.",
+    "vsec": 4.55,
+    "sec": 5.3
+   },
+   {
+    "id": "fool",
+    "img": "survival_moss__fool",
+    "title": "It fools you",
+    "big": "",
+    "bigSub": "",
+    "text": "Experts say it can fool you as often as it helps.",
+    "vsec": 3.8,
+    "sec": 4.55
+   },
+   {
+    "id": "compass",
+    "img": "survival_moss__compass",
+    "title": "Use a compass",
+    "big": "",
+    "bigSub": "",
+    "text": "So carry a compass, and learn to use it.",
+    "vsec": 3.4,
+    "sec": 4.15
+   },
+   {
+    "id": "end",
+    "img": "survival_moss__end",
+    "title": "Trust it?",
+    "big": "",
+    "bigSub": "",
+    "text": "Would you have trusted the moss?",
+    "vsec": 2.52,
+    "sec": 3.27
+   }
+  ],
+  "credits": {
+   "survival_moss__hook": "AI-generated illustration",
+   "survival_moss__not": "AI-generated illustration",
+   "survival_moss__partly": "AI-generated illustration",
+   "survival_moss__why": "AI-generated illustration",
+   "survival_moss__any": "AI-generated illustration",
+   "survival_moss__fork": "AI-generated illustration",
+   "survival_moss__wet": "AI-generated illustration",
+   "survival_moss__fool": "AI-generated illustration",
+   "survival_moss__compass": "AI-generated illustration",
+   "survival_moss__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
