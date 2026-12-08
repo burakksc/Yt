@@ -1,0 +1,16 @@
+{
+ "w": 1344,
+ "h": 768,
+ "style": "photorealistic cinematic interior photograph, warm cozy lighting, highly detailed, sharp, no people, no text, no logos",
+ "items": {
+  "cabin": {
+   "prompt": "cozy log cabin interior at night, stone fireplace on the left with an empty dark firebox and a few unlit logs on an iron grate, wooden mantel with white candles, a small lantern and ivy, large wooden window on the right with straight evenly divided panes showing a snowy pine forest at night and a small distant cabin with warm lit windows, brown leather armchair with a knitted blanket and a plaid pillow, wooden coffee table in the foreground with a white mug with pine tree print, a stack of old books, a glass candle lantern, a pine branch and a pinecone, warm candle light, straight lines, correct perspective",
+   "seeds": [
+    11,
+    22,
+    33,
+    44
+   ]
+  }
+ }
+}
