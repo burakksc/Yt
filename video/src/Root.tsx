@@ -706,6 +706,15 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="GizemKasparHauser"
+        component={GizemShort}
+        defaultProps={{ slug: "kaspar_hauser" }}
+        durationInFrames={gzFrames("kaspar_hauser")}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="GizemGatesOfHell"
         component={GizemShort}
         defaultProps={{ slug: "gates_of_hell" }}

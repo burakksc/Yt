@@ -3729,6 +3729,68 @@ export const STORIES: Record<string, MyStory> = {
    "max_headroom__mask": "AI-generated illustration",
    "max_headroom__end": "AI-generated illustration"
   }
+ },
+ "kaspar_hauser": {
+  "title": "KASPAR HAUSER",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "kaspar_hauser__hook",
+    "title": "1828",
+    "big": "Nuremberg",
+    "bigSub": "",
+    "text": "In 1828, a teenage boy appeared in Nuremberg, holding a letter, and no one could explain who he was.",
+    "vsec": 9.0,
+    "sec": 9.75
+   },
+   {
+    "id": "letter",
+    "img": "kaspar_hauser__letter",
+    "title": "26 May 1828",
+    "big": "",
+    "bigSub": "",
+    "text": "He arrived on May twenty-sixth, carrying a letter addressed to a cavalry captain.",
+    "vsec": 6.33,
+    "sec": 7.08
+   },
+   {
+    "id": "prince",
+    "img": "kaspar_hauser__prince",
+    "title": "Hidden prince?",
+    "big": "",
+    "bigSub": "",
+    "text": "He became famous across Germany, and rumors said he was a hidden prince.",
+    "vsec": 5.7,
+    "sec": 6.45
+   },
+   {
+    "id": "stab",
+    "img": "kaspar_hauser__stab",
+    "title": "1833",
+    "big": "Ansbach",
+    "bigSub": "",
+    "text": "In 1833, he was stabbed in a park in Ansbach, and died.",
+    "vsec": 5.62,
+    "sec": 6.38
+   },
+   {
+    "id": "end",
+    "img": "kaspar_hauser__end",
+    "title": "Who was he?",
+    "big": "",
+    "bigSub": "",
+    "text": "The attacker was never found, and some even suspected the wound was self-inflicted. Who was Kaspar Hauser?",
+    "vsec": 8.32,
+    "sec": 9.07
+   }
+  ],
+  "credits": {
+   "kaspar_hauser__hook": "AI-generated illustration",
+   "kaspar_hauser__letter": "AI-generated illustration",
+   "kaspar_hauser__prince": "AI-generated illustration",
+   "kaspar_hauser__stab": "AI-generated illustration",
+   "kaspar_hauser__end": "AI-generated illustration"
+  }
  }
 };
 export const gzFrames = (slug: string, fps = 30) => STORIES[slug].scenes.reduce((a, s) => a + Math.round(s.sec * fps), 0);
