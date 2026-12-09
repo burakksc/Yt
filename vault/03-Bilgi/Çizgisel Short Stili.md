@@ -1,0 +1,15 @@
+---
+tags: [stil, shorts]
+tarih: 2026-12-09
+---
+# Çizgisel (flat vektör) Short stili — kullanıcının istediği
+Kullanıcı (2026-12-09): "İlk videolarımız çizgiseldi, sonra daha az dikkat çekici slayt işine döndük. Eskisi gibi çizgisel istiyorum."
+Referans (kanalda): Snowflake 6 sides (QZ9H1LsSBB0) = `KarTanesiShortEN`, -100°C (YMd0nNxN14g) = `Eksi100EN`, Istanbul underground (Z3F6kfZoJvc) = `IstanbulAltiShortEN`. Kod: `video/src/videos/kar-tanesi`, `eksi-100`, `istanbul-alti`.
+
+Özellikler (karelerden):
+- Görseller **kodla çizilmiş düz vektör/SVG** (AI fotoğraf değil): kar tanesi, molekül, şehir silueti, elektrik direkleri, harita çizgileri, sarnıç sütunları.
+- Koyu lacivert/siyah gece zemini, yağan kar noktaları, alt kısımda yumuşak tepe/zemin.
+- Üstte büyük kalın başlık (bazı kelimeler sarı), altında **FACT / MYTH / MAYBE** rozetleri.
+- Altta kelime kelime altyazı, vurgulu kelime sarı.
+- Diyagram öğeleri: −2 °C etiketi, "=" / "≠", numaralı kırmızı hap etiket (1 · HUMANS), harita pinleri.
+- Sahneler animasyonlu (çizgiler, nesneler hareket ediyor) — slayt+zoom değil.
