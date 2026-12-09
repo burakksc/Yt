@@ -22,7 +22,7 @@ const CANDLES: [number, number, number][] = [
 ];
 
 const Snow: React.FC<{ f: number; w: number; h: number; seed: number }> = ({ f, w, h, seed }) => {
-  const n = Math.round((w * h) / 900);
+  const n = Math.round((w * h) / 600);
   return (
     <>
       {Array.from({ length: n }, (_, i) => {
@@ -32,7 +32,7 @@ const Snow: React.FC<{ f: number; w: number; h: number; seed: number }> = ({ f, 
         const t = ((f * sp) / CABIN_LOOP + r) % 1;
         const x = r2 * w + 6 * Math.sin(TAU * (t * 3 + r));
         const y = t * (h + 20) - 10;
-        const s = 1.2 + (i % 3) * 0.6;
+        const s = 1.6 + (i % 3) * 0.7;
         return <div key={i} style={{ position: "absolute", left: x, top: y, width: s, height: s, borderRadius: s,
           background: "rgba(235,240,255,0.85)", filter: "blur(0.4px)" }} />;
       })}
@@ -49,11 +49,16 @@ export const CozyCabin: React.FC = () => {
       <div style={{ position: "absolute", left: 0, top: 0, width: 1344, height: 768, transform: "scale(1.4286)", transformOrigin: "0 0", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, transform: `scale(${camS}) translateX(${camX}px)`, transformOrigin: "50% 55%" }}>
           <img src={staticFile("cozy-cabin/C44_4k.jpg")} style={{ position: "absolute", width: 1344, height: 768 }} />
-          {WINDOWS.map(([x, y, w, h], i) => (
-            <div key={i} style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden" }}>
-              <Snow f={f} w={w} h={h} seed={i + 1} />
-            </div>
-          ))}
+          {/* snow only behind the glass panes (mask = glass pixels of the still) */}
+          <div style={{ position: "absolute", left: 0, top: 0, width: 1344, height: 768, opacity: 0.95,
+            WebkitMaskImage: `url(${staticFile("cozy-cabin/glass_mask.png")})`, maskImage: `url(${staticFile("cozy-cabin/glass_mask.png")})`,
+            WebkitMaskSize: "1344px 768px", maskSize: "1344px 768px", filter: "blur(0.3px)" }}>
+            {WINDOWS.map(([x, y, w, h], i) => (
+              <div key={i} style={{ position: "absolute", left: x, top: y, width: w, height: h, overflow: "hidden" }}>
+                <Snow f={f} w={w} h={h} seed={i + 1} />
+              </div>
+            ))}
+          </div>
           {/* room glow from fire */}
           <div style={{ position: "absolute", left: FX - 420, top: 250, width: 840, height: 520, mixBlendMode: "screen", opacity: 0.45 * fl,
             background: "radial-gradient(ellipse at 50% 45%, rgba(255,140,50,0.45), rgba(255,100,20,0.08) 55%, transparent 72%)" }} />
