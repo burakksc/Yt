@@ -45,3 +45,8 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 - Kuyruk scriptleri idempotent olmalı (scripts/shorts/make_short.sh, scripts/queue/run_*.sh).
 - Aynı anda tek ağır iş (bir render veya bir SDXL); ikisi birden bellek yetmezliği yapar.
 - Biten her videoyu hemen kontrol edip gönder; kullanıcı "biten var mı" diye sormak zorunda kalmasın.
+
+## Kural (2026-12-09): arka plan müziği + görsel stil
+- **Varsayılan Shorts müziği:** Mixkit "Cristales" (Eugenio Mininni, Mixkit Music Free License) → `video/public/gizem/bed_cristales.m4a` (ortalama −39 dB'e normalize, `volume={1} loop`). Kullanıcı ritimli/lo-fi/chill parçaları reddetti; "çok sakin" istiyor. Açıklamaya: `Music: "Cristales" by Eugenio Mininni (Mixkit).`
+- İstisna: yılan zehri Short'u (`SnakeLine`) için kullanıcı "Relax Beat" (Arulo) seçti.
+- **Görsel stil:** AI foto + zoom (slayt) yerine **çizgisel/vektörel** kodla çizilmiş SVG sahneler (KarTanesiShort tarzı). Referans: `vault/03-Bilgi/Çizgisel Short Stili.md`, örnek kod `video/src/videos/gizem/SnakeLine.tsx`.
