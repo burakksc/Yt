@@ -1,6 +1,6 @@
 ---
 tags: [video, cozy, 4k]
-durum: üretimde
+durum: teslim edildi (2026-12-09)
 ---
 # Cozy Kulübe Şömine (1 saat, 4K)
 - Kaynak: kullanıcının ChatGPT görseli → hatalar düzeltilerek SDXL ile 4 varyasyon; kullanıcı **seed 44**'ü seçti.

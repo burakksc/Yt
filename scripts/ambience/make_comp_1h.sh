@@ -13,5 +13,5 @@ if [ ! -s "$W/loop.mp4" ]; then
   rm -f $M
 fi
 for i in $(seq 180); do echo "file '$W/loop.mp4'"; done > $W/list.txt
-ffmpeg -v error -y -f concat -safe 0 -i $W/list.txt -i "$BED" -map 0:v -map 1:a -c:v copy -tag:v hvc1 -c:a copy -t 3600 -movflags +faststart "$OUT.tmp.mp4" && mv "$OUT.tmp.mp4" "$OUT"
+ffmpeg -v error -y -f concat -safe 0 -i $W/list.txt -i "$BED" -map 0:v -map 1:a -c:v copy -tag:v hvc1 -c:a aac -b:a 128k -t 3600 -movflags +faststart "$OUT.tmp.mp4" && mv "$OUT.tmp.mp4" "$OUT"
 ls -la "$OUT"; echo CHAIN_DONE
