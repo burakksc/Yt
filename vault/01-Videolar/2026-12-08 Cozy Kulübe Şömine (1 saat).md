@@ -1,8 +1,11 @@
 ---
 tags: [video, cozy, 4k]
-durum: base görsel kuyrukta (hayatta kalma Short'larından sonra)
+durum: üretimde
 ---
-# Cozy kulübe şömine — 1 saat 4K
-Kaynak: kullanıcının ChatGPT paylaşım linki (sadece 548×309 GIF önizleme indirilebildi) → sahne SDXL ile yeniden üretilecek, hatalar düzeltilerek.
-Hatalar: pencere kanatları hizasız; boyalı yapay ateş; maşa havada; buhar kupa dışından; raf ucu/sarmaşık; sehpa kenarı eğri.
-Plan: 4 varyasyon (projects/cozy-cabin-fire/prompts.json, scripts/queue/run_cabin_base.sh) → kullanıcı seçer → Real-ESRGAN 4K → Remotion: şöminede gerçek ateş klibi (karanlık firebox içinde screen blend), pencerede kar, kupa buharı, mum/fener titremesi → CC0 ateş + rüzgâr sesi → 1 saat 4K <400 MiB.
+# Cozy Kulübe Şömine (1 saat, 4K)
+- Kaynak: kullanıcının ChatGPT görseli → hatalar düzeltilerek SDXL ile 4 varyasyon; kullanıcı **seed 44**'ü seçti.
+- Düzeltmeler: sağdaki dolaptaki ikinci ateş → inpaint ile kapalı dolap/odunluk; boyalı ateş karartıldı, yerine gerçek ateş klibi (fire_loopA, sadece odunsuz üst alev kısmı, şömine ağzına kırpılı).
+- Hareket: pencerelerde kar, mum titremesi, ateş ışığı, kıvılcımlar, hafif kamera nefesi. Comp: `CozyCabin44` (`video/src/videos/cozy-cabin/CozyCabin.tsx`).
+- Ses: sentetik ateş (make_fire_ambience.py, piyanosuz, hiss 0, pops 0.12, roar 0.5) — telifsiz.
+- Üretim: `scripts/queue/run_cabin44.sh` (idempotent) → `scripts/ambience/make_comp_1h.sh`.
+- Ders: kamp ateşi klibinin odunları şöminede de çapraz çubuk gibi görünür → klibin sadece odunsuz üst alev bandını kullan.
