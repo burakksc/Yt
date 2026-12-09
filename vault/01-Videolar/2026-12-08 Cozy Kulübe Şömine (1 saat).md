@@ -9,3 +9,8 @@ durum: teslim edildi (2026-12-09)
 - Ses: sentetik ateş (make_fire_ambience.py, piyanosuz, hiss 0, pops 0.12, roar 0.5) — telifsiz.
 - Üretim: `scripts/queue/run_cabin44.sh` (idempotent) → `scripts/ambience/make_comp_1h.sh`.
 - Ders: kamp ateşi klibinin odunları şöminede de çapraz çubuk gibi görünür → klibin sadece odunsuz üst alev bandını kullan.
+
+## v2 ses (2026-12-09)
+- v1 sentetik ateş → "ses kötü". Gerçek kayıt örnekleri (A–D) → "çok yüksek"; yumuşatılmış (E–G) → "uğultu çok fazla"; uğultusuz (H–J) → "çok yüksek ve rahatsız edici".
+- Seçilen **M**: fısıltı kadar kısık gerçek ateş (BigSoundBank s2855 CC0; highpass 250 Hz, sert limiter, ortalama −44 dB) + Mixkit "Silent Descent" piyano (Eugenio Mininni, Mixkit Music Free License; ortalama −36 dB), parça sonrası 40 sn sessizlik.
+- Ders: bu kullanıcı için cozy ses = çok kısık, uğultusuz, çıtırtısı bastırılmış; piyano iyi karşılanıyor.
