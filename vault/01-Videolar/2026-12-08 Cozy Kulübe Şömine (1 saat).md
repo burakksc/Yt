@@ -14,3 +14,7 @@ durum: teslim edildi (2026-12-09)
 - v1 sentetik ateş → "ses kötü". Gerçek kayıt örnekleri (A–D) → "çok yüksek"; yumuşatılmış (E–G) → "uğultu çok fazla"; uğultusuz (H–J) → "çok yüksek ve rahatsız edici".
 - Seçilen **M**: fısıltı kadar kısık gerçek ateş (BigSoundBank s2855 CC0; highpass 250 Hz, sert limiter, ortalama −44 dB) + Mixkit "Silent Descent" piyano (Eugenio Mininni, Mixkit Music Free License; ortalama −36 dB), parça sonrası 40 sn sessizlik.
 - Ders: bu kullanıcı için cozy ses = çok kısık, uğultusuz, çıtırtısı bastırılmış; piyano iyi karşılanıyor.
+
+## v3 (2026-12-09) — teslim
+- Kar artık sadece cam arkasında (glass_mask.png). Döngü: video/out/keep/cabin44_loop.mp4.
+- Ses: kullanıcı "Kar fırtınası"nı seçti → BSB 2855 ateş (CC0) −46 dB + Mixkit sfx 1153 "Blizzard cold winds" (lowpass 1500) −34 dB. Script: scripts/queue/run_cabin44_blizzard.sh. 391 MiB.
