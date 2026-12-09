@@ -427,7 +427,7 @@ export const SnakeLineShort: React.FC = () => {
           </Series.Sequence>
         ))}
       </Series>
-      <Audio src={staticFile("gizem/bed.m4a")} volume={0.16} />
+      <Audio src={staticFile("gizem/bed_relax_beat.m4a")} volume={1} loop />
     </AbsoluteFill>
   );
 };
