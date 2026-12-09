@@ -30,6 +30,7 @@ import { DbCooperShort, DBC_FRAMES } from "./videos/gizem/DbCooperLine";
 import { BaychimoShort, BAY_FRAMES } from "./videos/gizem/BaychimoLine";
 import { BenningtonShort, BEN_FRAMES } from "./videos/gizem/BenningtonLine";
 import { RendleshamShort, REN_FRAMES } from "./videos/gizem/RendleshamLine";
+import { BaychimoGradShort, BAYG_FRAMES } from "./videos/gizem/BaychimoGrad";
 import { FirePreview, PREV_FRAMES } from "./videos/cozy-river/FirePreview";
 import { CozyRiverH, CozyRiverK, RIVER_FPS, RIVER_FRAMES } from "./videos/cozy-river";
 import { BRAN_FPS, BRAN_FRAMES } from "./videos/bran/story";
@@ -79,6 +80,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="BaychimoLine" component={BaychimoShort} durationInFrames={BAY_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="BenningtonLine" component={BenningtonShort} durationInFrames={BEN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="RendleshamLine" component={RendleshamShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="BaychimoGrad" component={BaychimoGradShort} durationInFrames={BAYG_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="CozyCabin44" component={CozyCabin} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="CozyRiverN" component={CozyRiverN} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="FirePreview" component={FirePreview} durationInFrames={PREV_FRAMES} fps={30} width={1920} height={1080} />

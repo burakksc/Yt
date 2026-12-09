@@ -1,0 +1,67 @@
+{
+ "w": 768,
+ "h": 1344,
+ "style": "modern flat vector illustration with soft gradients, geometric shapes, glowing accents, clean minimal style, no text, no letters, no faces",
+ "items": {
+  "hook": {
+   "prompt": "an abandoned old steamship drifting alone among arctic ice floes at night, big pale moon, eerie glow",
+   "seeds": [
+    3
+   ]
+  },
+  "ship": {
+   "prompt": "an old 1920s cargo steamship sailing in arctic waters, bales of fur cargo on deck, cold blue sky",
+   "seeds": [
+    3
+   ]
+  },
+  "ice": {
+   "prompt": "an old steamship stuck tight in frozen sea ice near a snowy coast, cracks in the ice",
+   "seeds": [
+    3
+   ]
+  },
+  "camp": {
+   "prompt": "a small wooden hut with a glowing window and chimney smoke on a snowy shore, a ship frozen in ice in the distance",
+   "seeds": [
+    3
+   ]
+  },
+  "storm": {
+   "prompt": "a violent arctic blizzard with swirling white snow over frozen sea, empty ice where a ship used to be",
+   "seeds": [
+    3
+   ]
+  },
+  "seen": {
+   "prompt": "a lonely steamship far away on the frozen horizon seen through drifting snow, tiny silhouettes of sled dogs in the foreground",
+   "seeds": [
+    3
+   ]
+  },
+  "decades": {
+   "prompt": "a ghostly translucent steamship drifting through arctic fog under green aurora borealis",
+   "seeds": [
+    3
+   ]
+  },
+  "last": {
+   "prompt": "an old steamship locked in thick pack ice under a starry polar night, aurora glow",
+   "seeds": [
+    3
+   ]
+  },
+  "search": {
+   "prompt": "a small search plane flying low over a vast empty frozen arctic sea, searchlight beam",
+   "seeds": [
+    3
+   ]
+  },
+  "end": {
+   "prompt": "a faint ghost ship silhouette in mist under a full moon over arctic ice, mysterious",
+   "seeds": [
+    3
+   ]
+  }
+ }
+}

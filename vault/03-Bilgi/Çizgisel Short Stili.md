@@ -13,3 +13,9 @@ Referans (kanalda): Snowflake 6 sides (QZ9H1LsSBB0) = `KarTanesiShortEN`, -100°
 - Altta kelime kelime altyazı, vurgulu kelime sarı.
 - Diyagram öğeleri: −2 °C etiketi, "=" / "≠", numaralı kırmızı hap etiket (1 · HUMANS), harita pinleri.
 - Sahneler animasyonlu (çizgiler, nesneler hareket ediyor) — slayt+zoom değil.
+
+## 2026-12-09 — kullanıcı çizgisel (kodla çizilmiş) stili BEĞENMEDİ
+- Yeni seçim: **düz gradyan** (modern flat vector, yumuşak gradyanlar, geometrik, parlak vurgular). SDXL stil öneki:
+  "modern flat vector illustration with soft gradients, geometric shapes, glowing accents, clean minimal style, no text, no letters, no faces"
+- Slayt gibi durmasın: her sahnede hareket (yavaş itme/pan, kar/sis/ışık efekti) + başlık/rozet + kelime altyazı.
+- Elenenler: çizgi roman, noir, yağlı boya, dosya panosu, kâğıt diorama, retro poster, anime, suluboya, sinematik 3D, gravür, kil.
