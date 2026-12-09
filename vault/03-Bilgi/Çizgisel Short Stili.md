@@ -19,3 +19,12 @@ Referans (kanalda): Snowflake 6 sides (QZ9H1LsSBB0) = `KarTanesiShortEN`, -100°
   "modern flat vector illustration with soft gradients, geometric shapes, glowing accents, clean minimal style, no text, no letters, no faces"
 - Slayt gibi durmasın: her sahnede hareket (yavaş itme/pan, kar/sis/ışık efekti) + başlık/rozet + kelime altyazı.
 - Elenenler: çizgi roman, noir, yağlı boya, dosya panosu, kâğıt diorama, retro poster, anime, suluboya, sinematik 3D, gravür, kil.
+
+## Hareket denemeleri (2026-12-09)
+- Düz gradyan AI görsel + kamera kaydırma da reddedildi: "yine hareketsiz slayt gibi".
+- 4 yol denendi (Baychimo giriş sahnesi, `StyleDemos.tsx`):
+  1. 2.5D derinlik parallax (Depth Anything V2 Small, Apache-2.0 → `scripts/media/parallax25d.py`).
+  2. AI resimden videoya (Wan 2.1): yapılamadı — HF ücretsiz kota token istiyor, burada GPU yok, disk ~3 GB.
+  3. Tamamen kodla çizilmiş hareketli vektör (gradyan gökyüzü, sallanan gemi, kayan buzlar, kar).
+  4. Mixkit gerçek stok video (720p; 1080 403 veriyor).
+- Kullanıcının seçimi bekleniyor.
