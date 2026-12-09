@@ -26,6 +26,10 @@ import { CozyRiverN } from "./videos/cozy-river/CozyPit";
 import { CozyCabin } from "./videos/cozy-cabin/CozyCabin";
 import { SnakeLineShort, SNAKE_FRAMES, SNAKE_FPS } from "./videos/gizem/SnakeLine";
 import { CircleLineShort, CIRCLE_FRAMES, CIRCLE_FPS } from "./videos/gizem/CircleLine";
+import { DbCooperShort, DBC_FRAMES } from "./videos/gizem/DbCooperLine";
+import { BaychimoShort, BAY_FRAMES } from "./videos/gizem/BaychimoLine";
+import { BenningtonShort, BEN_FRAMES } from "./videos/gizem/BenningtonLine";
+import { RendleshamShort, REN_FRAMES } from "./videos/gizem/RendleshamLine";
 import { FirePreview, PREV_FRAMES } from "./videos/cozy-river/FirePreview";
 import { CozyRiverH, CozyRiverK, RIVER_FPS, RIVER_FRAMES } from "./videos/cozy-river";
 import { BRAN_FPS, BRAN_FRAMES } from "./videos/bran/story";
@@ -71,6 +75,10 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="PitPreview" component={PitPreview} durationInFrames={PIT_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="SnakeLine" component={SnakeLineShort} durationInFrames={SNAKE_FRAMES} fps={SNAKE_FPS} width={1080} height={1920} />
       <Composition id="CircleLine" component={CircleLineShort} durationInFrames={CIRCLE_FRAMES} fps={CIRCLE_FPS} width={1080} height={1920} />
+      <Composition id="DbCooperLine" component={DbCooperShort} durationInFrames={DBC_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="BaychimoLine" component={BaychimoShort} durationInFrames={BAY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="BenningtonLine" component={BenningtonShort} durationInFrames={BEN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="RendleshamLine" component={RendleshamShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="CozyCabin44" component={CozyCabin} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="CozyRiverN" component={CozyRiverN} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="FirePreview" component={FirePreview} durationInFrames={PREV_FRAMES} fps={30} width={1920} height={1080} />

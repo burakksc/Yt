@@ -3725,5 +3725,345 @@
     "text": "So who really wrote the Circleville letters?"
    }
   ]
+ },
+ "dbcooper": {
+  "title": "dbcooper",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1971, a man hijacked a plane, took the money, and jumped out into the night. He was never found."
+   },
+   {
+    "id": "ticket",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "He bought his ticket as Dan Cooper. A news mix-up made him D.B. Cooper."
+   },
+   {
+    "id": "note",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "On the flight, he handed a note to a flight attendant. He said he had a bomb."
+   },
+   {
+    "id": "demand",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "He demanded two hundred thousand dollars and four parachutes."
+   },
+   {
+    "id": "swap",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In Seattle, he let the passengers go in exchange for the money."
+   },
+   {
+    "id": "jump",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Then, over dark forests, he jumped from the plane's rear stairs."
+   },
+   {
+    "id": "search",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "A huge search found no body and no parachute."
+   },
+   {
+    "id": "money",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1980, a boy found about six thousand dollars of the ransom on a river beach."
+   },
+   {
+    "id": "closed",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2016, the FBI stopped actively investigating."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So who was D.B. Cooper, and did he survive the jump?"
+   }
+  ]
+ },
+ "baychimo": {
+  "title": "baychimo",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1931, a ship was left behind in Arctic ice. For decades, people kept seeing it drifting alone."
+   },
+   {
+    "id": "ship",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The Baychimo was a cargo ship trading furs in the Arctic."
+   },
+   {
+    "id": "ice",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In late 1931, it got trapped in ice near Alaska."
+   },
+   {
+    "id": "camp",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The crew built a shelter nearby to wait out the winter."
+   },
+   {
+    "id": "storm",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Then a blizzard hit. When it cleared, the ship was gone."
+   },
+   {
+    "id": "seen",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Days later, it was spotted miles away. The crew saved what cargo they could, and left it."
+   },
+   {
+    "id": "decades",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "But the Baychimo didn't sink. It was sighted again and again for years."
+   },
+   {
+    "id": "last",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The last reported sighting was in 1969, frozen in pack ice."
+   },
+   {
+    "id": "search",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Searches have never found a wreck."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Is the ghost ship still out there?"
+   }
+  ]
+ },
+ "bennington": {
+  "title": "bennington",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In the 1940s, people started vanishing in the woods of Vermont. Most were never found."
+   },
+   {
+    "id": "place",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It happened around Glastenbury Mountain, near Bennington."
+   },
+   {
+    "id": "rivers",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1945, a seventy-four-year-old hunting guide, Middie Rivers, disappeared on a hunting trip."
+   },
+   {
+    "id": "search",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Searchers found almost nothing."
+   },
+   {
+    "id": "paula",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1946, Paula Welden, an eighteen-year-old student, went for a hike nearby."
+   },
+   {
+    "id": "gone",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "She was never seen again, despite a huge search."
+   },
+   {
+    "id": "more",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Over the next few years, more people vanished in the same area."
+   },
+   {
+    "id": "name",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Writer Joseph Citro later called it the Bennington Triangle."
+   },
+   {
+    "id": "theories",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Some say it is just rugged, dangerous wilderness. Others aren't so sure."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "What do you think happened in those woods?"
+   }
+  ]
+ },
+ "rendlesham": {
+  "title": "rendlesham",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In December 1980, airmen near an English air base reported strange lights in a forest. It's called Britain's Roswell."
+   },
+   {
+    "id": "base",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It happened outside RAF Woodbridge, in Suffolk, England."
+   },
+   {
+    "id": "lights",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Late at night, guards saw glowing lights in the trees beyond the back gate."
+   },
+   {
+    "id": "patrol",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "A small patrol went into the forest to look."
+   },
+   {
+    "id": "marks",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Later, marks were reported on the ground, and damaged branches."
+   },
+   {
+    "id": "halt",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "A few nights later, deputy base commander Charles Halt went in himself, recording on tape."
+   },
+   {
+    "id": "memo",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "He wrote an official memo, titled Unexplained Lights."
+   },
+   {
+    "id": "skeptic",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Skeptics point to a lighthouse flashing on the coast nearby."
+   },
+   {
+    "id": "open",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "But some witnesses still say it was something else."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So what did they really see in Rendlesham Forest?"
+   }
+  ]
  }
 }

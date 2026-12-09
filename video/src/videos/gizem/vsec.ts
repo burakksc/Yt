@@ -1,0 +1,51 @@
+// Narration lengths (seconds of speech, trailing silence trimmed) per line-art Short. Generated.
+export const VSEC = {
+ "dbcooper": {
+  "hook": 8.15,
+  "ticket": 5.21,
+  "note": 4.99,
+  "demand": 4.02,
+  "swap": 4.39,
+  "jump": 4.54,
+  "search": 3.32,
+  "money": 6.21,
+  "closed": 4.55,
+  "end": 3.85
+ },
+ "baychimo": {
+  "hook": 8.41,
+  "ship": 4.05,
+  "ice": 4.66,
+  "camp": 3.77,
+  "storm": 3.64,
+  "seen": 6.02,
+  "decades": 4.9,
+  "last": 5.44,
+  "search": 2.39,
+  "end": 2.17
+ },
+ "bennington": {
+  "hook": 6.72,
+  "place": 3.82,
+  "rivers": 7.76,
+  "search": 2.26,
+  "paula": 6.34,
+  "gone": 3.33,
+  "more": 4.29,
+  "name": 4.19,
+  "theories": 5.14,
+  "end": 2.56
+ },
+ "rendlesham": {
+  "hook": 8.86,
+  "base": 3.94,
+  "lights": 4.87,
+  "patrol": 2.98,
+  "marks": 4.43,
+  "halt": 6.5,
+  "memo": 3.87,
+  "skeptic": 3.79,
+  "open": 3.14,
+  "end": 3.26
+ }
+} as const;
