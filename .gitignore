@@ -15,3 +15,6 @@ assets/sfx_fire/
 assets/piano/
 assets/mixkit-*.mp4
 projects/flight/real/*.mp4
+
+# Mixkit stock clips (re-downloadable: https://assets.mixkit.co/videos/<id>/<id>-720.mp4)
+video/public/gizem/stock/

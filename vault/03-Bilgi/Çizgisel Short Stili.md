@@ -28,3 +28,5 @@ Referans (kanalda): Snowflake 6 sides (QZ9H1LsSBB0) = `KarTanesiShortEN`, -100°
   3. Tamamen kodla çizilmiş hareketli vektör (gradyan gökyüzü, sallanan gemi, kayan buzlar, kar).
   4. Mixkit gerçek stok video (720p; 1080 403 veriyor).
 - Kullanıcının seçimi bekleniyor.
+
+- Mix stili (demo 3+4) seçildi. Stok klipler video/public/gizem/stock/mk_<id>.mp4 (gitignore; indirme: https://assets.mixkit.co/videos/<id>/<id>-720.mp4). Baychimo: 48402, 34870, 27228, 25244, 1089, 27377 (kar, screen blend). Kod: MixKit.tsx, BaychimoMix.tsx.

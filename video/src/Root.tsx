@@ -28,6 +28,7 @@ import { SnakeLineShort, SNAKE_FRAMES, SNAKE_FPS } from "./videos/gizem/SnakeLin
 import { CircleLineShort, CIRCLE_FRAMES, CIRCLE_FPS } from "./videos/gizem/CircleLine";
 import { DbCooperShort, DBC_FRAMES } from "./videos/gizem/DbCooperLine";
 import { BaychimoShort, BAY_FRAMES } from "./videos/gizem/BaychimoLine";
+import { BaychimoMixShort } from "./videos/gizem/BaychimoMix";
 import { BenningtonShort, BEN_FRAMES } from "./videos/gizem/BenningtonLine";
 import { RendleshamShort, REN_FRAMES } from "./videos/gizem/RendleshamLine";
 import { BaychimoGradShort, BAYG_FRAMES } from "./videos/gizem/BaychimoGrad";
@@ -79,6 +80,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CircleLine" component={CircleLineShort} durationInFrames={CIRCLE_FRAMES} fps={CIRCLE_FPS} width={1080} height={1920} />
       <Composition id="DbCooperLine" component={DbCooperShort} durationInFrames={DBC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="BaychimoLine" component={BaychimoShort} durationInFrames={BAY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="BaychimoMix" component={BaychimoMixShort} durationInFrames={BAY_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="BenningtonLine" component={BenningtonShort} durationInFrames={BEN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="RendleshamLine" component={RendleshamShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="BaychimoGrad" component={BaychimoGradShort} durationInFrames={BAYG_FRAMES} fps={30} width={1080} height={1920} />
