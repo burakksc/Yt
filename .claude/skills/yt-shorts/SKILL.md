@@ -47,6 +47,7 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 - Biten her videoyu hemen kontrol edip gönder; kullanıcı "biten var mı" diye sormak zorunda kalmasın.
 
 ## Kural (2026-12-09): arka plan müziği + görsel stil
-- **Varsayılan Shorts müziği:** Mixkit "Cristales" (Eugenio Mininni, Mixkit Music Free License) → `video/public/gizem/bed_cristales.m4a` (ortalama −39 dB'e normalize, `volume={1} loop`). Kullanıcı ritimli/lo-fi/chill parçaları reddetti; "çok sakin" istiyor. Açıklamaya: `Music: "Cristales" by Eugenio Mininni (Mixkit).`
+- **Shorts müziği dönüşümlü (kullanıcı 2026-12-09: "bir Q bir O"):** `scripts/shorts/next_bed.py` sıradakini seçer (cristales ↔ clean_soul); gizem_build.py bunu stories.json[slug].bed'e otomatik yazar ve kredi satırını basar. Özel (çizgisel) comp'larda da `next_bed.py` çalıştırıp o bed'i kullan. Clean Soul = Kevin MacLeod (incompetech.com) CC BY 4.0 → açıklamaya atıf ZORUNLU.
+- Eski varsayılan: Mixkit "Cristales" (Eugenio Mininni, Mixkit Music Free License) → `video/public/gizem/bed_cristales.m4a` (ortalama −39 dB'e normalize, `volume={1} loop`). Kullanıcı ritimli/lo-fi/chill parçaları reddetti; "çok sakin" istiyor. Açıklamaya: `Music: "Cristales" by Eugenio Mininni (Mixkit).`
 - İstisna: yılan zehri Short'u (`SnakeLine`) için kullanıcı "Relax Beat" (Arulo) seçti.
 - **Görsel stil:** AI foto + zoom (slayt) yerine **çizgisel/vektörel** kodla çizilmiş SVG sahneler (KarTanesiShort tarzı). Referans: `vault/03-Bilgi/Çizgisel Short Stili.md`, örnek kod `video/src/videos/gizem/SnakeLine.tsx`.

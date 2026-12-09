@@ -104,7 +104,7 @@ export const GizemShort: React.FC<{ slug: string }> = ({ slug }) => {
           </Series.Sequence>
         ))}
       </Series>
-      <Audio src={staticFile("gizem/bed_cristales.m4a")} volume={1} loop />
+      <Audio src={staticFile(`gizem/bed_${st.bed ?? "cristales"}.m4a`)} volume={1} loop />
     </AbsoluteFill>
   );
 };

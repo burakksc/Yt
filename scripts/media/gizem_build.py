@@ -17,6 +17,9 @@ for sc in st['scenes']:
     else: sc.pop('fit', None)
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'video/public/gizem/{slug}/en/{sc["id"]}.wav'], capture_output=True, text=True).stdout)
     sc['vsec'] = round(dur, 2); sc['sec'] = round(dur + 0.75 + (3.2 if sc.get('sfx') else 0), 2)
+if 'bed' not in st:
+    sys.path.insert(0, 'scripts/shorts'); from next_bed import next_bed, CREDIT
+    st['bed'] = next_bed(); print('bed:', st['bed'], '|', CREDIT[st['bed']])
 st['credits'] = {s['img']: credit for s in st['scenes']} if credit else {}
 p = 'video/src/videos/gizem/stories.ts'; s = open(p).read()
 key = 'STORIES: Record<string, MyStory> = '; i = s.index(key) + len(key); j = s.index('};\nexport const gzFrames')

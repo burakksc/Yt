@@ -1,7 +1,7 @@
 // generated from projects/gizem/stories.json by the build step — edit the JSON
 export const GZ_LEAD = 0.25;
 export type MyScene = {id:string;img:string;title:string;big:string;bigSub:string;text:string;sec:number;vsec:number;sfx?:string;fit?:"contain"};
-export type MyStory = {title:string;scenes:MyScene[];credits:Record<string,string>};
+export type MyStory = {title:string;scenes:MyScene[];credits:Record<string,string>;bed?:string};
 export const STORIES: Record<string, MyStory> = {
  "bloop": {
   "title": "THE BLOOP",
