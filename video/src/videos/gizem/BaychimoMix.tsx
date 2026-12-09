@@ -4,7 +4,7 @@ import React from "react";
 import { interpolate, random, useCurrentFrame, useVideoConfig } from "remotion";
 import { BigQ, clamp, CX, H, makeLineShort, W } from "./LineKit";
 import { BAY_STORY } from "./BaychimoLine";
-import { Marker, RealSnow, Readability, Snow, Stock } from "./MixKit";
+import { Marker, Readability, Snow } from "./MixKit";
 
 const HZ = 1080; // horizon
 
@@ -151,7 +151,22 @@ const ShipV: React.FC = () => {
   );
 };
 
-const IceV: React.FC = () => (<Stock src="gizem/stock/mk_48402.mp4" from={4} zoom={[1.05, 1.2]} tint="rgba(20,30,70,0.18)"><Snow n={40} /></Stock>);
+const IceV: React.FC = () => {
+  const { k } = useK();
+  const close = interpolate(k, [0, 0.8], [0, 1], clamp);
+  return (
+    <>
+      <Arctic pal={DUSK} frozen floes={false} ship={{ x: 540, s: 0.8, y: HZ + 40, bob: 1 - close }} push={0.1}
+        front={<>{[-1, 1].map((d) => [0, 1, 2].map((i) => (
+          <g key={`${d}${i}`} transform={`translate(${540 + d * (900 - 560 * close) + d * i * 140} ${HZ + 180 + i * 150}) scale(${1 + i * 0.3})`}>
+            <path d="M -170 0 L -120 -46 L 60 -56 L 170 -16 L 150 26 L -150 30 Z" fill="url(#floe)" />
+            <path d="M -150 30 L 150 26 L 125 54 L -125 58 Z" fill="#7f8cc4" opacity={0.7} />
+          </g>)))}</>} />
+      <Snow n={50} speed={60} />
+      <Readability />
+    </>
+  );
+};
 
 const CampV: React.FC = () => {
   const { t } = useK();
@@ -185,22 +200,38 @@ const CampV: React.FC = () => {
 
 const StormV: React.FC = () => {
   const { k } = useK();
-  const white = interpolate(k, [0.35, 0.6, 0.85, 1], [0, 0.85, 0.85, 0.3], clamp);
+  const white = interpolate(k, [0.25, 0.55, 0.8, 1], [0, 0.8, 0.8, 0.25], clamp);
+  const shipO = interpolate(k, [0.4, 0.6], [1, 0], clamp);
   return (
-    <Stock src="gizem/stock/mk_34870.mp4" from={0} zoom={[1.15, 1.0]} tint="rgba(30,40,80,0.25)">
-      <RealSnow opacity={0.9} scale={1.6} />
-      <RealSnow opacity={0.7} from={12} scale={1.1} />
-      <Snow n={140} speed={420} wind={-260} />
+    <>
+      <Arctic pal={DUSK} frozen floes={false} ship={{ x: 560, s: 0.7, y: HZ + 30, bob: 0, o: shipO }} push={0.05} />
+      <Snow n={220} speed={520} wind={-380} />
       <div style={{ position: "absolute", inset: 0, background: "#e9eef8", opacity: white }} />
-    </Stock>
+      <Snow n={120} speed={700} wind={-500} />
+      <Readability />
+    </>
   );
 };
 
-const SeenV: React.FC = () => (
-  <Stock src="gizem/stock/mk_27228.mp4" from={1} zoom={[1.0, 1.15]}>
-    <Marker x={300} y={1020} start={0.8} />
-  </Stock>
-);
+const SeenV: React.FC = () => {
+  const { t, k } = useK();
+  const sx = interpolate(k, [0, 1], [-40, 40]);
+  return (
+    <>
+      <Arctic pal={DUSK} frozen floes={false} ship={{ x: 760 + sx, s: 0.35, y: HZ + 10, bob: 0.3 }} push={0.12} />
+      {/* binocular view */}
+      <svg width={W} height={H} style={{ position: "absolute" }}>
+        <defs><mask id="bino"><rect width={W} height={H} fill="white" />
+          <circle cx={400 + sx} cy={1000} r={300} fill="black" /><circle cx={720 + sx} cy={1000} r={300} fill="black" /></mask></defs>
+        <rect width={W} height={H} fill="#060a16" mask="url(#bino)" opacity={0.92} />
+      </svg>
+      <Marker x={760 + sx * 2} y={990} start={0.9} />
+      <Readability strength={0.6} />
+      <div style={{ position: "absolute", top: 1290, width: W, textAlign: "center", fontSize: 54, fontWeight: 900, color: "#ffcc00",
+        opacity: interpolate(t, [1.2, 1.6], [0, 1], clamp), letterSpacing: 4 }}>MILES AWAY</div>
+    </>
+  );
+};
 
 const DecadesV: React.FC = () => {
   const { k } = useK();
@@ -216,19 +247,51 @@ const DecadesV: React.FC = () => {
   );
 };
 
-const LastV: React.FC = () => (<Stock src="gizem/stock/mk_25244.mp4" from={6} zoom={[1.0, 1.18]} tint="rgba(20,30,70,0.15)"><Snow n={30} /></Stock>);
+const LastV: React.FC = () => {
+  const { t } = useK();
+  return (
+    <>
+      <Arctic pal={NIGHT} frozen floes={false} ship={{ x: 540, s: 0.75, y: HZ + 50, bob: 0 }} push={0.1}
+        front={<>
+          {/* icicles on the hull */}
+          {new Array(9).fill(0).map((_, i) => (
+            <path key={i} d={`M ${375 + i * 40} ${HZ + 60} l 10 ${30 + (i % 3) * 18} l 10 ${-30 - (i % 3) * 18} Z`} fill="#e8f4ff" opacity={0.9} />
+          ))}
+          {/* pack ice ridges in front */}
+          {[0, 1, 2].map((i) => (
+            <path key={i} d={`M -40 ${HZ + 200 + i * 170} L 160 ${HZ + 140 + i * 170} L 330 ${HZ + 190 + i * 170} L 520 ${HZ + 120 + i * 170} L 720 ${HZ + 200 + i * 170} L 900 ${HZ + 150 + i * 170} L 1120 ${HZ + 190 + i * 170} L 1120 ${HZ + 260 + i * 170} L -40 ${HZ + 260 + i * 170} Z`}
+              fill="url(#floe)" opacity={0.95} />
+          ))}
+          <circle cx={540} cy={HZ - 120} r={300 + 20 * Math.sin(t * 2)} fill="#bfe3ff" opacity={0.08} filter="url(#blur8)" />
+        </>} />
+      <Snow n={60} />
+      <Readability />
+    </>
+  );
+};
 
 const SearchV: React.FC = () => {
   const { t } = useK();
   return (
-    <Stock src="gizem/stock/mk_1089.mp4" from={3} zoom={[1.05, 1.15]} tint="rgba(10,20,50,0.35)">
-      <svg width={W} height={H} style={{ position: "absolute" }}>
-        {[0, 1, 2].map((i) => {
-          const p = ((t * 0.45 + i / 3) % 1);
-          return <ellipse key={i} cx={CX} cy={1150} rx={60 + 520 * p} ry={(60 + 520 * p) * 0.3} fill="none" stroke="#7be0a6" strokeWidth={5} opacity={0.7 * (1 - p)} />;
-        })}
-      </svg>
-    </Stock>
+    <>
+      <Arctic pal={FOG} floes push={0.06}
+        front={<>
+          {/* search boat + sweeping searchlight */}
+          <g transform={`translate(${300 + t * 20} ${HZ + 90}) scale(0.5)`}>
+            <path d="M -200 0 L 200 0 L 160 80 L -160 80 Z" fill="#1b1f3a" />
+            <rect x={-80} y={-70} width={140} height={70} fill="#2a2f55" />
+            <circle cx={40} cy={-80} r={18} fill="#fff6dc" />
+          </g>
+          <path d={`M ${320 + t * 20} ${HZ + 50} L ${900 + 260 * Math.sin(t * 0.9)} ${HZ + 520} L ${1080 + 260 * Math.sin(t * 0.9)} ${HZ + 380} Z`}
+            fill="#fff6dc" opacity={0.18} filter="url(#blur8)" />
+          {[0, 1, 2].map((i) => {
+            const p = ((t * 0.45 + i / 3) % 1);
+            return <ellipse key={i} cx={640} cy={HZ + 420} rx={60 + 480 * p} ry={(60 + 480 * p) * 0.3} fill="none" stroke="#7be0a6" strokeWidth={5} opacity={0.7 * (1 - p)} />;
+          })}
+        </>} />
+      <Snow n={40} speed={50} />
+      <Readability />
+    </>
   );
 };
 
