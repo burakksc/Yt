@@ -50,7 +50,7 @@ export const VSEC = {
  },
  "gobekli": {
   "hook": 7.54,
-  "place": 3.17,
+  "place": 3.12,
   "found": 7.68,
   "pillars": 5.74,
   "carvings": 4.64,
@@ -58,6 +58,6 @@ export const VSEC = {
   "builders": 5.15,
   "how": 4.34,
   "more": 2.94,
-  "end": 2.17
+  "end": 2.09
  }
 } as const;
