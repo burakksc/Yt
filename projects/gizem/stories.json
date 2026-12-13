@@ -4065,5 +4065,90 @@
     "text": "So what did they really see in Rendlesham Forest?"
    }
   ]
+ },
+ "gobekli": {
+  "title": "Göbekli Tepe",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In southern Turkey stands a stone temple about eleven thousand five hundred years old. It's older than writing."
+   },
+   {
+    "id": "place",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It's called Göbekli Tepe, near Şanlıurfa."
+   },
+   {
+    "id": "found",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Found in 1963, it was mistaken for old graves. Digging began in 1995."
+   },
+   {
+    "id": "pillars",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Its T-shaped pillars stand five and a half meters tall, and weigh around eight tons."
+   },
+   {
+    "id": "carvings",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "They're carved with foxes, boars, snakes, vultures and scorpions."
+   },
+   {
+    "id": "age",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It's about six thousand years older than Stonehenge."
+   },
+   {
+    "id": "builders",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And its builders likely didn't farm yet. No pottery, no metal tools."
+   },
+   {
+    "id": "how",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So how did they move stones this big? Researchers still debate it."
+   },
+   {
+    "id": "more",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And many more stone circles still lie buried."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So who built Göbekli Tepe?"
+   }
+  ]
  }
 }

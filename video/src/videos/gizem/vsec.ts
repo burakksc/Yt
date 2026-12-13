@@ -47,5 +47,17 @@ export const VSEC = {
   "skeptic": 3.79,
   "open": 3.14,
   "end": 3.26
+ },
+ "gobekli": {
+  "hook": 7.54,
+  "place": 3.17,
+  "found": 7.68,
+  "pillars": 5.74,
+  "carvings": 4.64,
+  "age": 3.36,
+  "builders": 5.15,
+  "how": 4.34,
+  "more": 2.94,
+  "end": 2.17
  }
 } as const;
