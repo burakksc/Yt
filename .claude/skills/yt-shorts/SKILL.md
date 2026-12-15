@@ -55,3 +55,6 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 ## Müzik seviyesi (2026-12-13)
 - Kullanıcı: "altta müzik yok". Bed dosyaları -39 dB ortalamaydı (anlatıcı ~-20 dB) → telefonda duyulmuyor. bed_cristales ve bed_clean_soul +8 dB yapıldı (ortalama -31 dB). Bundan sonra bed bu seviyede.
 - Cristales kaynağının ilk ~90 sn neredeyse sessizdi (-55/-60 dB) → Shorts boyunca müzik duyulmuyordu. bed_cristales.m4a: 95–282 sn kesildi, dynaudnorm + ortalama -31 dB. Yeni bed eklerken ilk 60 sn seviyesini 5 sn pencerelerle ölç.
+
+## Müzik seviyesi 2 (2026-12-15)
+- Kullanıcı: "Muzik cok yuksek sesli, biraz kis". LineKit bed volume 1 → 0.5 (~-6 dB). Tüm vektör Shorts için geçerli; yeni bed eklerken bu seviyeyi koru.

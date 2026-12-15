@@ -144,7 +144,7 @@ export const makeLineShort = (opts: {
             </Series.Sequence>
           ))}
         </Series>
-        <Audio src={staticFile(opts.bed)} volume={1} loop />
+        <Audio src={staticFile(opts.bed)} volume={0.5} loop />
       </AbsoluteFill>
     );
   };
