@@ -431,7 +431,7 @@ export const CablesAnimShort = makeLineShort({
   story: CAB_STORY,
   visuals: { hook: HookV, y1858: Y1858V, fail: FailV, eastern: EasternV, fiber: FiberV, ship: ShipV, plow: PlowV, deep: DeepV, damage: DamageV, end: EndV },
   voiceDir: "gizem/cables/en",
-  bed: "gizem/bed_cristales.m4a",
+  bed: "gizem/bed_clean_soul.m4a",
   Background: () => null,
   bg: "#070b24",
 });

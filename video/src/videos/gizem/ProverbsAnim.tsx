@@ -460,7 +460,7 @@ export const ProverbsAnimShort = makeLineShort({
   story: PRV_STORY,
   visuals: { hook: HookV, cat1: Cat1V, cat2: Cat2V, horse1: Horse1V, horse2: Horse2V, chick1: Chick1V, chick2: Chick2V, daruma1: Daruma1V, daruma2: Daruma2V, end: EndV },
   voiceDir: "gizem/proverbs/en",
-  bed: "gizem/bed_cristales.m4a",
+  bed: "gizem/bed_clean_soul.m4a",
   Background: () => null,
   bg: "#0d1230",
 });
