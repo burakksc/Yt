@@ -4235,5 +4235,90 @@
     "text": "Which saying does your language have? Tell us in the comments."
    }
   ]
+ },
+ "internet": {
+  "title": "Origin of the Internet",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Six billion people use the internet. But where did it begin?"
+   },
+   {
+    "id": "lo",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1969, a computer at UCLA tried to send the word login to Stanford."
+   },
+   {
+    "id": "crash",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It sent L, then O, and crashed. The first message was: LO."
+   },
+   {
+    "id": "arpanet",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It was called ARPANET, a US Defense Department project."
+   },
+   {
+    "id": "packets",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Its trick: cut messages into small packets that find their own way."
+   },
+   {
+    "id": "tcp",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1974, Cerf and Kahn designed TCP/IP, one language for all networks."
+   },
+   {
+    "id": "birthday",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "ARPANET adopted it in 1983, the internet's unofficial birthday."
+   },
+   {
+    "id": "web",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The web came later, in 1989, from Tim Berners-Lee at CERN."
+   },
+   {
+    "id": "cables",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Over ninety-nine percent of data between continents runs through undersea cables."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And it all began with: LO."
+   }
+  ]
  }
 }

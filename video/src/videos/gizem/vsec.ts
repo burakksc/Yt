@@ -71,5 +71,17 @@ export const VSEC = {
   "daruma1": 4.1,
   "daruma2": 5.34,
   "end": 3.76
+ },
+ "internet": {
+  "hook": 4.11,
+  "lo": 6.67,
+  "crash": 4.77,
+  "arpanet": 5.13,
+  "packets": 4.62,
+  "tcp": 7.26,
+  "birthday": 6.29,
+  "web": 5.0,
+  "cables": 5.7,
+  "end": 2.29
  }
 } as const;
