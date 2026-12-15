@@ -4150,5 +4150,90 @@
     "text": "So who built Göbekli Tepe?"
    }
   ]
+ },
+ "proverbs": {
+  "title": "Proverb Origins",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "You use these sayings all the time. But where do they actually come from?"
+   },
+   {
+    "id": "cat1",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Curiosity killed the cat? The original saying was care killed the cat."
+   },
+   {
+    "id": "cat2",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It's in a 1598 play by Ben Jonson. Care meant worry. So worry killed the cat."
+   },
+   {
+    "id": "horse1",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Don't look a gift horse in the mouth. A horse's teeth show its age."
+   },
+   {
+    "id": "horse2",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So checking a gift horse's teeth was rude. Saint Jerome wrote it down around sixteen hundred years ago."
+   },
+   {
+    "id": "chick1",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Don't count your chickens before they hatch comes from an old fable."
+   },
+   {
+    "id": "chick2",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "A milkmaid dreams of everything her milk will buy, and then drops the pail."
+   },
+   {
+    "id": "daruma1",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In Japan, people say: fall seven times, stand up eight."
+   },
+   {
+    "id": "daruma2",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It's linked to the Daruma doll. Its heavy base pops it back up every time."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Which saying does your language have? Tell us in the comments."
+   }
+  ]
  }
 }

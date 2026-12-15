@@ -59,5 +59,17 @@ export const VSEC = {
   "how": 4.34,
   "more": 2.94,
   "end": 2.09
+ },
+ "proverbs": {
+  "hook": 4.46,
+  "cat1": 4.85,
+  "cat2": 6.42,
+  "horse1": 4.41,
+  "horse2": 7.29,
+  "chick1": 4.05,
+  "chick2": 5.21,
+  "daruma1": 4.1,
+  "daruma2": 5.34,
+  "end": 3.76
  }
 } as const;
