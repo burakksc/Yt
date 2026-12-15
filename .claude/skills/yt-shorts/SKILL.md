@@ -58,3 +58,4 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 
 ## Müzik seviyesi 2 (2026-12-15)
 - Kullanıcı: "Muzik cok yuksek sesli, biraz kis". LineKit bed volume 1 → 0.5 (~-6 dB). Tüm vektör Shorts için geçerli; yeni bed eklerken bu seviyeyi koru.
+- 2026-12-15: "Proverbs müziği hâlâ yüksek" → Cristales dosyası Clean Soul'dan 4,4 dB yüksekti; Cristales -8 dB (ortalama -34,6). Videoda müzik aralarda ~-47/-50 dB, ses ~-24 dB.
