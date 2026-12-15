@@ -4320,5 +4320,90 @@
     "text": "And it all began with: LO."
    }
   ]
+ },
+ "cables": {
+  "title": "Undersea Cables",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "How does the internet cross the ocean? Through cables on the sea floor."
+   },
+   {
+    "id": "y1858",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1858, the first Atlantic cable carried Queen Victoria's message. It took sixteen hours."
+   },
+   {
+    "id": "fail",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Weeks later, it died. Too much voltage burned it out."
+   },
+   {
+    "id": "eastern",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1866, the giant ship Great Eastern laid one that lasted."
+   },
+   {
+    "id": "fiber",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 1988 came fiber optics. Data now crosses the ocean as light."
+   },
+   {
+    "id": "ship",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Cable ships unroll thousands of kilometers of it as they sail."
+   },
+   {
+    "id": "plow",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Near the shore, a plow buries it under the seabed, wrapped in steel armor."
+   },
+   {
+    "id": "deep",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In the deep ocean, it just rests on the bottom, about as thick as a garden hose."
+   },
+   {
+    "id": "damage",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Most breaks aren't sharks. They're fishing gear and ship anchors."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Today, over a million kilometers of cable circle the world."
+   }
+  ]
  }
 }

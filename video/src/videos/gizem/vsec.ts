@@ -83,5 +83,17 @@ export const VSEC = {
   "web": 5.0,
   "cables": 5.7,
   "end": 2.29
+ },
+ "cables": {
+  "hook": 4.74,
+  "y1858": 7.84,
+  "fail": 3.76,
+  "eastern": 5.32,
+  "fiber": 5.63,
+  "ship": 4.44,
+  "plow": 5.12,
+  "deep": 5.52,
+  "damage": 4.28,
+  "end": 4.42
  }
 } as const;
