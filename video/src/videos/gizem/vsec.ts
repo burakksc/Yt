@@ -117,5 +117,16 @@ export const VSEC = {
   "prologue": 5.7,
   "open": 2.23,
   "end": 3.7
+ },
+ "charro": {
+  "hook": 4.82,
+  "look": 7.02,
+  "road": 4.47,
+  "horse": 4.21,
+  "offer": 4.04,
+  "past": 5.64,
+  "flee": 3.81,
+  "replace": 6.61,
+  "end": 5.08
  }
 } as const;

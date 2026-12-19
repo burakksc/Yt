@@ -4559,5 +4559,82 @@
     "text": "So the first Christmas trees needed guards."
    }
   ]
+ },
+ "charro": {
+  "title": "El Charro Negro",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In Mexico, there's a legend about a rider you should never say yes to."
+   },
+   {
+    "id": "look",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "He's called El [Charro Negro](/ʧˈɑɹoʊ nˈeɪɡɹoʊ/): a horseman in a black charro suit, his face hidden under a wide hat."
+   },
+   {
+    "id": "road",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "He appears at night, on lonely roads, to people traveling alone."
+   },
+   {
+    "id": "horse",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Some say his black horse has eyes that glow red, like fire."
+   },
+   {
+    "id": "offer",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "He holds out a bag of gold coins, and offers it to you."
+   },
+   {
+    "id": "past",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The story says he was once a poor young man, who made a deal with the devil for wealth."
+   },
+   {
+    "id": "flee",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "When he tried to run from the deal, the devil took his soul."
+   },
+   {
+    "id": "replace",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In some versions, whoever takes his gold takes his place, and becomes the next [Charro Negro](/ʧˈɑɹoʊ nˈeɪɡɹoʊ/)."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So, if a rider in black offered you gold on a dark road, would you take it?"
+   }
+  ]
  }
 }
