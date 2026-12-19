@@ -95,5 +95,27 @@ export const VSEC = {
   "deep": 5.52,
   "damage": 4.28,
   "end": 4.42
+ },
+ "selestat": {
+  "hook": 5.81,
+  "town": 4.47,
+  "book": 4.31,
+  "line": 7.08,
+  "why": 5.3,
+  "library": 5.87,
+  "deco": 6.89,
+  "spread": 3.13,
+  "end": 2.87
+ },
+ "christkind": {
+  "hook": 6.22,
+  "luther": 7.73,
+  "role": 6.42,
+  "elect": 2.86,
+  "rules": 5.54,
+  "balcony": 5.66,
+  "prologue": 5.7,
+  "open": 2.23,
+  "end": 3.7
  }
 } as const;

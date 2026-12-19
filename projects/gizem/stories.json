@@ -4405,5 +4405,159 @@
     "text": "Today, over a million kilometers of cable circle the world."
    }
   ]
+ },
+ "christkind": {
+  "title": "Nuremberg Christkind",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In Nuremberg, the Christmas market isn't opened by Santa. It's opened by the [Christkind](/kɹˈɪstkɪnt/)."
+   },
+   {
+    "id": "luther",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The [Christkind](/kɹˈɪstkɪnt/) idea goes back to Martin Luther. He wanted gifts to come from the Christ Child, not Saint Nicholas."
+   },
+   {
+    "id": "role",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Today, Nuremberg's version is a real young woman, with golden curls and a golden crown."
+   },
+   {
+    "id": "elect",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "She's chosen every two years by a jury."
+   },
+   {
+    "id": "rules",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "She has to be from Nuremberg, at least sixteen, and at least one meter sixty tall."
+   },
+   {
+    "id": "balcony",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "On the Friday before Advent, she steps onto the balcony of the Church of Our Lady."
+   },
+   {
+    "id": "prologue",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "She reads a prologue to the crowd below. Its text was written in 1948."
+   },
+   {
+    "id": "open",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And with that, the market is open."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So, who would you rather meet: Santa, or the [Christkind](/kɹˈɪstkɪnt/)?"
+   }
+  ]
+ },
+ "selestat": {
+  "title": "First Christmas Tree",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Where did the Christmas tree begin? The oldest written record is from 1521."
+   },
+   {
+    "id": "town",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It's in [Sélestat](/sˌɛləstˈɑ/), a small town in Alsace, in today's France."
+   },
+   {
+    "id": "book",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In the town's account book from that year, one line stands out."
+   },
+   {
+    "id": "line",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Four shillings were paid to foresters to guard the trees from Saint Thomas Day, December twenty-first."
+   },
+   {
+    "id": "why",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Why guard trees? People were cutting fir branches to decorate for Christmas."
+   },
+   {
+    "id": "library",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "That book is still kept in [Sélestat](/sˌɛləstˈɑ/)'s Humanist Library, and shown every December."
+   },
+   {
+    "id": "deco",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "A later record from nearby Strasbourg mentions trees hung with paper roses, apples and sweets."
+   },
+   {
+    "id": "spread",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "From there, the tradition spread around the world."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So the first Christmas trees needed guards."
+   }
+  ]
  }
 }
