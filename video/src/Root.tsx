@@ -33,6 +33,8 @@ import { RendleshamAnimShort } from "./videos/gizem/RendleshamAnim";
 import { ProverbsAnimShort, PRV_FRAMES } from "./videos/gizem/ProverbsAnim";
 import { InternetAnimShort, NET_FRAMES } from "./videos/gizem/InternetAnim";
 import { CablesAnimShort, CAB_FRAMES } from "./videos/gizem/CablesAnim";
+import { SelestatAnimShort, SEL_FRAMES } from "./videos/gizem/SelestatAnim";
+import { ChristkindAnimShort, CK_FRAMES } from "./videos/gizem/ChristkindAnim";
 import { BaychimoShort, BAY_FRAMES } from "./videos/gizem/BaychimoLine";
 import { BaychimoMixShort } from "./videos/gizem/BaychimoMix";
 import { BenningtonShort, BEN_FRAMES } from "./videos/gizem/BenningtonLine";
@@ -86,6 +88,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CircleLine" component={CircleLineShort} durationInFrames={CIRCLE_FRAMES} fps={CIRCLE_FPS} width={1080} height={1920} />
       <Composition id="DbCooperLine" component={DbCooperShort} durationInFrames={DBC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="RendleshamAnim" component={RendleshamAnimShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SelestatAnim" component={SelestatAnimShort} durationInFrames={SEL_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="ChristkindAnim" component={ChristkindAnimShort} durationInFrames={CK_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="CablesAnim" component={CablesAnimShort} durationInFrames={CAB_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="InternetAnim" component={InternetAnimShort} durationInFrames={NET_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="ProverbsAnim" component={ProverbsAnimShort} durationInFrames={PRV_FRAMES} fps={30} width={1080} height={1920} />
