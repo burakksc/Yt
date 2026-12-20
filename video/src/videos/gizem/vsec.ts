@@ -128,5 +128,16 @@ export const VSEC = {
   "flee": 3.81,
   "replace": 6.61,
   "end": 5.08
+ },
+ "nemo": {
+  "hook": 4.29,
+  "where": 7.52,
+  "name": 5.79,
+  "found": 5.06,
+  "iss": 7.35,
+  "grave": 7.04,
+  "mir": 6.86,
+  "next": 5.37,
+  "end": 3.06
  }
 } as const;

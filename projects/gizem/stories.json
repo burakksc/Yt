@@ -4636,5 +4636,82 @@
     "text": "So, if a rider in black offered you gold on a dark road, would you take it?"
    }
   ]
+ },
+ "nemo": {
+  "title": "Point Nemo",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "There's a spot in the ocean where the closest people might be in space."
+   },
+   {
+    "id": "where",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It's called Point Nemo, in the South Pacific, about 2,700 kilometers from the nearest land."
+   },
+   {
+    "id": "name",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Nemo is Latin for no one. It's also the captain in Jules Verne's famous novel."
+   },
+   {
+    "id": "found",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It was only pinpointed in 1992, with computer software."
+   },
+   {
+    "id": "iss",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The space station flies about 400 kilometers overhead, so astronauts can be the nearest humans."
+   },
+   {
+    "id": "grave",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So space agencies use it as a graveyard. About 260 spacecraft have been sunk here."
+   },
+   {
+    "id": "mir",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2001, even Russia's 143-ton Mir space station came down here."
+   },
+   {
+    "id": "next",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And around 2030, the International Space Station is planned to join them."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Would you want to visit the loneliest place on Earth?"
+   }
+  ]
  }
 }
