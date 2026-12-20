@@ -139,5 +139,16 @@ export const VSEC = {
   "mir": 6.86,
   "next": 5.37,
   "end": 3.06
+ },
+ "earthstop": {
+  "hook": 3.1,
+  "speed": 7.76,
+  "feel": 5.06,
+  "stop": 5.42,
+  "wind": 5.34,
+  "ocean": 5.15,
+  "pole": 4.89,
+  "slow": 6.91,
+  "end": 2.68
  }
 } as const;

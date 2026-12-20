@@ -4713,5 +4713,82 @@
     "text": "Would you want to visit the loneliest place on Earth?"
    }
   ]
+ },
+ "earthstop": {
+  "title": "If Earth Stopped Spinning",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "What if Earth stopped spinning, for just one second?"
+   },
+   {
+    "id": "speed",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Right now, at the equator, the ground beneath you moves at about 1,670 kilometers per hour."
+   },
+   {
+    "id": "feel",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "You don't feel it, because everything moves with you: the air, the oceans, and you."
+   },
+   {
+    "id": "stop",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "But if the ground suddenly stopped, you wouldn't. You'd keep flying east at that speed."
+   },
+   {
+    "id": "wind",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So would the air. Winds far faster than any hurricane would sweep the planet."
+   },
+   {
+    "id": "ocean",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The oceans would keep moving too, crashing onto land as giant waves."
+   },
+   {
+    "id": "pole",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The safest place? Near the poles, where the ground barely moves at all."
+   },
+   {
+    "id": "slow",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Don't worry. Earth is slowing down, but a day only gets about two milliseconds longer every century."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So, where would you want to be when it stops?"
+   }
+  ]
  }
 }
