@@ -4790,5 +4790,82 @@
     "text": "So, where would you want to be when it stops?"
    }
   ]
+ },
+ "iphone": {
+  "title": "How the iPhone Won",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2007, phones had buttons. Then one phone made them disappear."
+   },
+   {
+    "id": "before",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Back then, Nokia and BlackBerry ruled, with tiny screens and physical keyboards."
+   },
+   {
+    "id": "reveal",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2007, Steve Jobs announced an iPod, a phone, and an internet communicator. All in one device."
+   },
+   {
+    "id": "touch",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It had no keyboard at all, just one big touchscreen you used with your fingers."
+   },
+   {
+    "id": "doubt",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Many laughed. Microsoft's CEO called it the most expensive phone in the world."
+   },
+   {
+    "id": "sales",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "It cost 499 dollars, yet it sold a million in just 74 days."
+   },
+   {
+    "id": "apps",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In 2008, the App Store opened with about 500 apps, and the phone became whatever you needed."
+   },
+   {
+    "id": "copy",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Soon, almost every phone maker switched to big touchscreens."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Do you still remember your old button phone?"
+   }
+  ]
  }
 }

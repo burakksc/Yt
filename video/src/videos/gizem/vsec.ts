@@ -150,5 +150,16 @@ export const VSEC = {
   "pole": 4.89,
   "slow": 6.91,
   "end": 2.68
+ },
+ "iphone": {
+  "hook": 5.54,
+  "before": 5.75,
+  "reveal": 8.33,
+  "touch": 5.42,
+  "doubt": 5.5,
+  "sales": 6.53,
+  "apps": 7.62,
+  "copy": 4.03,
+  "end": 2.77
  }
 } as const;
