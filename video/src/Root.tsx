@@ -24,6 +24,7 @@ import { StovePreview, STOVE_FRAMES } from "./videos/cozy-river/StovePreview";
 import { PitPreview, PIT_FRAMES } from "./videos/cozy-river/PitPreview";
 import { CozyRiverN } from "./videos/cozy-river/CozyPit";
 import { CozyCabin } from "./videos/cozy-cabin/CozyCabin";
+import { CozyRoof, ROOF_LOOP } from "./videos/cozy-roof/CozyRoof";
 import { SnakeLineShort, SNAKE_FRAMES, SNAKE_FPS } from "./videos/gizem/SnakeLine";
 import { CircleLineShort, CIRCLE_FRAMES, CIRCLE_FPS } from "./videos/gizem/CircleLine";
 import { DbCooperShort, DBC_FRAMES } from "./videos/gizem/DbCooperLine";
@@ -117,6 +118,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleDemoParallax" component={StyleDemoParallax} durationInFrames={DEMO_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="StyleDemoVector" component={StyleDemoVector} durationInFrames={DEMO_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="StyleDemoStock" component={StyleDemoStock} durationInFrames={DEMO_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="CozyRoof" component={CozyRoof} durationInFrames={ROOF_LOOP} fps={30} width={1920} height={1080} />
+      <Composition id="CozyRoof4K" component={CozyRoof} durationInFrames={ROOF_LOOP} fps={30} width={3840} height={2160} defaultProps={{ img: "cozy-roof/roof_4k.jpg" }} />
       <Composition id="CozyCabin44" component={CozyCabin} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="CozyRiverN" component={CozyRiverN} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="FirePreview" component={FirePreview} durationInFrames={PREV_FRAMES} fps={30} width={1920} height={1080} />
