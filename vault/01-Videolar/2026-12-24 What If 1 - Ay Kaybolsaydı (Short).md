@@ -1,0 +1,11 @@
+---
+tags: [video, short, what-if]
+tarih: 2026-12-24
+durum: teslim
+---
+# What If #1: Ay kaybolsaydı (Short)
+- Yeni görsel dil (kullanıcı: "gerçekçi, hatta gerçek foto; referans ve lisans belirt"): NASA kamu malı fotoğraflar + hareketli SVG katmanlar (PhotoKit.tsx), her sahnede foto kaynağı çipi, "REAL PHOTO" rozeti.
+- Komp `WhatIfMoon`, slug `whatif_moon`, 45.4 sn, Clean Soul. Fotolar: video/public/whatif/moon/ (+credits.json).
+- Fotolar: LRO dolunay (NASA/GSFC), ISS gece ışıkları, King Sound (ISS), Great Barrier Reef (MISR), Blue Marble 2012 (Kuring), Blue Marble 2007 (Stöckli), 2017 tutulma (NASA/Carla Thomas), Apollo 17 Earthrise.
+- Elenen: PIA01912 (ASTER, Japon ortak kredisi), EUMETSAT gündönümü görseli (lisans belirsiz).
+- Risk: eksen salınımı uzun vadeli ve tartışmalı → "scientists think" + THEORY rozeti. Gelgit ~1/3 (Güneş kuvveti Ay'ın ~yarısı, NOAA).

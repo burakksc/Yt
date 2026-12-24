@@ -161,5 +161,16 @@ export const VSEC = {
   "apps": 7.62,
   "copy": 4.03,
   "end": 2.77
+ },
+ "whatif_moon": {
+  "hook": 2.13,
+  "night": 4.59,
+  "tides": 5.67,
+  "life": 6.89,
+  "tilt": 5.14,
+  "wobble": 5.41,
+  "seasons": 2.79,
+  "eclipse": 4.02,
+  "end": 1.62
  }
 } as const;

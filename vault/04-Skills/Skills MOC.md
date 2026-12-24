@@ -29,6 +29,7 @@ yt-analytics (gerçek metrikler) ──► feedback/*.md
 | 6 | [[yt-seo]] | Başlık, açıklama, bölümler, etiketler |
 | 7 | [[yt-shorts]] | Dikey kısa versiyonlar |
 | 8 | [[yt-publish]] | Yayın kontrol listesi |
+| 8b | [[yt-anti-algorithm]] | Özgünlük (inauthentic content) + Shorts algoritma kontrolü |
 | 9 | [[yt-analytics]] | Metrik → ders → feedback |
 | + | [[open-higgsfield]] | OpenHiggsfield ile AI görsel/video (Higgsfield anahtarı, ücretli) |
 | + | [[yt-3d]] | Blender (bpy) → GLB → Remotion three.js, 3D sahne/karakter |

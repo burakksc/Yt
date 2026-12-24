@@ -37,6 +37,7 @@ Her iş adımının bir skill'i var — işe başlamadan uygun skill'i yükle.
 | Başlık/açıklama/etiket | `yt-seo` |
 | Shorts | `yt-shorts` |
 | Fikir verilince hemen ön çalışma (araştırma→senaryo→görsel planı→kuyruk) | `yt-fikirden-videoya` |
+| Özgünlük + Shorts algoritma kontrolü (yayın öncesi) | `yt-anti-algorithm` |
 | Yayın kontrolü | `yt-publish` |
 | Performans analizi | `yt-analytics` |
 | AI görsel/video üretimi (Higgsfield, 38 model) | `open-higgsfield` |

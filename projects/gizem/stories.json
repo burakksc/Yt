@@ -4867,5 +4867,82 @@
     "text": "Do you still remember your old button phone?"
    }
   ]
+ },
+ "whatif_moon": {
+  "title": "What If the Moon Vanished",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "What if the Moon vanished tonight?"
+   },
+   {
+    "id": "night",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "First, nights would get much darker. Moonlight would be gone forever."
+   },
+   {
+    "id": "tides",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Tides would shrink to about a third of their size, because the Moon drives most of them."
+   },
+   {
+    "id": "life",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Many sea creatures time their lives by the Moon. Many corals spawn a few nights after a full moon."
+   },
+   {
+    "id": "tilt",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The Moon also helps keep Earth's tilt steady, at about 23 degrees."
+   },
+   {
+    "id": "wobble",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Without it, scientists think that tilt could swing much more over millions of years."
+   },
+   {
+    "id": "seasons",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "That could make the seasons far more extreme."
+   },
+   {
+    "id": "eclipse",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And no Moon means no total solar eclipses. Ever."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Would you miss the Moon?"
+   }
+  ]
  }
 }
