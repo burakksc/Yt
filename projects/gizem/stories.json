@@ -4944,5 +4944,82 @@
     "text": "Would you miss the Moon?"
    }
   ]
+ },
+ "whatif_sun": {
+  "title": "What If the Sun Vanished",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "If the Sun vanished right now, you wouldn't notice for 8 minutes and 20 seconds."
+   },
+   {
+    "id": "why",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "That's how long sunlight takes to reach us. The light already on its way would keep arriving."
+   },
+   {
+    "id": "gravity",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Earth would keep orbiting for those minutes too, because changes in gravity also travel at the speed of light."
+   },
+   {
+    "id": "dark",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Then the sky turns black, with only stars and slowly fading planets."
+   },
+   {
+    "id": "fly",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "With nothing to circle, Earth would drift off in a straight line into deep space."
+   },
+   {
+    "id": "cold",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Within about a week, the average surface temperature would drop below freezing."
+   },
+   {
+    "id": "plants",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Plants would stop making food, and most would die within weeks."
+   },
+   {
+    "id": "deep",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "But under thick ice, the deep oceans could stay liquid for a very long time, warmed from below."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "The Sun can't really vanish. But what would you do in those 8 minutes?"
+   }
+  ]
  }
 }

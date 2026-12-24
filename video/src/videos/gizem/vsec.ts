@@ -172,5 +172,16 @@ export const VSEC = {
   "seasons": 2.79,
   "eclipse": 4.02,
   "end": 1.62
+ },
+ "whatif_sun": {
+  "hook": 5.47,
+  "why": 6.22,
+  "gravity": 7.03,
+  "dark": 5.02,
+  "fly": 5.37,
+  "cold": 5.25,
+  "plants": 4.33,
+  "deep": 6.82,
+  "end": 4.46
  }
 } as const;

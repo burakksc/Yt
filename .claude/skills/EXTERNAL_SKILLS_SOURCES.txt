@@ -16,3 +16,12 @@ threejs-* (13 skills, 3D): https://github.com/CloudAI-X/threejs-skills @ 0e18186
 text-to-lottie (1 skill, Lottie/Skottie; Diffusion Studio local player gerekir): https://github.com/diffusionstudio/lottie @ 3c72912 (MIT)
 pixijs-2d, lottie-animations, animejs, react-three-fiber (4 of 24 skills): https://github.com/freshtechbro/claudedesignskills @ 1da73fe (MIT)
 Referenced, not installed: Cerfio/awesome-motion-design-agent-skills, zhuyansen/awesome-claude-video-skills (curated lists)
+
+# 2026-12-24 (user request: "Visualize, Scrolltide AI studio, Claude shorts, Sprite stacking")
+visualize              https://github.com/careerhackeralex/visualize @3010770 (MIT) — skills/visualize only (eval/ not copied)
+claude-shorts (shorts) https://github.com/AgriciDaniel/claude-shorts @a369fad (MIT) — whole repo minus install/uninstall scripts, header image, repo CLAUDE.md.
+                       Long video -> Shorts clipper (faster-whisper + MediaPipe + Remotion captions). Setup: bash .claude/skills/claude-shorts/setup.sh (venv ~/.shorts-skill), npm install in remotion/.
+                       Its Pre-Flight looks for ~/.claude/skills/claude-shorts or cwd: run from .claude/skills/claude-shorts or symlink it there.
+animated-sprite-stacks https://github.com/loktar00/sprite-stack-animation @db7b2bb (MIT) — skills/animated-sprite-stacks
+scrolltide-ai-studio   https://github.com/scrolltide/ai-studio-skill @c8c10b2 — skill text MIT; library/ (12 builds, "All rights reserved") NOT copied, so library/INDEX.md steps are unavailable.
+                       Builds scroll-driven websites; paid Scrolltide MCP not used (needs account).

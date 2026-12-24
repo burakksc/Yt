@@ -9,3 +9,7 @@ durum: teslim
 - Fotolar: LRO dolunay (NASA/GSFC), ISS gece ışıkları, King Sound (ISS), Great Barrier Reef (MISR), Blue Marble 2012 (Kuring), Blue Marble 2007 (Stöckli), 2017 tutulma (NASA/Carla Thomas), Apollo 17 Earthrise.
 - Elenen: PIA01912 (ASTER, Japon ortak kredisi), EUMETSAT gündönümü görseli (lisans belirsiz).
 - Risk: eksen salınımı uzun vadeli ve tartışmalı → "scientists think" + THEORY rozeti. Gelgit ~1/3 (Güneş kuvveti Ay'ın ~yarısı, NOAA).
+
+## What If #2: Güneş kaybolsaydı (aynı gün)
+- Komp `WhatIfSun`, slug `whatif_sun`, 57.2 sn. Fotolar video/public/whatif/sun/ (+credits.json): SDO Güneş, ISS gündoğumu, ISS ufuk (Terry Virts), Artemis II uzak Dünya, IceBridge buz (2), ISS Bighorn ormanı.
+- Anti-algoritma: Ay'dan farklı açılış (sayaç 8:20 ilk karede), döngü: son sahne yine 8:20 sayacı + Güneş.
