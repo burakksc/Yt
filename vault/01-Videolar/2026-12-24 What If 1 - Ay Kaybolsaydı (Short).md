@@ -13,3 +13,7 @@ durum: teslim
 ## What If #2: Güneş kaybolsaydı (aynı gün)
 - Komp `WhatIfSun`, slug `whatif_sun`, 57.2 sn. Fotolar video/public/whatif/sun/ (+credits.json): SDO Güneş, ISS gündoğumu, ISS ufuk (Terry Virts), Artemis II uzak Dünya, IceBridge buz (2), ISS Bighorn ormanı.
 - Anti-algoritma: Ay'dan farklı açılış (sayaç 8:20 ilk karede), döngü: son sahne yine 8:20 sayacı + Güneş.
+
+## What If #3: Tünel (aynı gün)
+- Komp `WhatIfTunnel`, slug `whatif_tunnel`, 55.3 sn. Fotolar video/public/whatif/tunnel/ (Blue Marble 2012/2007, SDO, STS-132 ISS).
+- Müzik düzeltmesi: kullanıcı "çok az duyuluyor" → Clean Soul +8 dB; Ay ve Güneş bu seviyede yeniden render edilip tekrar gönderildi.

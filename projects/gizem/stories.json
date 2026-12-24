@@ -5021,5 +5021,82 @@
     "text": "The Sun can't really vanish. But what would you do in those 8 minutes?"
    }
   ]
+ },
+ "whatif_tunnel": {
+  "title": "What If You Fell Through Earth",
+  "scenes": [
+   {
+    "id": "hook",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "What if you dug a tunnel straight through Earth, and jumped in?"
+   },
+   {
+    "id": "fall",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "With no air in the way, you'd fall all the way through, and reach the other side in roughly 40 minutes."
+   },
+   {
+    "id": "speed",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "At the center, you'd be moving at least as fast as a satellite in orbit."
+   },
+   {
+    "id": "back",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "Then you'd slow down, stop at the far surface, and fall back. Back and forth, forever."
+   },
+   {
+    "id": "heat",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "There's a problem. Earth's inner core is around 5,000 degrees Celsius, close to the surface of the Sun."
+   },
+   {
+    "id": "spin",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "And Earth's spin would slam you into the tunnel wall, unless it ran from pole to pole."
+   },
+   {
+    "id": "deep",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "In real life, the deepest hole ever drilled is the Kola Superdeep Borehole in Russia. Just over 12 kilometers."
+   },
+   {
+    "id": "tiny",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "That's only about a tenth of a percent of the way through."
+   },
+   {
+    "id": "end",
+    "img": "",
+    "title": "",
+    "big": "",
+    "bigSub": "",
+    "text": "So, would you jump?"
+   }
+  ]
  }
 }

@@ -183,5 +183,16 @@ export const VSEC = {
   "plants": 4.33,
   "deep": 6.82,
   "end": 4.46
+ },
+ "whatif_tunnel": {
+  "hook": 3.71,
+  "fall": 7.07,
+  "speed": 4.83,
+  "back": 5.79,
+  "heat": 7.54,
+  "spin": 5.81,
+  "deep": 8.36,
+  "tiny": 3.48,
+  "end": 1.52
  }
 } as const;

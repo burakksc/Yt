@@ -60,3 +60,4 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 - Kullanıcı: "Muzik cok yuksek sesli, biraz kis". LineKit bed volume 1 → 0.5 (~-6 dB). Tüm vektör Shorts için geçerli; yeni bed eklerken bu seviyeyi koru.
 - 2026-12-15: "Proverbs müziği hâlâ yüksek" → Cristales dosyası Clean Soul'dan 4,4 dB yüksekti; Cristales -8 dB (ortalama -34,6). Videoda müzik aralarda ~-47/-50 dB, ses ~-24 dB.
 - 2026-12-15: Kullanıcı: "hâlâ yüksek, şarkıdan inleme sesi geliyor" → **Cristales rotasyondan ÇIKARILDI** (inleme gibi ses). Shorts artık hep Clean Soul; dosya ayrıca -6 dB kısıldı. Yeni bed seçilene kadar rotasyon yok.
+- 2026-12-24: Kullanıcı: "alttaki müzik çok az duyuluyor". bed_clean_soul.m4a +8 dB (dosya ortalaması -37 → -28 dB; LineKit volume 0.5 kaldı). Konuşma aralarında müzik ≈ -40 dB, konuşma ≈ -24…-28 dB. Bu seviyeyi koru; daha da kısma.
