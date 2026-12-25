@@ -59,3 +59,11 @@ Bkz: [[Bilgi MOC]], [[Remotion Notları]]
 - Ses: BigSoundBank CC0 (fire s2855, su s1046, kuş s1859, rüzgar s0908) → 4 ayrı dikişsiz birim, farklı sürelerde döngü → 1 saat AAC.
 - 1 saat 4K: loop x265 slow 2-pass 780 kbps (keyint 300 kapalı GOP) ≈1.9 MB → 180× stream-copy concat + AAC 96k = 376 MiB, 108000 kare.
 - Dersler: disk %100 olunca Remotion "Chrome ran out of disk" ile çöker (hemen DONE yazar, mp4 yok); 400 MiB gönderim sınırı; kullanıcı: "cozy hep 4K".
+
+## Gerçek alev kompozit yöntemi (teras videosu, 2026-12-25)
+Kullanıcı: "mum ve şömine efekti çok kötü, hatasız profesyonel yap". Prosedürel ışık lekeleri ve fotoğraf kırpıp esnetme REDDEDİLDİ.
+1. Fotoğraftaki alevleri sil (OpenCV inpaint, sıkı maske: sadece alev pikselleri; kütük/mum gövdesi maskeye girmesin). Boşluğu çevre halkanın medyan rengine yaklaştır, karartma yapma (yoksa alev şeklinde koyu iz kalır).
+2. Gerçek alev klibi (Mixkit, kamera SABİT olmalı; kayan çekimler döngüde atlar): ffmpeg `curves` ile siyaha anahtarla, `colorchannelmixer` ile beyaz çekirdeği sarıya çek (çarpımsal; koyu tonları kaldırma), çapraz geçişle kesintisiz döngü (20/30 sn, 60 sn döngüye tam bölünsün). Kütüklü klip seçme (kütükler alevin önünde siluet olur).
+3. Remotion'da `mixBlendMode: "screen"`. DİKKAT: `clipPath`/`mask` olan ebeveyn yalıtılmış grup oluşturur; karıştırmayı o ebeveynin kendisine koy, yoksa siyah zemin düz basılır.
+4. Çevre ışığı: plakanın parlak kopyası, yumuşak elips maskeyle; opaklık alev klibinin kare kare parlaklığından (signalstats YAVG → flicker.ts). Işık alevle senkron titrer.
+5. Remotion public dosyalarını önbellekliyor: aynı adla değiştirilen dosya bazen eski görünüyor → yeni ad ver.

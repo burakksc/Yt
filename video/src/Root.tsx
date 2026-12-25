@@ -119,7 +119,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleDemoVector" component={StyleDemoVector} durationInFrames={DEMO_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="StyleDemoStock" component={StyleDemoStock} durationInFrames={DEMO_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="CozyRoof" component={CozyRoof} durationInFrames={ROOF_LOOP} fps={30} width={1920} height={1080} />
-      <Composition id="CozyRoof4K" component={CozyRoof} durationInFrames={ROOF_LOOP} fps={30} width={3840} height={2160} defaultProps={{ img: "cozy-roof/roof_4k.jpg" }} />
+      <Composition id="CozyRoof4K" component={CozyRoof} durationInFrames={ROOF_LOOP} fps={30} width={3840} height={2160} defaultProps={{ plate: "cozy-roof/roof_plate_4k.jpg" }} />
       <Composition id="CozyCabin44" component={CozyCabin} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="CozyRiverN" component={CozyRiverN} durationInFrames={600} fps={30} width={1920} height={1080} />
       <Composition id="FirePreview" component={FirePreview} durationInFrames={PREV_FRAMES} fps={30} width={1920} height={1080} />

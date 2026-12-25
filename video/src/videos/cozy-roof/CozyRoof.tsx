@@ -1,5 +1,6 @@
 import React from "react";
-import { AbsoluteFill, Img, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, Loop, OffthreadVideo, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { FLICKER } from "./flicker";
 
 // Cozy rooftop terrace, NYC skyline at night (user's photo, 1672x941).
 // 60 s seamless loop (1800 frames @ 30 fps); every motion uses integer cycles per loop.
@@ -10,11 +11,20 @@ const TAU = Math.PI * 2;
 const cyc = (f: number, n: number, ph = 0) => Math.sin((TAU * n * f) / ROOF_LOOP + ph);
 const hash = (i: number, s = 1) => Math.abs(Math.sin((i + 1) * 12.9898 + s * 78.233) * 43758.5453) % 1;
 
-type Props = { img?: string };
+type Props = { plate?: string };
 
 // TV screen (perspective quad) and where the flames should sit on the drawn logs
 const TV_QUAD = "180px 174px, 386px 228px, 384px 384px, 180px 380px";
-const FIRE_BASE = { x: 292, y: 346 }, FIRE_K = 0.5; // video flame base (600,290)
+// real flame footage (Mixkit 17158, keyed on black, 800x720, 20 s seamless loop); flames rise from the bottom edge
+const TV_FIRE: { src: string; cx: number; base: number; k: number; lum: readonly number[] }[] = [
+  { src: "cozy-roof/tv_fire_a.mp4", cx: 288, base: 344, k: 0.17, lum: FLICKER.tv_flames },
+  { src: "cozy-roof/tv_fire_b.mp4", cx: 318, base: 349, k: 0.125, lum: FLICKER.tv_flames_b },
+];
+// real candle flame footage (Mixkit 48919, keyed, 180x340, 20 s loop); flame base (85, 300), flame height ~270
+const CANDLES: { src: string; cx: number; base: number; h: number; lum: readonly number[]; glow: number }[] = [
+  { src: "cozy-roof/candle_flame.mp4", cx: 894, base: 646, h: 40, lum: FLICKER.candle_flame, glow: 1 },
+  { src: "cozy-roof/candle_flame_b.mp4", cx: 846, base: 648, h: 18, lum: FLICKER.candle_flame_b, glow: 0.6 },
+];
 
 const BULBS: [number, number, number][] = [
   [106, 79, 1.3], [245, 109, 1.1], [361, 115, 1], [431, 151, 0.6], [546, 121, 1], [569, 7, 1.1],
@@ -22,18 +32,22 @@ const BULBS: [number, number, number][] = [
 ];
 // [x, y, size, strength]
 const GLOWS: [number, number, number, number][] = [
-  [895, 630, 1.6, 1], [846, 645, 1.0, 0.9], [112, 452, 0.9, 0.8], [352, 492, 0.9, 0.7],
+  [112, 452, 0.9, 0.8], [352, 492, 0.9, 0.7],
   [1127, 478, 0.8, 0.7], [1204, 486, 0.7, 0.6], [965, 530, 0.7, 0.6],
   [1382, 572, 0.7, 0.6], [1440, 590, 0.7, 0.6], [1618, 768, 0.8, 0.6],
-];
-// candle flames that get a real flicker (crop of the photo, scaled from the wick)
-const FLAMES: { x: number; y: number; w: number; h: number }[] = [
-  { x: 881, y: 604, w: 26, h: 46 },
-  { x: 837, y: 628, w: 19, h: 24 },
 ];
 const WINDOWS: [number, number][] = [
   [1081, 403], [1186, 336], [892, 424], [1372, 362], [1231, 355], [765, 344], [1272, 384], [1065, 372], [1327, 338], [944, 405],
 ];
+
+/** Relight: a brighter copy of the plate, revealed in a soft ellipse; opacity follows the light source. */
+const Relight: React.FC<{ src: string; x: number; y: number; rx: number; ry: number; o: number; filter?: string; clip?: string }> = ({ src, x, y, rx, ry, o, filter = "brightness(1.55) sepia(0.25) saturate(1.15)", clip }) => (
+  <div style={{ position: "absolute", inset: 0, opacity: o, clipPath: clip ? `polygon(${clip})` : undefined,
+    WebkitMaskImage: `radial-gradient(ellipse ${rx}px ${ry}px at ${x}px ${y}px, #000 0%, rgba(0,0,0,0.5) 45%, transparent 100%)`,
+    maskImage: `radial-gradient(ellipse ${rx}px ${ry}px at ${x}px ${y}px, #000 0%, rgba(0,0,0,0.5) 45%, transparent 100%)` }}>
+    <Img src={src} style={{ position: "absolute", width: IW, height: IH, filter }} />
+  </div>
+);
 
 const Steam: React.FC<{ f: number }> = ({ f }) => (
   <svg width={IW} height={IH} style={{ position: "absolute", inset: 0 }}>
@@ -76,20 +90,20 @@ const Curtain: React.FC<{ f: number; src: string }> = ({ f, src }) => {
   );
 };
 
-export const CozyRoof: React.FC<Props> = ({ img = "cozy-roof/roof.png" }) => {
+export const CozyRoof: React.FC<Props> = ({ plate = "cozy-roof/roof_plate_v2.png" }) => {
   const f = useCurrentFrame();
   const { width } = useVideoConfig();
   const S = width / IW;
-  const src = staticFile(img);
+  const pl = staticFile(plate);
+  const tvL = (TV_FIRE[0].lum[f % 600] + TV_FIRE[1].lum[f % 600]) / 2;
   const camS = 1.012 + 0.008 * cyc(f, 1);
-  const tvFl = 0.8 + 0.12 * cyc(f, 61) + 0.08 * cyc(f, 97, 1.1);
   const heat = 0.85 + 0.1 * cyc(f, 23) + 0.05 * cyc(f, 41, 0.7);
   const plane = f / 1200; // crosses during the first 40 s, hidden by the mask outside the sky
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <div style={{ position: "absolute", left: 0, top: 0, width: IW, height: IH, transform: `scale(${S})`, transformOrigin: "0 0", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, transform: `scale(${camS})`, transformOrigin: "52% 50%" }}>
-          <Img src={src} style={{ position: "absolute", width: IW, height: IH }} />
+          <Img src={pl} style={{ position: "absolute", width: IW, height: IH }} />
 
           {/* sky: drifting clouds + a distant plane, only where the photo shows sky */}
           <div style={{ position: "absolute", inset: 0,
@@ -116,20 +130,23 @@ export const CozyRoof: React.FC<Props> = ({ img = "cozy-roof/roof.png" }) => {
           <div style={{ position: "absolute", left: 1313 - 3, top: 188 - 3, width: 6, height: 6, borderRadius: 6, background: "#ff2a2a",
             boxShadow: "0 0 8px 3px rgba(255,40,40,0.8)", opacity: 0.25 + 0.75 * Math.max(0, cyc(f, 40)) }} />
 
-          {/* TV: real fire footage inside the screen */}
-          <div style={{ position: "absolute", inset: 0, clipPath: `polygon(${TV_QUAD})` }}>
-            <Img src={src} style={{ position: "absolute", width: IW, height: IH, filter: "brightness(0.55)" }} />
-            <OffthreadVideo src={staticFile("cozy-lake/fire_loopA.mp4")} muted
-              style={{ position: "absolute", left: FIRE_BASE.x - 600 * FIRE_K, top: FIRE_BASE.y - 290 * FIRE_K, width: 1280 * FIRE_K, height: 720 * FIRE_K,
-                mixBlendMode: "screen", filter: "contrast(1.2) brightness(1.1)",
-                WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 7%, #000 34%, transparent 42%)",
-                maskImage: "linear-gradient(to bottom, transparent 0%, #000 7%, #000 34%, transparent 42%)" }} />
-            <div style={{ position: "absolute", left: 200, top: 300, width: 190, height: 90, mixBlendMode: "screen", opacity: 0.5 * tvFl,
-              background: "radial-gradient(ellipse at 50% 60%, rgba(255,120,30,0.8), transparent 70%)" }} />
+          {/* TV: flames removed from the photo (plate), real flame footage composited on the drawn logs */}
+          <Relight src={pl} x={292} y={300} rx={120} ry={110} o={0.35 + 0.45 * tvL} clip={TV_QUAD} filter="brightness(2.1) sepia(0.2) saturate(1.2)" />
+          <div style={{ position: "absolute", inset: 0, clipPath: `polygon(${TV_QUAD})`, mixBlendMode: "screen" }}>
+            {TV_FIRE.map((fi, i) => (
+              <div key={i} style={{ position: "absolute", left: fi.cx - 400 * fi.k, top: fi.base - 720 * fi.k, width: 800 * fi.k, height: 720 * fi.k, mixBlendMode: "screen",
+                transform: "rotate(10.5deg)", transformOrigin: "50% 100%", opacity: 1,
+                WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 18%, #000 80%, transparent 100%), radial-gradient(ellipse 55% 100% at 50% 100%, #000 60%, transparent 100%)",
+                maskImage: "linear-gradient(to bottom, transparent 0%, #000 18%, #000 80%, transparent 100%), radial-gradient(ellipse 55% 100% at 50% 100%, #000 60%, transparent 100%)",
+                WebkitMaskComposite: "source-in", maskComposite: "intersect" }}>
+                <Loop durationInFrames={600}>
+                  <OffthreadVideo src={staticFile(fi.src)} muted style={{ width: "100%", height: "100%" }} />
+                </Loop>
+              </div>
+            ))}
           </div>
-          {/* firelight spill from the TV onto the wall and vines */}
-          <div style={{ position: "absolute", left: 120, top: 120, width: 360, height: 340, mixBlendMode: "screen", opacity: 0.22 * tvFl,
-            background: "radial-gradient(ellipse at 50% 55%, rgba(255,130,40,0.6), transparent 70%)" }} />
+          {/* firelight from the TV on the wall, vines and curtain, in step with the flames */}
+          <Relight src={pl} x={285} y={280} rx={230} ry={200} o={0.12 + 0.22 * tvL} />
 
           {/* heater tube glow pulse + light on the deck */}
           <div style={{ position: "absolute", left: 1440, top: 170, width: 200, height: 400, mixBlendMode: "screen", opacity: 0.35 * heat,
@@ -150,22 +167,22 @@ export const CozyRoof: React.FC<Props> = ({ img = "cozy-roof/roof.png" }) => {
             return <div key={i} style={{ position: "absolute", left: x - 34 * s, top: y - 34 * s, width: 68 * s, height: 68 * s, borderRadius: "50%",
               mixBlendMode: "screen", opacity: 0.5 * k * c, background: "radial-gradient(circle, rgba(255,190,100,0.8), rgba(255,140,50,0.15) 45%, transparent 70%)" }} />;
           })}
-          {/* real flame flicker: the flame pixels themselves stretch and sway from the wick */}
-          {FLAMES.map((fl, i) => {
-            const sy = 1 + 0.07 * cyc(f, 97 + i * 31, i) + 0.04 * cyc(f, 173, i * 1.9);
-            const sk = 3 * cyc(f, 59 + i * 17, i * 0.8);
+          {/* candles: real flame footage on the cleaned wicks, light on glass/table follows the flame */}
+          {CANDLES.map((c, i) => {
+            const L = c.lum[f % 600], k = c.h / 270;
             return (
-              <div key={i} style={{ position: "absolute", left: fl.x, top: fl.y, width: fl.w, height: fl.h, overflow: "hidden",
-                WebkitMaskImage: "radial-gradient(ellipse 50% 50% at 50% 55%, #000 55%, transparent 100%)",
-                maskImage: "radial-gradient(ellipse 50% 50% at 50% 55%, #000 55%, transparent 100%)" }}>
-                <div style={{ position: "absolute", inset: 0, transform: `scaleY(${sy}) skewX(${sk}deg)`, transformOrigin: "50% 100%" }}>
-                  <Img src={src} style={{ position: "absolute", left: -fl.x, top: -fl.y, width: IW, height: IH }} />
+              <React.Fragment key={i}>
+                <Relight src={pl} x={c.cx} y={c.base - c.h * 0.4} rx={90 * c.glow} ry={70 * c.glow} o={(0.3 + 0.35 * L) * c.glow} />
+                <div style={{ position: "absolute", left: c.cx - 85 * k, top: c.base - 300 * k, width: 180 * k, height: 340 * k, mixBlendMode: "screen" }}>
+                  <Loop durationInFrames={600}>
+                    <OffthreadVideo src={staticFile(c.src)} muted style={{ width: "100%", height: "100%" }} />
+                  </Loop>
                 </div>
-              </div>
+              </React.Fragment>
             );
           })}
 
-          <Curtain f={f} src={src} />
+          <Curtain f={f} src={pl} />
           <Steam f={f} />
           <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, transparent 62%, rgba(0,0,0,0.28))" }} />
         </div>
