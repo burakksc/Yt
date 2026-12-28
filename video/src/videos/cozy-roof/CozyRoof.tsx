@@ -14,7 +14,8 @@ const hash = (i: number, s = 1) => Math.abs(Math.sin((i + 1) * 12.9898 + s * 78.
 type Props = { plate?: string };
 
 // TV screen (perspective quad) and where the flames should sit on the drawn logs
-const TV_QUAD = "180px 174px, 386px 228px, 384px 384px, 180px 380px";
+const TV_PTS: [number, number][] = [[180, 174], [386, 228], [384, 384], [180, 380]];
+const TVB = { x: 170, y: 160, w: 230, h: 240 }; // box that holds the TV screen
 // real flame footage (Mixkit 17158, keyed on black, 800x720, 20 s seamless loop); flames rise from the bottom edge
 const TV_FIRE: { src: string; cx: number; base: number; k: number; lum: readonly number[] }[] = [
   { src: "cozy-roof/tv_fire_a.mp4", cx: 288, base: 344, k: 0.17, lum: FLICKER.tv_flames },
@@ -40,17 +41,22 @@ const WINDOWS: [number, number][] = [
   [1081, 403], [1186, 336], [892, 424], [1372, 362], [1231, 355], [765, 344], [1272, 384], [1065, 372], [1327, 338], [944, 405],
 ];
 
-/** Relight: a brighter copy of the plate, revealed in a soft ellipse; opacity follows the light source. */
-const Relight: React.FC<{ src: string; x: number; y: number; rx: number; ry: number; o: number; filter?: string; clip?: string }> = ({ src, x, y, rx, ry, o, filter = "brightness(1.55) sepia(0.25) saturate(1.15)", clip }) => (
-  <div style={{ position: "absolute", inset: 0, opacity: o, clipPath: clip ? `polygon(${clip})` : undefined,
-    WebkitMaskImage: `radial-gradient(ellipse ${rx}px ${ry}px at ${x}px ${y}px, #000 0%, rgba(0,0,0,0.5) 45%, transparent 100%)`,
-    maskImage: `radial-gradient(ellipse ${rx}px ${ry}px at ${x}px ${y}px, #000 0%, rgba(0,0,0,0.5) 45%, transparent 100%)` }}>
-    <Img src={src} style={{ position: "absolute", width: IW, height: IH, filter }} />
-  </div>
-);
+/** Relight: a brighter copy of the plate, revealed in a soft ellipse; opacity follows the light source.
+ *  Bounded to its own box (no full-frame layers: 4K renders glitch when many full-size layers stack up). */
+const Relight: React.FC<{ src: string; x: number; y: number; rx: number; ry: number; o: number; filter?: string; clip?: [number, number][] }> = ({ src, x, y, rx, ry, o, filter = "brightness(1.55) sepia(0.25) saturate(1.15)", clip }) => {
+  const L = Math.floor(x - rx), T = Math.floor(y - ry), W = Math.ceil(2 * rx), H = Math.ceil(2 * ry);
+  const m = `radial-gradient(ellipse ${rx}px ${ry}px at ${x - L}px ${y - T}px, #000 0%, rgba(0,0,0,0.5) 45%, transparent 100%)`;
+  return (
+    <div style={{ position: "absolute", left: L, top: T, width: W, height: H, overflow: "hidden", opacity: o,
+      clipPath: clip ? `polygon(${clip.map(([px, py]) => `${px - L}px ${py - T}px`).join(", ")})` : undefined,
+      WebkitMaskImage: m, maskImage: m }}>
+      <Img src={src} style={{ position: "absolute", left: -L, top: -T, width: IW, height: IH, filter }} />
+    </div>
+  );
+};
 
 const Steam: React.FC<{ f: number }> = ({ f }) => (
-  <svg width={IW} height={IH} style={{ position: "absolute", inset: 0 }}>
+  <svg width={200} height={160} viewBox="680 540 200 160" style={{ position: "absolute", left: 680, top: 540 }}>
     <defs>
       <filter id="stb" x="-100%" y="-50%" width="300%" height="200%"><feGaussianBlur stdDeviation="3.4" /></filter>
     </defs>
@@ -106,15 +112,15 @@ export const CozyRoof: React.FC<Props> = ({ plate = "cozy-roof/roof_plate_v2.png
           <Img src={pl} style={{ position: "absolute", width: IW, height: IH }} />
 
           {/* sky: drifting clouds + a distant plane, only where the photo shows sky */}
-          <div style={{ position: "absolute", inset: 0,
+          <div style={{ position: "absolute", left: 600, top: 0, width: IW - 600, height: 480, overflow: "hidden",
             WebkitMaskImage: `url(${staticFile("cozy-roof/sky_mask.png")})`, maskImage: `url(${staticFile("cozy-roof/sky_mask.png")})`,
-            WebkitMaskSize: `${IW}px ${IH}px`, maskSize: `${IW}px ${IH}px` }}>
+            WebkitMaskSize: `${IW}px ${IH}px`, maskSize: `${IW}px ${IH}px`, WebkitMaskPosition: "-600px 0px", maskPosition: "-600px 0px" }}>
             {[0, 1, 2].map((k) => (
               <Img key={k} src={staticFile("cozy-roof/clouds.png")} style={{ position: "absolute", top: 40, width: 1000, height: 260, opacity: 0.32,
-                left: 600 + (k - 1) * 1000 + (f / ROOF_LOOP) * 1000 }} />
+                left: (k - 1) * 1000 + (f / ROOF_LOOP) * 1000 }} />
             ))}
             {plane < 1 && (
-              <div style={{ position: "absolute", left: 650 + plane * 900, top: 66 - plane * 14 }}>
+              <div style={{ position: "absolute", left: 50 + plane * 900, top: 66 - plane * 14 }}>
                 <div style={{ position: "absolute", width: 2.2, height: 2.2, borderRadius: 2, background: "#fff", boxShadow: "0 0 3px 1px rgba(255,255,255,0.7)" }} />
                 <div style={{ position: "absolute", left: -3, top: 0.5, width: 1.8, height: 1.8, borderRadius: 2, background: "#ff3030",
                   boxShadow: "0 0 4px 1px rgba(255,40,40,0.9)", opacity: f % 30 < 4 ? 1 : 0 }} />
@@ -131,10 +137,11 @@ export const CozyRoof: React.FC<Props> = ({ plate = "cozy-roof/roof_plate_v2.png
             boxShadow: "0 0 8px 3px rgba(255,40,40,0.8)", opacity: 0.25 + 0.75 * Math.max(0, cyc(f, 40)) }} />
 
           {/* TV: flames removed from the photo (plate), real flame footage composited on the drawn logs */}
-          <Relight src={pl} x={292} y={300} rx={120} ry={110} o={0.35 + 0.45 * tvL} clip={TV_QUAD} filter="brightness(2.1) sepia(0.2) saturate(1.2)" />
-          <div style={{ position: "absolute", inset: 0, clipPath: `polygon(${TV_QUAD})`, mixBlendMode: "screen" }}>
+          <Relight src={pl} x={292} y={300} rx={120} ry={110} o={0.35 + 0.45 * tvL} clip={TV_PTS} filter="brightness(2.1) sepia(0.2) saturate(1.2)" />
+          <div style={{ position: "absolute", left: TVB.x, top: TVB.y, width: TVB.w, height: TVB.h, overflow: "hidden", mixBlendMode: "screen",
+            clipPath: `polygon(${TV_PTS.map(([px, py]) => `${px - TVB.x}px ${py - TVB.y}px`).join(", ")})` }}>
             {TV_FIRE.map((fi, i) => (
-              <div key={i} style={{ position: "absolute", left: fi.cx - 400 * fi.k, top: fi.base - 720 * fi.k, width: 800 * fi.k, height: 720 * fi.k, mixBlendMode: "screen",
+              <div key={i} style={{ position: "absolute", left: fi.cx - 400 * fi.k - TVB.x, top: fi.base - 720 * fi.k - TVB.y, width: 800 * fi.k, height: 720 * fi.k, mixBlendMode: "screen",
                 transform: "rotate(10.5deg)", transformOrigin: "50% 100%", opacity: 1,
                 WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 18%, #000 80%, transparent 100%), radial-gradient(ellipse 55% 100% at 50% 100%, #000 60%, transparent 100%)",
                 maskImage: "linear-gradient(to bottom, transparent 0%, #000 18%, #000 80%, transparent 100%), radial-gradient(ellipse 55% 100% at 50% 100%, #000 60%, transparent 100%)",

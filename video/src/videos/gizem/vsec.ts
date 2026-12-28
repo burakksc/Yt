@@ -194,5 +194,35 @@ export const VSEC = {
   "deep": 8.36,
   "tiny": 3.48,
   "end": 1.52
+ },
+ "survival_snow": {
+  "hook": 4.91,
+  "heat": 3.95,
+  "hypo": 3.77,
+  "air": 4.84,
+  "melt": 6.7,
+  "boil": 4.29,
+  "breath": 4.77,
+  "end": 3.01
+ },
+ "survival_three": {
+  "hook": 4.09,
+  "air": 2.97,
+  "shelter": 3.22,
+  "water": 2.22,
+  "food": 2.21,
+  "rough": 3.21,
+  "order": 6.35,
+  "end": 3.94
+ },
+ "survival_signal": {
+  "hook": 3.29,
+  "three": 3.99,
+  "whistle": 3.67,
+  "why": 4.53,
+  "fires": 5.27,
+  "ground": 5.27,
+  "mirror": 4.53,
+  "end": 4.18
  }
 } as const;

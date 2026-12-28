@@ -67,3 +67,8 @@ Kullanıcı: "mum ve şömine efekti çok kötü, hatasız profesyonel yap". Pro
 3. Remotion'da `mixBlendMode: "screen"`. DİKKAT: `clipPath`/`mask` olan ebeveyn yalıtılmış grup oluşturur; karıştırmayı o ebeveynin kendisine koy, yoksa siyah zemin düz basılır.
 4. Çevre ışığı: plakanın parlak kopyası, yumuşak elips maskeyle; opaklık alev klibinin kare kare parlaklığından (signalstats YAVG → flicker.ts). Işık alevle senkron titrer.
 5. Remotion public dosyalarını önbellekliyor: aynı adla değiştirilen dosya bazen eski görünüyor → yeni ad ver.
+
+## 4K render bozuk kare dersi (2026-12-28)
+- Headless Chrome 4K'da bazen kareyi boyamıyor: mozaik/karo tekrar ya da **siyah dikdörtgen bölge**. Çok sayıda tam-kare katman (inset:0 Relight, tam boy SVG) bunu artırıyor → katmanları kendi kutularına sınırla.
+- Render'ı **JPEG dizisi** olarak al (`--sequence`), `scripts/queue/fix_frames.py` ile **blok bazlı** tara (ortalama fark küçük siyah bölgeyi kaçırır!), bozuk kareyi `remotion still` ile yeniden üret, sonra kodla.
+- Döngü sınırında x265 I-frame'i küçük bir netlik farkı yaratır (ortalama ~1.9/255) — gözle görülmüyor, kabul.

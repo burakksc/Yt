@@ -5098,5 +5098,116 @@
     "text": "So, would you jump?"
    }
   ]
+ },
+ "survival_snow": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Lost in the snow and thirsty? Eating snow looks like an easy fix."
+   },
+   {
+    "id": "heat",
+    "text": "But your body has to melt it, and that steals precious heat."
+   },
+   {
+    "id": "hypo",
+    "text": "In the cold, that can push you closer to hypothermia."
+   },
+   {
+    "id": "air",
+    "text": "And snow is mostly air. A big pile makes only a little water."
+   },
+   {
+    "id": "melt",
+    "text": "The safer move: melt it first, over a stove, a fire, or in a bottle kept inside your jacket."
+   },
+   {
+    "id": "boil",
+    "text": "If you can, boil it too. Snow can hold dirt and germs."
+   },
+   {
+    "id": "breath",
+    "text": "Don't skip it, though. In cold air you lose water with every breath."
+   },
+   {
+    "id": "end",
+    "text": "Melt it, don't eat it. Did you know this one?"
+   }
+  ],
+  "series": "survival"
+ },
+ "survival_three": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "One simple rule tells you what matters first when you're lost."
+   },
+   {
+    "id": "air",
+    "text": "You can survive about three minutes without air."
+   },
+   {
+    "id": "shelter",
+    "text": "About three hours without shelter in harsh weather."
+   },
+   {
+    "id": "water",
+    "text": "About three days without water."
+   },
+   {
+    "id": "food",
+    "text": "And about three weeks without food."
+   },
+   {
+    "id": "rough",
+    "text": "These are rough guides, not exact limits."
+   },
+   {
+    "id": "order",
+    "text": "But they show the order: breathe, stay warm, find water, and only then worry about food."
+   },
+   {
+    "id": "end",
+    "text": "It's called the rule of threes. What would you look for first?"
+   }
+  ],
+  "series": "survival"
+ },
+ "survival_signal": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "If you're ever lost, remember one number: three."
+   },
+   {
+    "id": "three",
+    "text": "Three of anything is a widely known signal for help."
+   },
+   {
+    "id": "whistle",
+    "text": "Three blasts on a whistle, a pause, then three more."
+   },
+   {
+    "id": "why",
+    "text": "A whistle carries much farther than your voice, and it won't wear you out."
+   },
+   {
+    "id": "fires",
+    "text": "At night, survival manuals describe three fires in a triangle or a line."
+   },
+   {
+    "id": "ground",
+    "text": "In open ground, make big shapes like SOS that can be seen from the air."
+   },
+   {
+    "id": "mirror",
+    "text": "On a sunny day, a mirror flash can be seen from many miles away."
+   },
+   {
+    "id": "end",
+    "text": "Three blasts. Now you know. Send this to someone who hikes."
+   }
+  ],
+  "series": "survival"
  }
 }
