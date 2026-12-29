@@ -13,3 +13,4 @@ tarih: 2026-12-28
 ## Güncelleme 2026-12-29
 - Kullanıcı: gerçek kişi fotoğrafı kullanma → tüm insanlı NASA eğitim fotoları çıkarıldı (dosyalar silindi). Yerine: Grönland kubbe çadırı, uydudan kar fırtınası, karlı dağlar, KSC gece gökyüzü (Glenn Benson), dolunay (Ben Smegelsky), Andlar (ISS), Ames çöl sahası + çizimler.
 - Kredi yazısı küçültüldü (PhotoKit: 17px, yarı saydam) — kullanıcı "fotoğraf bilgilerini küçült".
+- 2026-12-29 (v3): Kullanıcı "tüm fotolar aynı olmuş, çizgi film gibi olsun tüm video" → `SurvivalToon.tsx`: tamamen çizim (çizgi yürüyüşçü karakter, kar, ateş, helikopter, çöl, gece). Fotoğraf yok. Yayın: Visuals satırı "original cartoon animation".
