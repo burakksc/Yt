@@ -1,4 +1,4 @@
-// Survival series, real-photo edition: public-domain NASA photos (astronaut survival training, polar field camps,
+// Survival series, real-photo edition: public-domain NASA photos (landscapes, polar field camp, night sky,
 // satellite views) + animated vector overlays. Photos: video/public/survival/ph/credits.json (images.nasa.gov).
 // Facts: US Army FM 21-76 Survival (public domain): eating snow lowers body temperature, melt/purify first; three fires
 // in a triangle or line = distress; ground-to-air signals; signal mirror. NPS / REI: three whistle blasts = help.
@@ -11,7 +11,6 @@ import { Photo, PhotoScene, Pill, RealBadge, useT } from "./PhotoKit";
 
 const P = (id: string) => `survival/ph/${id}.jpg`;
 const GOLD = "#ffcc00", CYAN = "#6fe3ff", RED = "#ff5c5c", ORANGE = "#ff9a3a", GREEN = "#7be0a6";
-const TRAIN = "NASA · astronaut survival training";
 
 /* ---------- small drawn helpers ---------- */
 const Flame: React.FC<{ x: number; y: number; s?: number; t: number; seed?: number }> = ({ x, y, s = 1, t, seed = 0 }) => {
@@ -139,7 +138,7 @@ const SnMelt: React.FC = () => {
   const { t } = useT();
   const m = ease((t - 0.5) / 3);
   return (
-    <PhotoScene credit={`${TRAIN} (Josh Valcarcel)`} photos={<Photo src={P("jsc2018e052190")} zoom={[1.9, 2.0]} pos="52% 62%" filter="brightness(0.6)" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0003")} zoom={[1.3, 1.4]} pos="50% 80%" />}>
       {/* pot on fire: snow melts to water */}
       <Flame x={340} y={1290} s={1.1} t={t} />
       <path d="M 220 1120 L 460 1120 L 440 1230 L 240 1230 Z" fill="#9aa6b8" stroke="#fff" strokeWidth={6} />
@@ -158,7 +157,7 @@ const SnBoil: React.FC = () => {
   const { t } = useT();
   const k = ease((t - 0.8) / 2.5);
   return (
-    <PhotoScene credit={`${TRAIN} (Josh Valcarcel)`} photos={<Photo src={P("jsc2018e052190")} zoom={[2.4, 2.6]} pos="50% 70%" filter="brightness(0.55)" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0003")} zoom={[1.5, 1.6]} pos="50% 85%" />}>
       <Flame x={540} y={1300} s={1.4} t={t} />
       <path d="M 380 1080 L 700 1080 L 675 1220 L 405 1220 Z" fill="#9aa6b8" stroke="#fff" strokeWidth={6} />
       {new Array(9).fill(0).map((_, i) => {
@@ -177,7 +176,7 @@ const SnBoil: React.FC = () => {
 const SnBreath: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit="NASA / JPL-Caltech · Greenland field camp" photos={<Photo src={P("PIA24170")} zoom={[1.3, 1.45]} pos="60% 40%" />}>
+    <PhotoScene credit="NASA / JPL-Caltech · Greenland field camp" photos={<Photo src={P("PIA24169")} zoom={[2.4, 2.6]} pos="55% 62%" />}>
       {[0, 1, 2].map((i) => {
         const p = ((t + i * 0.9) % 2.7) / 2.7;
         return <ellipse key={i} cx={640 - p * 260} cy={820 - p * 120} rx={40 + p * 120} ry={24 + p * 60} fill="#fff" opacity={(1 - p) * 0.45} />;
@@ -229,7 +228,7 @@ const Card: React.FC<{ t: number; num: string; unit: string; c: string }> = ({ t
 const ThHook: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={`${TRAIN} (Robert Markowitz)`} photos={<Photo src={P("jsc2022e008566")} zoom={[1.9, 2.05]} pos="50% 40%" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0004")} zoom={[1.1, 1.2]} />}>
       <RealBadge t={t} start={0.4} x={780} y={720} />
       <Big x={540} y={1260} s={300} c={GOLD} o={ease((t - 0.7) * 2)}>3</Big>
     </PhotoScene>
@@ -238,7 +237,7 @@ const ThHook: React.FC = () => {
 const ThAir: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={TRAIN} photos={<Photo src={P("s90-48866")} zoom={[1.9, 2.05]} pos="40% 40%" filter="brightness(0.7)" />}>
+    <PhotoScene credit="NASA · snowpack from the air" photos={<Photo src={P("PIA17774")} zoom={[1.5, 1.7]} filter="brightness(0.7)" />}>
       {[0, 1, 2].map((i) => {
         const p = ((t * 0.7 + i / 3) % 1);
         return <circle key={i} cx={540} cy={1130} r={160 + p * 260} fill="none" stroke={CYAN} strokeWidth={6} opacity={(1 - p) * 0.7} />;
@@ -250,7 +249,7 @@ const ThAir: React.FC = () => {
 const ThShelter: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={`${TRAIN} (Robert Markowitz)`} photos={<Photo src={P("jsc2022e008601")} zoom={[1.8, 1.95]} pos="35% 50%" />}>
+    <PhotoScene credit="NASA / JPL-Caltech · Greenland field camp" photos={<Photo src={P("PIA24169")} zoom={[1.6, 1.75]} pos="62% 60%" />}>
       <Snow t={t} n={50} o={0.6} />
       <Card t={t} num="3" unit="HOURS · SHELTER" c={ORANGE} />
     </PhotoScene>
@@ -259,7 +258,7 @@ const ThShelter: React.FC = () => {
 const ThWater: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={TRAIN} photos={<Photo src={P("S67-41937")} zoom={[1.6, 1.75]} pos="50% 40%" />}>
+    <PhotoScene credit="NASA Ames · desert field site" photos={<Photo src={P("ARC-2007-ACD09-0255-002")} zoom={[1.5, 1.65]} pos="50% 60%" />}>
       <Card t={t} num="3" unit="DAYS · WATER" c={CYAN} />
     </PhotoScene>
   );
@@ -267,7 +266,8 @@ const ThWater: React.FC = () => {
 const ThFood: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={`${TRAIN} (Josh Valcarcel)`} photos={<Photo src={P("jsc2018e052190")} zoom={[1.9, 2.05]} pos="50% 60%" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0003")} zoom={[1.3, 1.4]} pos="50% 80%" />}>
+      <Flame x={540} y={1330} s={0.8} t={t} />
       <Card t={t} num="3" unit="WEEKS · FOOD" c={GREEN} />
     </PhotoScene>
   );
@@ -275,7 +275,7 @@ const ThFood: React.FC = () => {
 const ThRough: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={TRAIN} photos={<Photo src={P("S67-41971")} zoom={[1.6, 1.75]} pos="50% 50%" filter="brightness(0.8)" />}>
+    <PhotoScene credit="NASA (ISS photo) · Andes from orbit" photos={<Photo src={P("iss074e0546820")} zoom={[1.4, 1.55]} />}>
       <Big x={540} y={1180} s={260} c={GOLD} o={ease((t - 0.3) * 2)}>≈</Big>
       <Pill x={540} y={1300} text="not exact limits" s={48} c="#fff" o={ease((t - 0.8) * 2)} />
     </PhotoScene>
@@ -285,7 +285,7 @@ const ThOrder: React.FC = () => {
   const { t } = useT();
   const items: [string, string][] = [["1  AIR", CYAN], ["2  SHELTER", ORANGE], ["3  WATER", CYAN], ["4  FOOD", GREEN]];
   return (
-    <PhotoScene credit={TRAIN} photos={<Photo src={P("s90-48876")} zoom={[1.7, 1.8]} filter="brightness(0.45) blur(3px)" />}>
+    <PhotoScene credit="NASA / GSFC · blizzard from orbit" photos={<Photo src={P("GSFC_20171208_Archive_e000807")} zoom={[1.7, 1.8]} filter="brightness(0.45) blur(3px)" />}>
       {items.map(([s, c], i) => {
         const p = ease((t - 0.4 - i * 0.9) * 2.5);
         return (
@@ -301,7 +301,7 @@ const ThOrder: React.FC = () => {
 const ThEnd: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={`${TRAIN} (Robert Markowitz)`} photos={<Photo src={P("jsc2022e008584")} zoom={[1.8, 1.95]} pos="55% 50%" />}>
+    <PhotoScene credit="NASA / JPL-Caltech · Greenland field camp" photos={<Photo src={P("PIA24169")} zoom={[1.45, 1.35]} pos="62% 60%" />}>
       <Big x={540} y={1240} s={220} c={GOLD} o={ease((t - 0.3) * 2)}>?</Big>
     </PhotoScene>
   );
@@ -333,7 +333,7 @@ const blastOn = (t: number) => { const c = t % 3.0; return c < 1.8 && c % 0.6 < 
 const SgHook: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={`${TRAIN} (Robert Markowitz)`} photos={<Photo src={P("jsc2022e008601")} zoom={[1.6, 1.75]} pos="50% 45%" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0004")} zoom={[1.1, 1.2]} />}>
       <RealBadge t={t} start={0.4} x={780} y={720} />
       <Big x={540} y={1260} s={320} c={GOLD} o={ease((t - 0.6) * 2)}>3</Big>
     </PhotoScene>
@@ -342,7 +342,7 @@ const SgHook: React.FC = () => {
 const SgThree: React.FC = () => {
   const { t } = useT();
   return (
-    <PhotoScene credit={TRAIN} photos={<Photo src={P("s90-48866")} zoom={[1.8, 1.9]} filter="brightness(0.5)" />}>
+    <PhotoScene credit="NASA / Ben Smegelsky · full moon" photos={<Photo src={P("KSC-20220612-PH-JBS01_0034")} zoom={[1.6, 1.7]} pos="50% 40%" />}>
       {[0, 1, 2].map((i) => {
         const p = ease((t - 0.4 - i * 0.35) * 3);
         const pulse = 1 + 0.08 * Math.sin(t * 6 + i);
@@ -357,7 +357,7 @@ const SgWhistle: React.FC = () => {
   const on = blastOn(t);
   const n = t % 3.0 < 1.8 ? Math.min(3, Math.floor((t % 3.0) / 0.6) + 1) : 3;
   return (
-    <PhotoScene credit={`${TRAIN} (Robert Markowitz)`} photos={<Photo src={P("jsc2022e008584")} zoom={[1.9, 2.0]} filter="brightness(0.55)" />}>
+    <PhotoScene credit="NASA · snowpack from the air" photos={<Photo src={P("PIA17774")} zoom={[1.6, 1.8]} filter="brightness(0.6)" />}>
       <g transform={`translate(0 ${on ? -6 : 0})`}><Whistle x={420} y={1080} s={1.2} /></g>
       <Waves x={540} y={1080} t={t} on={on} len={260} />
       {[0, 1, 2].map((i) => <circle key={i} cx={420 + i * 110} cy={1300} r={30} fill={i < n ? GOLD : "#fff"} opacity={i < n ? 1 : 0.3} />)}
@@ -369,7 +369,7 @@ const SgWhy: React.FC = () => {
   const { t } = useT();
   const v = ease((t - 0.3) * 1.5), w = ease((t - 1.3) * 0.8);
   return (
-    <PhotoScene credit={`${TRAIN} (Robert Markowitz)`} photos={<Photo src={P("jsc2022e008601")} zoom={[2.0, 2.1]} pos="30% 50%" filter="brightness(0.5)" />}>
+    <PhotoScene credit="NASA (ISS photo) · Andes from orbit" photos={<Photo src={P("iss074e0546820")} zoom={[1.5, 1.6]} filter="brightness(0.6)" />}>
       <text x={110} y={930} fontFamily={fontFamily} fontSize={44} fontWeight={900} fill="#fff">VOICE</text>
       <rect x={110} y={955} width={860} height={34} rx={17} fill="#fff" opacity={0.15} />
       <rect x={110} y={955} width={260 * v} height={34} rx={17} fill="#fff" />
@@ -383,7 +383,7 @@ const SgFires: React.FC = () => {
   const { t } = useT();
   const pts: [number, number][] = [[540, 980], [380, 1240], [700, 1240]];
   return (
-    <PhotoScene credit={`${TRAIN} (Josh Valcarcel)`} photos={<Photo src={P("jsc2018e052190")} zoom={[1.6, 1.7]} filter="brightness(0.35)" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0003")} zoom={[1.3, 1.4]} pos="50% 80%" />}>
       <path d="M 540 980 L 380 1240 L 700 1240 Z" fill="none" stroke={GOLD} strokeWidth={5} strokeDasharray="14 12" opacity={ease((t - 2) * 2)} />
       {pts.map(([x, y], i) => <g key={i} opacity={ease((t - 0.4 - i * 0.5) * 3)}><Flame x={x} y={y} s={0.9} t={t} seed={i * 2} /></g>)}
     </PhotoScene>
@@ -407,7 +407,7 @@ const SgMirror: React.FC = () => {
   const { t } = useT();
   const flash = 0.5 + 0.5 * Math.sin(t * 9);
   return (
-    <PhotoScene credit={TRAIN} photos={<Photo src={P("S67-41937")} zoom={[1.5, 1.6]} pos="50% 45%" />}>
+    <PhotoScene credit="NASA Ames · desert field site" photos={<Photo src={P("ARC-2007-ACD09-0255-002")} zoom={[1.7, 1.8]} pos="50% 40%" />}>
       <circle cx={260} cy={1150} r={36} fill="#fff" opacity={0.6 + 0.4 * flash} />
       <circle cx={260} cy={1150} r={150} fill="url(#xspot)" opacity={flash} />
       <line x1={260} y1={1150} x2={840} y2={700} stroke="#fff" strokeWidth={10} opacity={0.4 + 0.6 * flash} strokeLinecap="round" />
@@ -420,9 +420,10 @@ const SgEnd: React.FC = () => {
   const { t } = useT();
   const on = blastOn(t);
   return (
-    <PhotoScene credit="NASA / Carla Cioffi · recovery helicopter" photos={<Photo src={P("201311110030HQ")} zoom={[1.6, 1.75]} pos="40% 45%" />}>
+    <PhotoScene credit="NASA / Glenn Benson · night sky" photos={<Photo src={P("KSC-20191031-PH-GEB01_0004")} zoom={[1.2, 1.1]} />}>
       <g transform={`translate(0 ${on ? -6 : 0})`}><Whistle x={420} y={1180} s={1} /></g>
       <Waves x={530} y={1180} t={t} on={on} len={220} />
+      <Heli x={700 + Math.sin(t * 0.7) * 60} y={760} s={0.7} t={t} />
     </PhotoScene>
   );
 };

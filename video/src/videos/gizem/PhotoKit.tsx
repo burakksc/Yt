@@ -43,8 +43,8 @@ export const PhotoScene: React.FC<{ photos: React.ReactNode; credit: string; chi
       <Defs />
       {children}
     </svg>
-    <div style={{ position: "absolute", left: 40, bottom: 150, padding: "8px 18px", borderRadius: 30, background: "rgba(0,0,0,0.55)",
-      color: "#dfe6f5", fontFamily, fontSize: 26, fontWeight: 700, letterSpacing: 0.5 }}>📷 {credit}</div>
+    <div style={{ position: "absolute", left: 34, bottom: 120, padding: "4px 12px", borderRadius: 20, background: "rgba(0,0,0,0.35)",
+      color: "rgba(223,230,245,0.75)", fontFamily, fontSize: 17, fontWeight: 600, letterSpacing: 0.3 }}>📷 {credit}</div>
   </AbsoluteFill>
 );
 

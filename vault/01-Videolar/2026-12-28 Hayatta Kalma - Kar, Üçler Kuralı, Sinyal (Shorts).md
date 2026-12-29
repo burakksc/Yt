@@ -9,3 +9,7 @@ tarih: 2026-12-28
 - Kaynak: US Army FM 21-76 (kamu malı), NPS. Müzik: Clean Soul.
 - Süreler: 42.7 / 34.6 / 41.2 sn.
 - Sırada (kullanıcı): "Sigara neden bağımlılık yapar".
+
+## Güncelleme 2026-12-29
+- Kullanıcı: gerçek kişi fotoğrafı kullanma → tüm insanlı NASA eğitim fotoları çıkarıldı (dosyalar silindi). Yerine: Grönland kubbe çadırı, uydudan kar fırtınası, karlı dağlar, KSC gece gökyüzü (Glenn Benson), dolunay (Ben Smegelsky), Andlar (ISS), Ames çöl sahası + çizimler.
+- Kredi yazısı küçültüldü (PhotoKit: 17px, yarı saydam) — kullanıcı "fotoğraf bilgilerini küçült".

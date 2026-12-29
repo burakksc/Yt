@@ -124,5 +124,89 @@
   "center": "GSFC",
   "credit": "NASA",
   "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000807"
+ },
+ "KSC-99pp0407": {
+  "nasa_id": "KSC-99pp0407",
+  "title": "KSC-99pp0407",
+  "center": "KSC",
+  "credit": "NASA",
+  "url": "https://images.nasa.gov/details/KSC-99pp0407"
+ },
+ "KSC-99pp0401": {
+  "nasa_id": "KSC-99pp0401",
+  "title": "KSC-99pp0401",
+  "center": "KSC",
+  "credit": "NASA",
+  "url": "https://images.nasa.gov/details/KSC-99pp0401"
+ },
+ "04pd2150": {
+  "nasa_id": "04pd2150",
+  "title": "KSC-04pd-2150",
+  "center": "KSC",
+  "credit": "NASA or National Aeronautics and Space Administration",
+  "url": "https://images.nasa.gov/details/04pd2150"
+ },
+ "04pd2153": {
+  "nasa_id": "04pd2153",
+  "title": "KSC-04pd-2153",
+  "center": "KSC",
+  "credit": "NASA or National Aeronautics and Space Administration",
+  "url": "https://images.nasa.gov/details/04pd2153"
+ },
+ "KSC-07pd2534": {
+  "nasa_id": "KSC-07pd2534",
+  "title": "KSC-07pd2534",
+  "center": "KSC",
+  "credit": "NASA",
+  "url": "https://images.nasa.gov/details/KSC-07pd2534"
+ },
+ "KSC-20191031-PH-GEB01_0004": {
+  "nasa_id": "KSC-20191031-PH-GEB01_0004",
+  "title": "Creative Photography - Night Sky",
+  "center": "KSC",
+  "credit": "NASA/Glenn Benson",
+  "url": "https://images.nasa.gov/details/KSC-20191031-PH-GEB01_0004"
+ },
+ "KSC-20191031-PH-GEB01_0003": {
+  "nasa_id": "KSC-20191031-PH-GEB01_0003",
+  "title": "Creative Photography - Night Sky",
+  "center": "KSC",
+  "credit": "NASA/Glenn Benson",
+  "url": "https://images.nasa.gov/details/KSC-20191031-PH-GEB01_0003"
+ },
+ "AFRC2021-0029-10": {
+  "nasa_id": "AFRC2021-0029-10",
+  "title": "Room to roam for wildlife in the Mojave Desert at Armstrong Flight Research Center in Edwards, California",
+  "center": "AFRC",
+  "credit": "NASA/Carla Thomas",
+  "url": "https://images.nasa.gov/details/AFRC2021-0029-10"
+ },
+ "KSC-07pd3619": {
+  "nasa_id": "KSC-07pd3619",
+  "title": "KSC-07pd3619",
+  "center": "KSC",
+  "credit": "NASA",
+  "url": "https://images.nasa.gov/details/KSC-07pd3619"
+ },
+ "KSC-07pd3611": {
+  "nasa_id": "KSC-07pd3611",
+  "title": "KSC-07pd3611",
+  "center": "KSC",
+  "credit": "NASA",
+  "url": "https://images.nasa.gov/details/KSC-07pd3611"
+ },
+ "KSC-20220612-PH-JBS01_0034": {
+  "nasa_id": "KSC-20220612-PH-JBS01_0034",
+  "title": "Fulll Moon at KSC",
+  "center": "KSC",
+  "credit": "NASA/Ben Smegelsky",
+  "url": "https://images.nasa.gov/details/KSC-20220612-PH-JBS01_0034"
+ },
+ "iss074e0546820": {
+  "nasa_id": "iss074e0546820",
+  "title": "Argentina\u2019s snow\u2011capped Cerro de la Majadita in the Andes Mountains",
+  "center": "JSC",
+  "credit": "NASA",
+  "url": "https://images.nasa.gov/details/iss074e0546820"
  }
 }
