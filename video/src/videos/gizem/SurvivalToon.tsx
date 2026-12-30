@@ -11,7 +11,7 @@ const GOLD = "#ffcc00", CYAN = "#6fe3ff", RED = "#ff5c5c", ORANGE = "#ff8a2a", G
 const SKIN = "#f2c49b", JACKET = "#e2553a", PANTS = "#2f3b5c";
 
 /* ---------------- backgrounds ---------------- */
-const Grad: React.FC = () => (
+export const Grad: React.FC = () => (
   <defs>
     <linearGradient id="tnight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#0a1033" /><stop offset="1" stopColor="#2c3a7a" /></linearGradient>
     <linearGradient id="tdusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#1b1f4a" /><stop offset="0.6" stopColor="#6a3f7a" /><stop offset="1" stopColor="#f08a5a" /></linearGradient>
@@ -24,14 +24,14 @@ const Grad: React.FC = () => (
     <radialGradient id="tcold"><stop offset="0.55" stopColor="#9fd8ff" stopOpacity="0" /><stop offset="1" stopColor="#9fd8ff" stopOpacity="0.85" /></radialGradient>
   </defs>
 );
-const Sky: React.FC<{ kind: "night" | "dusk" | "day" | "desert" }> = ({ kind }) => <rect width={W} height={H} fill={`url(#t${kind})`} />;
-const Hills: React.FC<{ y: number; c1: string; c2: string }> = ({ y, c1, c2 }) => (
+export const Sky: React.FC<{ kind: "night" | "dusk" | "day" | "desert" }> = ({ kind }) => <rect width={W} height={H} fill={`url(#t${kind})`} />;
+export const Hills: React.FC<{ y: number; c1: string; c2: string }> = ({ y, c1, c2 }) => (
   <>
     <path d={`M 0 ${y} Q 270 ${y - 160} 560 ${y - 40} T 1080 ${y - 80} L 1080 ${H} L 0 ${H} Z`} fill={c1} />
     <path d={`M 0 ${y + 90} Q 300 ${y - 10} 620 ${y + 70} T 1080 ${y + 40} L 1080 ${H} L 0 ${H} Z`} fill={c2} />
   </>
 );
-const Mountains: React.FC<{ y: number; c?: string; snow?: boolean }> = ({ y, c = "#3a4a8a", snow = true }) => (
+export const Mountains: React.FC<{ y: number; c?: string; snow?: boolean }> = ({ y, c = "#3a4a8a", snow = true }) => (
   <>
     {[[160, 420], [470, 560], [820, 470]].map(([x, h], i) => (
       <g key={i}>
@@ -41,14 +41,14 @@ const Mountains: React.FC<{ y: number; c?: string; snow?: boolean }> = ({ y, c =
     ))}
   </>
 );
-const Forest: React.FC<{ y: number; n?: number; snow?: boolean; fill?: string }> = ({ y, n = 7, snow, fill = "#1f5e3a" }) => (
+export const Forest: React.FC<{ y: number; n?: number; snow?: boolean; fill?: string }> = ({ y, n = 7, snow, fill = "#1f5e3a" }) => (
   <>{new Array(n).fill(0).map((_, i) => <Fir key={i} x={60 + i * (960 / (n - 1)) + (random(`fo${i}`) - 0.5) * 60} y={y + random(`fy${i}`) * 30} h={220 + random(`fh${i}`) * 160} fill={fill} snow={snow} />)}</>
 );
 
 /* ---------------- props ---------------- */
-type Pose = { arm?: number; arm2?: number; lean?: number; shiver?: number; tint?: number };
+export type Pose = { arm?: number; arm2?: number; lean?: number; shiver?: number; tint?: number };
 /** Cartoon hiker (not a real person): feet at (x,y). */
-const Hiker: React.FC<{ x: number; y: number; s?: number; pose?: Pose; t: number; flip?: boolean }> = ({ x, y, s = 1, pose = {}, t, flip }) => {
+export const Hiker: React.FC<{ x: number; y: number; s?: number; pose?: Pose; t: number; flip?: boolean }> = ({ x, y, s = 1, pose = {}, t, flip }) => {
   const { arm = 20, arm2 = -20, lean = 0, shiver = 0, tint = 0 } = pose;
   const sh = Math.sin(t * 50) * 4 * shiver;
   const jacket = tint > 0 ? `rgb(${226 - 120 * tint},${85 + 60 * tint},${58 + 160 * tint})` : JACKET;
@@ -68,7 +68,7 @@ const Hiker: React.FC<{ x: number; y: number; s?: number; pose?: Pose; t: number
     </g>
   );
 };
-const Flame: React.FC<{ x: number; y: number; s?: number; t: number; seed?: number }> = ({ x, y, s = 1, t, seed = 0 }) => {
+export const Flame: React.FC<{ x: number; y: number; s?: number; t: number; seed?: number }> = ({ x, y, s = 1, t, seed = 0 }) => {
   const w = 1 + 0.1 * Math.sin(t * 11 + seed) + 0.06 * Math.sin(t * 17 + seed * 2);
   return (
     <g transform={`translate(${x} ${y}) scale(${s} ${s * w})`}>
@@ -80,7 +80,7 @@ const Flame: React.FC<{ x: number; y: number; s?: number; t: number; seed?: numb
     </g>
   );
 };
-const Pot: React.FC<{ x: number; y: number; fill: string; snow?: number; bubbles?: number; t: number }> = ({ x, y, fill, snow = 0, bubbles = 0, t }) => (
+export const Pot: React.FC<{ x: number; y: number; fill: string; snow?: number; bubbles?: number; t: number }> = ({ x, y, fill, snow = 0, bubbles = 0, t }) => (
   <g transform={`translate(${x} ${y})`}>
     <path d="M -130 -110 L 130 -110 L 110 20 L -110 20 Z" fill="#7d8aa3" stroke="#e8eef8" strokeWidth={6} />
     <ellipse cx={0} cy={-110} rx={130} ry={24} fill={fill} />
@@ -91,14 +91,14 @@ const Pot: React.FC<{ x: number; y: number; fill: string; snow?: number; bubbles
     })}
   </g>
 );
-const Bottle: React.FC<{ x: number; y: number; fill: number; s?: number }> = ({ x, y, fill, s = 1 }) => (
+export const Bottle: React.FC<{ x: number; y: number; fill: number; s?: number }> = ({ x, y, fill, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <rect x={-60} y={-200} width={120} height={200} rx={26} fill="#ffffff22" stroke="#fff" strokeWidth={8} />
     <rect x={-26} y={-240} width={52} height={44} rx={8} fill="#2a6fd6" />
     <rect x={-52} y={-8 - 184 * fill} width={104} height={184 * fill} rx={18} fill={CYAN} />
   </g>
 );
-const Thermo: React.FC<{ x: number; y: number; v: number }> = ({ x, y, v }) => {
+export const Thermo: React.FC<{ x: number; y: number; v: number }> = ({ x, y, v }) => {
   const c = v > 0.45 ? "#ff6a3a" : "#4aa8ff";
   return (
     <g transform={`translate(${x} ${y})`}>
@@ -108,14 +108,14 @@ const Thermo: React.FC<{ x: number; y: number; v: number }> = ({ x, y, v }) => {
     </g>
   );
 };
-const Whistle: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
+export const Whistle: React.FC<{ x: number; y: number; s?: number; r?: number }> = ({ x, y, s = 1, r = 0 }) => (
   <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
     <path d="M -150 -40 L 40 -40 A 70 70 0 1 1 -20 60 L -150 60 Z" fill={ORANGE} stroke="#fff" strokeWidth={8} />
     <rect x={-120} y={-20} width={60} height={22} rx={6} fill="#141a33" />
     <circle cx={60} cy={30} r={28} fill="#141a33" opacity={0.5} />
   </g>
 );
-const Waves: React.FC<{ x: number; y: number; t: number; on: boolean; len: number; c?: string }> = ({ x, y, t, on, len, c = GOLD }) => (
+export const Waves: React.FC<{ x: number; y: number; t: number; on: boolean; len: number; c?: string }> = ({ x, y, t, on, len, c = GOLD }) => (
   <g opacity={on ? 1 : 0}>
     {[0, 1, 2].map((i) => {
       const r = 60 + ((t * 2.2 + i / 3) % 1) * len;
@@ -123,7 +123,7 @@ const Waves: React.FC<{ x: number; y: number; t: number; on: boolean; len: numbe
     })}
   </g>
 );
-const Heli: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
+export const Heli: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y, s = 1, t }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <line x1={-140 * Math.abs(Math.cos(t * 30))} y1={-72} x2={140 * Math.abs(Math.cos(t * 30))} y2={-72} stroke="#fff" strokeWidth={8} />
     <rect x={-6} y={-72} width={12} height={28} fill="#ddd" />
@@ -133,7 +133,7 @@ const Heli: React.FC<{ x: number; y: number; s?: number; t: number }> = ({ x, y,
     <line x1={-60} y1={44} x2={60} y2={44} stroke="#fff" strokeWidth={6} />
   </g>
 );
-const Tent: React.FC<{ x: number; y: number; s?: number; glow?: number }> = ({ x, y, s = 1, glow = 0 }) => (
+export const Tent: React.FC<{ x: number; y: number; s?: number; glow?: number }> = ({ x, y, s = 1, glow = 0 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <circle cx={0} cy={-80} r={200} fill="url(#tfire)" opacity={glow} />
     <path d="M -180 0 L 0 -230 L 180 0 Z" fill="#f08a2a" />
@@ -141,7 +141,7 @@ const Tent: React.FC<{ x: number; y: number; s?: number; glow?: number }> = ({ x
     <path d="M 0 -230 L 180 0 L 120 0 Z" fill="#c8621a" />
   </g>
 );
-const Pill: React.FC<{ x: number; y: number; text: string; c?: string; s?: number; o?: number }> = ({ x, y, text, c = GOLD, s = 50, o = 1 }) => {
+export const Pill: React.FC<{ x: number; y: number; text: string; c?: string; s?: number; o?: number }> = ({ x, y, text, c = GOLD, s = 50, o = 1 }) => {
   const w = text.length * s * 0.62 + 70;
   return (
     <g opacity={o}>
@@ -150,10 +150,10 @@ const Pill: React.FC<{ x: number; y: number; text: string; c?: string; s?: numbe
     </g>
   );
 };
-const Big: React.FC<{ x: number; y: number; s: number; c?: string; o?: number; children: React.ReactNode }> = ({ x, y, s, c = "#fff", o = 1, children }) => (
+export const Big: React.FC<{ x: number; y: number; s: number; c?: string; o?: number; children: React.ReactNode }> = ({ x, y, s, c = "#fff", o = 1, children }) => (
   <text x={x} y={y} textAnchor="middle" fontFamily={fontFamily} fontSize={s} fontWeight={900} fill={c} opacity={o} stroke="#141a33" strokeWidth={s / 25} paintOrder="stroke">{children}</text>
 );
-const S: React.FC<{ children: React.ReactNode }> = ({ children }) => <Scene push={0.06}><Grad />{children}</Scene>;
+export const S: React.FC<{ children: React.ReactNode }> = ({ children }) => <Scene push={0.06}><Grad />{children}</Scene>;
 
 /* =========================== 1) Snow =========================== */
 const SnHook: React.FC = () => {
@@ -280,7 +280,7 @@ export const SurvivalSnowToon = makeLineShort({
 });
 
 /* =========================== 2) Rule of threes =========================== */
-const Card: React.FC<{ t: number; num: string; unit: string; c: string; y?: number }> = ({ t, num, unit, c, y = 820 }) => {
+export const Card: React.FC<{ t: number; num: string; unit: string; c: string; y?: number }> = ({ t, num, unit, c, y = 820 }) => {
   const p = ease((t - 0.3) * 2.5);
   return (
     <g transform={`translate(540 ${y}) scale(${0.6 + 0.4 * p})`} opacity={p}>
@@ -290,7 +290,7 @@ const Card: React.FC<{ t: number; num: string; unit: string; c: string; y?: numb
     </g>
   );
 };
-const Clock: React.FC<{ x: number; y: number; t: number; r?: number; c?: string; speed?: number }> = ({ x, y, t, r = 110, c = "#fff", speed = 1 }) => (
+export const Clock: React.FC<{ x: number; y: number; t: number; r?: number; c?: string; speed?: number }> = ({ x, y, t, r = 110, c = "#fff", speed = 1 }) => (
   <g transform={`translate(${x} ${y})`}>
     <circle r={r} fill="#fff" stroke="#141a33" strokeWidth={10} />
     <line x1={0} y1={0} x2={0} y2={-r * 0.75} stroke="#141a33" strokeWidth={10} strokeLinecap="round" transform={`rotate(${t * 120 * speed})`} />

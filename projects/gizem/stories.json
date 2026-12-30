@@ -5209,5 +5209,237 @@
    }
   ],
   "series": "survival"
+ },
+ "whatif_oceans": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "What if all the oceans drained away overnight?"
+   },
+   {
+    "id": "cover",
+    "text": "They cover about 71 percent of Earth, and they're almost 4 kilometers deep on average."
+   },
+   {
+    "id": "ridge",
+    "text": "First, you'd see the longest mountain range on Earth, running about 65,000 kilometers along the sea floor."
+   },
+   {
+    "id": "trench",
+    "text": "The Mariana Trench would be a canyon almost 11 kilometers deep. Deeper than Everest is tall."
+   },
+   {
+    "id": "wrecks",
+    "text": "Millions of shipwrecks would lie in the open, next to the cables that carry the internet."
+   },
+   {
+    "id": "salt",
+    "text": "The salt left behind could cover all the land in a layer over 150 meters thick."
+   },
+   {
+    "id": "rain",
+    "text": "With no oceans, there'd be far less rain, and most land would turn to desert."
+   },
+   {
+    "id": "oxygen",
+    "text": "And we'd lose the ocean plankton that make about half the oxygen we breathe."
+   },
+   {
+    "id": "end",
+    "text": "Good thing the oceans are staying. What would you explore first?"
+   }
+  ]
+ },
+ "body_limits": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "How long can the human body really last? Here are its limits."
+   },
+   {
+    "id": "breath",
+    "text": "Most people can hold their breath for about a minute or two."
+   },
+   {
+    "id": "space",
+    "text": "In the vacuum of space, you'd stay conscious for only about 15 seconds."
+   },
+   {
+    "id": "cold",
+    "text": "In ice-cold water, you could pass out within about 15 minutes, and survive less than an hour."
+   },
+   {
+    "id": "water",
+    "text": "Without water, most people last only about three days."
+   },
+   {
+    "id": "sleep",
+    "text": "The record for staying awake is about 11 days, set by a student in 1964."
+   },
+   {
+    "id": "food",
+    "text": "But without food, the body can last for weeks, burning its own fat."
+   },
+   {
+    "id": "end",
+    "text": "Our bodies are tougher than we think. Which one surprised you?"
+   }
+  ]
+ },
+ "eye_transplant": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Can doctors really transplant an eye?"
+   },
+   {
+    "id": "nerve",
+    "text": "Not a working one, not yet. Its optic nerve has a million fibers that can't be reconnected."
+   },
+   {
+    "id": "first",
+    "text": "In 2023, New York surgeons transplanted a whole eye for the first time. It can't see."
+   },
+   {
+    "id": "cornea",
+    "text": "What doctors do transplant every day is the cornea, the clear window at the front of the eye."
+   },
+   {
+    "id": "donor",
+    "text": "It comes from a donor who has died, and it can be stored for several days in an eye bank."
+   },
+   {
+    "id": "cut",
+    "text": "The surgeon removes a small round piece of the damaged cornea, about 8 millimeters wide."
+   },
+   {
+    "id": "stitch",
+    "text": "The donor piece goes into its place, held by stitches finer than a hair."
+   },
+   {
+    "id": "vessels",
+    "text": "Corneas have no blood vessels, so rejection is less common than with other organs."
+   },
+   {
+    "id": "end",
+    "text": "It's one of the most common transplants in the world. One donor can help two people see again."
+   }
+  ]
+ },
+ "tooth_filling": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "What actually happens when you get a tooth filling?"
+   },
+   {
+    "id": "cavity",
+    "text": "Bacteria in your mouth turn sugar into acid, and the acid slowly eats a hole in your enamel."
+   },
+   {
+    "id": "numb",
+    "text": "First, the dentist numbs the area, so you don't feel pain."
+   },
+   {
+    "id": "drill",
+    "text": "Then a tiny drill, spinning hundreds of thousands of times a minute, removes the decayed part."
+   },
+   {
+    "id": "clean",
+    "text": "The hole is cleaned and shaped, so the filling can hold on tight."
+   },
+   {
+    "id": "fill",
+    "text": "Today it's usually filled with a tooth-colored resin, pressed in layer by layer."
+   },
+   {
+    "id": "light",
+    "text": "A blue light hardens each layer in just seconds."
+   },
+   {
+    "id": "polish",
+    "text": "Finally, the dentist shapes and polishes it, so your bite feels normal."
+   },
+   {
+    "id": "end",
+    "text": "It often takes less than an hour. Have you ever had one?"
+   }
+  ]
+ },
+ "turkish_coffee": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Turkish coffee is so special, it's on UNESCO's cultural heritage list."
+   },
+   {
+    "id": "yemen",
+    "text": "Coffee came from Yemen, where Sufis drank it to stay awake during night prayers."
+   },
+   {
+    "id": "istanbul",
+    "text": "It reached Istanbul in the 1500s, in the Ottoman era."
+   },
+   {
+    "id": "houses",
+    "text": "Around 1554, the first coffeehouses opened there, full of talk, games and poetry."
+   },
+   {
+    "id": "method",
+    "text": "The method was new: beans ground fine as powder, slowly heated in a small pot called a cezve."
+   },
+   {
+    "id": "foam",
+    "text": "The goal is a thick foam on top, while the grounds settle at the bottom of the cup."
+   },
+   {
+    "id": "ban",
+    "text": "Some sultans even tried to ban coffeehouses, worried about gossip and rebellion."
+   },
+   {
+    "id": "water",
+    "text": "It's traditionally served with a glass of water, and often a piece of Turkish delight."
+   },
+   {
+    "id": "end",
+    "text": "And some people flip the cup to read fortunes in the grounds. Would you try it?"
+   }
+  ]
+ },
+ "chips": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Who invented potato chips? The famous story might not be true."
+   },
+   {
+    "id": "legend",
+    "text": "The legend says that in 1853, a chef in Saratoga Springs, New York, got a complaint that his fries were too thick."
+   },
+   {
+    "id": "angry",
+    "text": "Annoyed, he sliced potatoes paper thin and fried them crisp, and the customer loved them."
+   },
+   {
+    "id": "truth",
+    "text": "But a recipe for fried potato shavings was already in an English cookbook in 1817."
+   },
+   {
+    "id": "saratoga",
+    "text": "Still, Saratoga made them famous. They were sold as Saratoga chips."
+   },
+   {
+    "id": "bag",
+    "text": "In the 1920s, chips came in wax paper bags, ironed shut to stay fresh."
+   },
+   {
+    "id": "flavor",
+    "text": "And in 1954, an Irish company made the first seasoned chips: cheese and onion."
+   },
+   {
+    "id": "end",
+    "text": "So chips may have no single inventor. What's your favorite flavor?"
+   }
+  ]
  }
 }

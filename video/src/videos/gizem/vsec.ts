@@ -224,5 +224,69 @@ export const VSEC = {
   "ground": 5.27,
   "mirror": 4.53,
   "end": 4.18
+ },
+ "whatif_oceans": {
+  "hook": 2.7,
+  "cover": 6.51,
+  "ridge": 8.12,
+  "trench": 7.06,
+  "wrecks": 5.62,
+  "salt": 6.48,
+  "rain": 5.52,
+  "oxygen": 4.99,
+  "end": 4.09
+ },
+ "body_limits": {
+  "hook": 4.39,
+  "breath": 3.61,
+  "space": 5.31,
+  "cold": 6.89,
+  "water": 4.08,
+  "sleep": 6.64,
+  "food": 4.5,
+  "end": 4.07
+ },
+ "eye_transplant": {
+  "hook": 2.62,
+  "nerve": 6.65,
+  "first": 6.89,
+  "cornea": 6.16,
+  "donor": 6.1,
+  "cut": 6.37,
+  "stitch": 4.93,
+  "vessels": 5.82,
+  "end": 6.31
+ },
+ "tooth_filling": {
+  "hook": 2.95,
+  "cavity": 6.54,
+  "numb": 4.14,
+  "drill": 6.48,
+  "clean": 4.26,
+  "fill": 5.24,
+  "light": 3.11,
+  "polish": 4.87,
+  "end": 3.91
+ },
+ "turkish_coffee": {
+  "hook": 5.31,
+  "yemen": 5.39,
+  "istanbul": 4.52,
+  "houses": 6.74,
+  "method": 6.97,
+  "foam": 5.34,
+  "ban": 5.79,
+  "water": 5.71,
+  "end": 5.05
+ },
+ "chips": {
+  "hook": 4.5,
+  "legend": 9.0,
+  "angry": 5.92,
+  "truth": 7.12,
+  "saratoga": 4.95,
+  "bag": 5.99,
+  "flavor": 6.39,
+  "end": 4.72
  }
 } as const;

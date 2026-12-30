@@ -1,3 +1,4 @@
+import { WhatIfOceansShort, OC_FRAMES, BodyLimitsShort, BL_FRAMES, EyeTransplantShort, EY_FRAMES, ToothFillingShort, TF_FRAMES, TurkishCoffeeShort, TC_FRAMES, ChipsShort, CH_FRAMES } from "./videos/gizem/ToonPack";
 import { SurvivalSnowToon, SurvivalThreeToon, SurvivalSignalToon } from "./videos/gizem/SurvivalToon";
 import { SurvivalSnowShort, SNOW_FRAMES, SurvivalThreeShort, THREE_FRAMES, SurvivalSignalShort, SIG_FRAMES } from "./videos/gizem/SurvivalPhoto";
 import { Composition, Still } from "remotion";
@@ -98,6 +99,12 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CircleLine" component={CircleLineShort} durationInFrames={CIRCLE_FRAMES} fps={CIRCLE_FPS} width={1080} height={1920} />
       <Composition id="DbCooperLine" component={DbCooperShort} durationInFrames={DBC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="RendleshamAnim" component={RendleshamAnimShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="WhatIfOceans" component={WhatIfOceansShort} durationInFrames={OC_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="BodyLimits" component={BodyLimitsShort} durationInFrames={BL_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="EyeTransplant" component={EyeTransplantShort} durationInFrames={EY_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="ToothFilling" component={ToothFillingShort} durationInFrames={TF_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="TurkishCoffee" component={TurkishCoffeeShort} durationInFrames={TC_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Chips" component={ChipsShort} durationInFrames={CH_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="SurvivalSnowToon" component={SurvivalSnowToon} durationInFrames={SNOW_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="SurvivalThreeToon" component={SurvivalThreeToon} durationInFrames={THREE_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="SurvivalSignalToon" component={SurvivalSignalToon} durationInFrames={SIG_FRAMES} fps={30} width={1080} height={1920} />
