@@ -73,3 +73,4 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 ## Kural: dosyayı silme + sentetik etiketi (2026-12-31)
 - Gönderilen video, kullanıcı "yükledim/tamam" diyene kadar `video/out/ready` içinde KALIR (silince tekrar istendi, yeniden render gerekti).
 - Studio "Altered or synthetic content": çizgi film/animasyon ve TTS anlatıcı → **Hayır**. Gerçekçi AI foto/video (gerçek gibi görünen kişi, yer, olay) varsa → **Evet**.
+- 2026-12-31: Kullanıcı istemcisinde tur ortasındaki metinler görünmüyor; dosyalar da bazen görünmüyor. Teslim: tüm videoları turun SONUNDA tek SendUserFile ile gönder, hemen ardından son mesajda aynı sırayla Başlık/Açıklama/Etiket blokları.
