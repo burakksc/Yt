@@ -320,5 +320,82 @@ export const VSEC = {
   "print": 5.84,
   "world": 5.53,
   "end": 4.12
+ },
+ "jeans": {
+  "hook": 4.35,
+  "names": 8.77,
+  "gold": 4.46,
+  "rivets": 5.76,
+  "patent": 6.42,
+  "indigo": 7.37,
+  "pocket": 3.9,
+  "rebel": 5.43,
+  "end": 4.22
+ },
+ "hippodrome": {
+  "hook": 4.85,
+  "hippos": 2.51,
+  "dromos": 6.42,
+  "chariots": 6.28,
+  "istanbul": 7.29,
+  "fans": 6.16,
+  "monuments": 6.38,
+  "hippo": 5.29,
+  "end": 2.44
+ },
+ "hookah": {
+  "hook": 3.71,
+  "coconut": 7.72,
+  "india": 7.05,
+  "tobacco": 5.53,
+  "ottoman": 5.98,
+  "water": 5.37,
+  "myth": 7.05,
+  "today": 5.02,
+  "end": 2.42
+ },
+ "nightingale": {
+  "hook": 6.04,
+  "war": 8.39,
+  "dirty": 6.35,
+  "clean": 4.35,
+  "lamp": 5.55,
+  "data": 7.07,
+  "school": 7.33,
+  "day": 4.42,
+  "end": 5.07
+ },
+ "swiss_defense": {
+  "hook": 5.61,
+  "napoleon": 8.79,
+  "alps": 6.06,
+  "redoubt": 6.42,
+  "bridges": 5.99,
+  "fake": 4.58,
+  "shelters": 6.05,
+  "army": 4.38,
+  "end": 4.97
+ },
+ "russia_bunkers": {
+  "hook": 6.2,
+  "cold": 5.6,
+  "bunker42": 8.45,
+  "metro": 7.16,
+  "parkpobedy": 5.77,
+  "kosvinsky": 7.52,
+  "metro2": 7.45,
+  "why": 5.42,
+  "end": 3.67
+ },
+ "dolly": {
+  "hook": 6.77,
+  "clone": 4.09,
+  "three": 5.19,
+  "how": 5.96,
+  "spark": 5.29,
+  "tries": 4.69,
+  "name": 6.2,
+  "life": 3.61,
+  "end": 5.43
  }
 } as const;
