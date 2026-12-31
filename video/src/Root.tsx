@@ -1,3 +1,4 @@
+import { JeansShort, JE_FRAMES, HippodromeShort, HI_FRAMES, HookahShort, HK_FRAMES, NightingaleShort, FN_FRAMES, SwissDefenseShort, SD_FRAMES, RussiaBunkersShort, RB_FRAMES, DollyShort, DO_FRAMES } from "./videos/gizem/StoriesPack";
 import { SaltWordsShort, SW_FRAMES, LeftRightShort, LR_FRAMES, TiramisuShort, TI_FRAMES } from "./videos/gizem/WordsPack";
 import { WhatIfOceansShort, OC_FRAMES, BodyLimitsShort, BL_FRAMES, EyeTransplantShort, EY_FRAMES, ToothFillingShort, TF_FRAMES, TurkishCoffeeShort, TC_FRAMES, ChipsShort, CH_FRAMES } from "./videos/gizem/ToonPack";
 import { SurvivalSnowToon, SurvivalThreeToon, SurvivalSignalToon } from "./videos/gizem/SurvivalToon";
@@ -100,6 +101,13 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CircleLine" component={CircleLineShort} durationInFrames={CIRCLE_FRAMES} fps={CIRCLE_FPS} width={1080} height={1920} />
       <Composition id="DbCooperLine" component={DbCooperShort} durationInFrames={DBC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="RendleshamAnim" component={RendleshamAnimShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Jeans" component={JeansShort} durationInFrames={JE_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Hippodrome" component={HippodromeShort} durationInFrames={HI_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Hookah" component={HookahShort} durationInFrames={HK_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Nightingale" component={NightingaleShort} durationInFrames={FN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SwissDefense" component={SwissDefenseShort} durationInFrames={SD_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="RussiaBunkers" component={RussiaBunkersShort} durationInFrames={RB_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Dolly" component={DollyShort} durationInFrames={DO_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="SaltWords" component={SaltWordsShort} durationInFrames={SW_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="LeftRight" component={LeftRightShort} durationInFrames={LR_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="Tiramisu" component={TiramisuShort} durationInFrames={TI_FRAMES} fps={30} width={1080} height={1920} />

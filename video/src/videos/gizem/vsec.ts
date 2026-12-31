@@ -354,20 +354,31 @@ export const VSEC = {
   "today": 5.02,
   "end": 2.42
  },
+ "dolly": {
+  "hook": 6.77,
+  "clone": 4.09,
+  "three": 5.19,
+  "how": 5.96,
+  "spark": 5.29,
+  "tries": 4.69,
+  "name": 6.2,
+  "life": 3.61,
+  "end": 5.43
+ },
  "nightingale": {
   "hook": 6.04,
-  "war": 8.39,
+  "war": 7.01,
   "dirty": 6.35,
   "clean": 4.35,
   "lamp": 5.55,
   "data": 7.07,
-  "school": 7.33,
+  "school": 4.11,
   "day": 4.42,
   "end": 5.07
  },
  "swiss_defense": {
   "hook": 5.61,
-  "napoleon": 8.79,
+  "napoleon": 7.41,
   "alps": 6.06,
   "redoubt": 6.42,
   "bridges": 5.99,
@@ -379,23 +390,12 @@ export const VSEC = {
  "russia_bunkers": {
   "hook": 6.2,
   "cold": 5.6,
-  "bunker42": 8.45,
+  "bunker42": 6.79,
   "metro": 7.16,
   "parkpobedy": 5.77,
-  "kosvinsky": 7.52,
-  "metro2": 7.45,
+  "kosvinsky": 5.03,
+  "metro2": 5.12,
   "why": 5.42,
   "end": 3.67
- },
- "dolly": {
-  "hook": 6.77,
-  "clone": 4.09,
-  "three": 5.19,
-  "how": 5.96,
-  "spark": 5.29,
-  "tries": 4.69,
-  "name": 6.2,
-  "life": 3.61,
-  "end": 5.43
  }
 } as const;
