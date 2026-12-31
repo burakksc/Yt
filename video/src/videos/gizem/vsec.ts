@@ -288,5 +288,37 @@ export const VSEC = {
   "bag": 5.99,
   "flavor": 6.39,
   "end": 4.72
+ },
+ "salt_words": {
+  "hook": 6.02,
+  "salary": 4.34,
+  "sal": 3.24,
+  "myth": 8.74,
+  "why": 6.04,
+  "soldier": 5.62,
+  "paid": 4.0,
+  "end": 4.79
+ },
+ "left_right": {
+  "hook": 5.06,
+  "year": 5.57,
+  "hall": 5.8,
+  "rightside": 4.65,
+  "leftside": 4.75,
+  "shout": 3.45,
+  "stuck": 4.22,
+  "today": 5.42,
+  "end": 3.45
+ },
+ "tiramisu": {
+  "hook": 5.23,
+  "name": 5.64,
+  "treviso": 8.02,
+  "layers": 7.07,
+  "cocoa": 3.92,
+  "rival": 6.66,
+  "print": 5.84,
+  "world": 5.53,
+  "end": 4.12
  }
 } as const;

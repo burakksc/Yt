@@ -5441,5 +5441,201 @@
     "text": "So chips may have no single inventor. What's your favorite flavor?"
    }
   ]
+ },
+ "salt_words": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Were Roman soldiers really paid in salt? And is that where the word soldier comes from?"
+   },
+   {
+    "id": "salary",
+    "text": "Let's start with salary. It comes from the Latin word salarium."
+   },
+   {
+    "id": "sal",
+    "text": "And salarium comes from sal, meaning salt."
+   },
+   {
+    "id": "myth",
+    "text": "A popular story says soldiers came home from war with sacks of salt as pay. But historians haven't found solid proof."
+   },
+   {
+    "id": "why",
+    "text": "Salt was valuable, though. It kept food from spoiling, long before fridges existed."
+   },
+   {
+    "id": "soldier",
+    "text": "Now soldier. It's not from salt. It comes from the solidus, a Roman gold coin."
+   },
+   {
+    "id": "paid",
+    "text": "A soldier was simply someone who fought for pay, for coins."
+   },
+   {
+    "id": "end",
+    "text": "So salary might be salty, but soldier is golden. Did you know this?"
+   }
+  ]
+ },
+ "left_right": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Why do we call politics left and right? It started with where people sat."
+   },
+   {
+    "id": "year",
+    "text": "The year was 1789, in France, at the start of the revolution."
+   },
+   {
+    "id": "hall",
+    "text": "The new National Assembly met in one big hall to argue about the future of the king."
+   },
+   {
+    "id": "rightside",
+    "text": "Those who wanted to keep the king's power sat on the right side of the president."
+   },
+   {
+    "id": "leftside",
+    "text": "Those who wanted big change and less power for the king sat on the left."
+   },
+   {
+    "id": "shout",
+    "text": "It helped them shout at their rivals and cheer their friends."
+   },
+   {
+    "id": "stuck",
+    "text": "Newspapers started writing left and right, and the words stuck."
+   },
+   {
+    "id": "today",
+    "text": "Now they're used all over the world, but meanings differ from country to country."
+   },
+   {
+    "id": "end",
+    "text": "All because of seats in a hall. Did you know this?"
+   }
+  ]
+ },
+ "tiramisu": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Tiramisu is one of the world's favorite desserts. But it's younger than you think."
+   },
+   {
+    "id": "name",
+    "text": "The name is Venetian dialect for pick me up, maybe thanks to the coffee and sugar."
+   },
+   {
+    "id": "treviso",
+    "text": "The best-known story points to a restaurant in Treviso, Italy, called Le Beccherie, around the 1970s."
+   },
+   {
+    "id": "layers",
+    "text": "Its chef layered ladyfinger biscuits dipped in espresso with a cream of mascarpone, eggs and sugar."
+   },
+   {
+    "id": "cocoa",
+    "text": "Then a dusting of cocoa on top. No baking needed."
+   },
+   {
+    "id": "rival",
+    "text": "But the region of Friuli says it made a similar dessert even earlier. The argument is still going."
+   },
+   {
+    "id": "print",
+    "text": "The first printed recipe appeared in 1981, and from there it spread fast."
+   },
+   {
+    "id": "world",
+    "text": "In the 1980s and 90s it became a hit in restaurants worldwide."
+   },
+   {
+    "id": "end",
+    "text": "Today you can find it almost everywhere. Do you like tiramisu?"
+   }
+  ]
+ },
+ "jeans": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Jeans were never meant to be fashion. They were made for miners."
+   },
+   {
+    "id": "names",
+    "text": "Even the names travel. Denim comes from serge de Nimes, a fabric from France. Jeans comes from Genoa, in Italy."
+   },
+   {
+    "id": "gold",
+    "text": "In the California Gold Rush, workers kept tearing their pants."
+   },
+   {
+    "id": "rivets",
+    "text": "A tailor named Jacob Davis had an idea: put copper rivets on the weak spots."
+   },
+   {
+    "id": "patent",
+    "text": "He teamed up with a fabric seller, Levi Strauss, and in 1873 they got a patent."
+   },
+   {
+    "id": "indigo",
+    "text": "The blue comes from indigo dye. It only colors the outside of the threads, so jeans fade over time."
+   },
+   {
+    "id": "pocket",
+    "text": "And that tiny pocket? It was made for a pocket watch."
+   },
+   {
+    "id": "rebel",
+    "text": "In the 1950s, movies made jeans a symbol of cool, young rebels."
+   },
+   {
+    "id": "end",
+    "text": "Now billions of people wear them. How many pairs do you have?"
+   }
+  ]
+ },
+ "hippodrome": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Why is a hippodrome called a hippodrome? The answer is hiding in Greek."
+   },
+   {
+    "id": "hippos",
+    "text": "Hippos means horse in ancient Greek."
+   },
+   {
+    "id": "dromos",
+    "text": "And dromos means a running track, a race course. So a hippodrome is a horse race course."
+   },
+   {
+    "id": "chariots",
+    "text": "In ancient times, these huge tracks hosted chariot races, pulled by four horses."
+   },
+   {
+    "id": "istanbul",
+    "text": "Istanbul had one of the greatest. Today it's Sultanahmet Square, once called At Meydani, the Horse Square."
+   },
+   {
+    "id": "fans",
+    "text": "Racing teams, the Blues and the Greens, had fans as wild as football fans today."
+   },
+   {
+    "id": "monuments",
+    "text": "You can still see its Egyptian obelisk and the bronze Serpent Column, standing in the old track."
+   },
+   {
+    "id": "hippo",
+    "text": "Bonus: hippopotamus means river horse, hippos plus potamos, river."
+   },
+   {
+    "id": "end",
+    "text": "Did you know these words were related?"
+   }
+  ]
  }
 }

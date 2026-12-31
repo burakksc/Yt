@@ -1,3 +1,4 @@
+import { SaltWordsShort, SW_FRAMES, LeftRightShort, LR_FRAMES, TiramisuShort, TI_FRAMES } from "./videos/gizem/WordsPack";
 import { WhatIfOceansShort, OC_FRAMES, BodyLimitsShort, BL_FRAMES, EyeTransplantShort, EY_FRAMES, ToothFillingShort, TF_FRAMES, TurkishCoffeeShort, TC_FRAMES, ChipsShort, CH_FRAMES } from "./videos/gizem/ToonPack";
 import { SurvivalSnowToon, SurvivalThreeToon, SurvivalSignalToon } from "./videos/gizem/SurvivalToon";
 import { SurvivalSnowShort, SNOW_FRAMES, SurvivalThreeShort, THREE_FRAMES, SurvivalSignalShort, SIG_FRAMES } from "./videos/gizem/SurvivalPhoto";
@@ -99,6 +100,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CircleLine" component={CircleLineShort} durationInFrames={CIRCLE_FRAMES} fps={CIRCLE_FPS} width={1080} height={1920} />
       <Composition id="DbCooperLine" component={DbCooperShort} durationInFrames={DBC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="RendleshamAnim" component={RendleshamAnimShort} durationInFrames={REN_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="SaltWords" component={SaltWordsShort} durationInFrames={SW_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="LeftRight" component={LeftRightShort} durationInFrames={LR_FRAMES} fps={30} width={1080} height={1920} />
+      <Composition id="Tiramisu" component={TiramisuShort} durationInFrames={TI_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="WhatIfOceans" component={WhatIfOceansShort} durationInFrames={OC_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="BodyLimits" component={BodyLimitsShort} durationInFrames={BL_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="EyeTransplant" component={EyeTransplantShort} durationInFrames={EY_FRAMES} fps={30} width={1080} height={1920} />
