@@ -29,3 +29,8 @@ Video notu "6. SEO" + `status: seo`. `vault-memory` → `retro`. Sıradaki: `yt-
 
 ## Changelog
 - 1.0.0 (2026-11-13): ilk sürüm.
+
+## Kural: yayın metni teslimi (kullanıcı, 2026-12-31)
+- Her video **ayrı ayrı** gönderilir; videonun hemen altına o videonun metinleri gelir.
+- Üç ayrı kod bloğu: **Başlık**, **Açıklama** (tam metin: açıklama + kaynak + Visuals/Voice/Music + footer + hashtag, tek blokta, hiçbir şey eklemeden kopyala-yapıştır), **Etiket**.
+- "Ortak satırları sona ekle" gibi parçalı yazma YOK.

@@ -64,3 +64,8 @@ Her teslim `vault/02-Kanal/Güvenli Yayın Standardı.md` ve `Yayın Öncesi Kon
 
 ## Kural: gerçek kişi fotoğrafı yok (kullanıcı, 2026-12-29)
 - Shorts ve tüm videolarda gerçek/tanınabilir insan fotoğrafı kullanma (kamu malı olsa bile). İnsan gerekiyorsa çizim silüet/ikon kullan. Fotoğraflar: manzara, nesne, uydu/uzay.
+
+## Kural: yayın metni teslimi (kullanıcı, 2026-12-31)
+- Her video **ayrı ayrı** gönderilir; videonun hemen altına o videonun metinleri gelir.
+- Üç ayrı kod bloğu: **Başlık**, **Açıklama** (tam metin: açıklama + kaynak + Visuals/Voice/Music + footer + hashtag, tek blokta, hiçbir şey eklemeden kopyala-yapıştır), **Etiket**.
+- "Ortak satırları sona ekle" gibi parçalı yazma YOK.
