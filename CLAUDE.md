@@ -21,6 +21,9 @@ Render ve üretim gibi uzun işlerde **bitene kadar bekle ya da bekçi ajanı be
 ## Kullanıcı kuralı: yayın metinleri (2026-12-31)
 Her videoyu ayrı gönder, hemen altına o videonun **Başlık / Açıklama (tam, footer dahil) / Etiket** kod bloklarını koy — tek tıkla kopyala-yapıştır. Parçalı/ortak satır yok.
 
+## Kullanıcı kuralı: iş listesi önce (2026-12-31)
+Yeni işe başlamadan önce kullanıcıya **numaralı liste** göster: "şunları yapacağım" (şu an çalışan, sıradaki, bekleyen). Gelen yeni konular listeye eklenir, liste her güncellemede tekrar gösterilir. İşleri karıştırma, tek ağır iş.
+
 ## 2. Video: `video/` (Remotion 4)
 - Önizleme `cd video && npm run dev`, kontrol `npm run lint`, tek kare `npx remotion still <Id> out/x.png --frame=N`, render `npx remotion render <Id> out/x.mp4`.
 - Proje kuralları `yt-video` skill'inde; Remotion API'si için resmi `remotion-*` skill'leri (`remotion-best-practices` yönlendirici).
