@@ -5837,5 +5837,117 @@
     "text": "Today you can see her at the National Museum of Scotland. Would you clone a pet?"
    }
   ]
+ },
+ "smoking": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Why is smoking so hard to quit? It's not just a habit. It's chemistry."
+   },
+   {
+    "id": "seconds",
+    "text": "When you inhale, nicotine reaches the brain in about ten seconds."
+   },
+   {
+    "id": "key",
+    "text": "It fits into receptors in the brain like a key in a lock."
+   },
+   {
+    "id": "dopamine",
+    "text": "That releases dopamine, the brain's reward signal. You feel a quick lift."
+   },
+   {
+    "id": "fade",
+    "text": "But the effect fades fast, and the brain starts asking for more."
+   },
+   {
+    "id": "receptors",
+    "text": "Over time, the brain grows extra nicotine receptors, so it needs more to feel normal."
+   },
+   {
+    "id": "withdrawal",
+    "text": "Without it, people feel restless, anxious and grumpy. That's withdrawal."
+   },
+   {
+    "id": "habits",
+    "text": "Habits make it stronger: coffee, stress, breaks, all become triggers."
+   },
+   {
+    "id": "end",
+    "text": "The good news: cravings fade with time after quitting. Did you know how it works?"
+   }
+  ]
+ },
+ "whatif_spin": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "What if Earth spun twice as fast?"
+   },
+   {
+    "id": "day",
+    "text": "A full day would last only 12 hours. Six hours of light, six of dark."
+   },
+   {
+    "id": "speed",
+    "text": "At the equator, the ground already moves about 1,670 kilometers per hour. That would double."
+   },
+   {
+    "id": "lighter",
+    "text": "You'd weigh a little less at the equator, as the spin pushes outward."
+   },
+   {
+    "id": "oceans",
+    "text": "Oceans would slowly pile up toward the equator, flooding coasts there."
+   },
+   {
+    "id": "winds",
+    "text": "Winds and storms would get stronger and spin harder."
+   },
+   {
+    "id": "bulge",
+    "text": "And Earth itself would bulge even more around the middle."
+   },
+   {
+    "id": "end",
+    "text": "Shorter days, wilder weather. Would you like a 12-hour day?"
+   }
+  ]
+ },
+ "whatif_rings": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "What if Earth had rings like Saturn?"
+   },
+   {
+    "id": "arch",
+    "text": "From most of the world, you'd see a giant bright arch across the sky."
+   },
+   {
+    "id": "equator",
+    "text": "But from the equator, the rings would look like a thin line, seen edge on."
+   },
+   {
+    "id": "night",
+    "text": "At night, they'd shine with sunlight, so nights would never be fully dark."
+   },
+   {
+    "id": "shadow",
+    "text": "Their shadow would fall on one hemisphere in winter, making it even colder."
+   },
+   {
+    "id": "satellites",
+    "text": "And launching rockets and satellites would get much trickier."
+   },
+   {
+    "id": "past",
+    "text": "Fun fact: a recent study suggests Earth may have had a ring about 466 million years ago."
+   },
+   {
+    "id": "end",
+    "text": "Would you want to see rings in our sky?"
+   }
+  ]
  }
 }

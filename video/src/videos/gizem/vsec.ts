@@ -397,5 +397,36 @@ export const VSEC = {
   "metro2": 5.12,
   "why": 5.42,
   "end": 3.67
+ },
+ "smoking": {
+  "hook": 5.07,
+  "seconds": 4.47,
+  "key": 3.89,
+  "dopamine": 5.19,
+  "fade": 4.39,
+  "receptors": 6.27,
+  "withdrawal": 4.94,
+  "habits": 4.88,
+  "end": 5.58
+ },
+ "whatif_spin": {
+  "hook": 2.41,
+  "day": 5.83,
+  "speed": 8.04,
+  "lighter": 4.5,
+  "oceans": 4.51,
+  "winds": 3.42,
+  "bulge": 3.64,
+  "end": 4.19
+ },
+ "whatif_rings": {
+  "hook": 2.38,
+  "arch": 4.54,
+  "equator": 4.82,
+  "night": 4.72,
+  "shadow": 5.09,
+  "satellites": 3.74,
+  "past": 7.47,
+  "end": 2.39
  }
 } as const;
