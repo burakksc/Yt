@@ -5637,5 +5637,205 @@
     "text": "Did you know these words were related?"
    }
   ]
+ },
+ "hookah": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Where did the hookah come from? Its name gives us a clue."
+   },
+   {
+    "id": "coconut",
+    "text": "Nargile comes from the Persian word nargil, meaning coconut. Early water bowls were made from coconut shells."
+   },
+   {
+    "id": "india",
+    "text": "One popular story places it in 16th century India, though Persia is also a strong candidate."
+   },
+   {
+    "id": "tobacco",
+    "text": "It spread with tobacco, which reached the Ottoman Empire around 1600."
+   },
+   {
+    "id": "ottoman",
+    "text": "In the Ottomans, the nargile became a symbol of coffeehouses, and even of status."
+   },
+   {
+    "id": "water",
+    "text": "The smoke passes through water and bubbles up. That's the famous gurgling sound."
+   },
+   {
+    "id": "myth",
+    "text": "But the water doesn't make it safe. One long session can mean breathing in far more smoke than one cigarette."
+   },
+   {
+    "id": "today",
+    "text": "Today it's popular from the Middle East to Europe, in cafes and lounges."
+   },
+   {
+    "id": "end",
+    "text": "So, did you know nargile meant coconut?"
+   }
+  ]
+ },
+ "nightingale": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "The most famous nurse in history worked in Istanbul. Her name was Florence Nightingale."
+   },
+   {
+    "id": "war",
+    "text": "In 1854, during the Crimean War, she came to a military hospital in Scutari, today's Uskudar."
+   },
+   {
+    "id": "dirty",
+    "text": "The wards were dirty and crowded. More soldiers died from disease than from their wounds."
+   },
+   {
+    "id": "clean",
+    "text": "She pushed for cleaning, fresh air, clean water and better food."
+   },
+   {
+    "id": "lamp",
+    "text": "At night she walked the wards with a lamp. Soldiers called her the Lady with the Lamp."
+   },
+   {
+    "id": "data",
+    "text": "She was also a brilliant statistician. Her rose diagrams showed what was really killing the soldiers."
+   },
+   {
+    "id": "school",
+    "text": "In 1860, she opened a nursing school in London and helped turn nursing into a real profession."
+   },
+   {
+    "id": "day",
+    "text": "Her birthday, May 12th, is now International Nurses Day."
+   },
+   {
+    "id": "end",
+    "text": "And the barracks in Uskudar still has a museum for her. Did you know this?"
+   }
+  ]
+ },
+ "swiss_defense": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Switzerland is tiny, but it's one of the hardest countries on Earth to invade. Why?"
+   },
+   {
+    "id": "napoleon",
+    "text": "To be fair, Napoleon's army did take it in 1798. But since then, the Swiss prepared like no one else."
+   },
+   {
+    "id": "alps",
+    "text": "First, the Alps. Mountains cover most of the country, with narrow valleys and passes."
+   },
+   {
+    "id": "redoubt",
+    "text": "In World War Two, the army planned to retreat into a mountain fortress called the National Redoubt."
+   },
+   {
+    "id": "bridges",
+    "text": "Many bridges and tunnels were prepared so they could be blown up, blocking every route in."
+   },
+   {
+    "id": "fake",
+    "text": "Some bunkers were even disguised as houses, barns and rocks."
+   },
+   {
+    "id": "shelters",
+    "text": "And by law, there are nuclear shelters with enough space for basically the whole population."
+   },
+   {
+    "id": "army",
+    "text": "Plus a militia army, where most men train and serve for years."
+   },
+   {
+    "id": "end",
+    "text": "An invasion would be slow, costly and very hard. Did you know this?"
+   }
+  ]
+ },
+ "russia_bunkers": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "Russia has hidden underground places built for a nuclear war. Some you can even visit."
+   },
+   {
+    "id": "cold",
+    "text": "During the Cold War, both sides dug deep shelters for leaders and command centers."
+   },
+   {
+    "id": "bunker42",
+    "text": "In Moscow, Bunker-42 lies about 65 meters underground. Once top secret, it's now a museum."
+   },
+   {
+    "id": "metro",
+    "text": "Some Moscow metro stations are extremely deep, and were also designed as shelters for civilians."
+   },
+   {
+    "id": "parkpobedy",
+    "text": "Park Pobedy station is about 84 meters down, one of the deepest in the world."
+   },
+   {
+    "id": "kosvinsky",
+    "text": "In the Ural Mountains, a command center sits deep inside Kosvinsky Mountain, protected by solid rock."
+   },
+   {
+    "id": "metro2",
+    "text": "And then there's Metro-2, a rumored secret subway for officials. It has never been officially confirmed."
+   },
+   {
+    "id": "why",
+    "text": "The idea was simple: survive the first strike, and keep control of the country."
+   },
+   {
+    "id": "end",
+    "text": "Which one would you visit? The museum, or the mystery?"
+   }
+  ]
+ },
+ "dolly": {
+  "scenes": [
+   {
+    "id": "hook",
+    "text": "In 1996, a sheep was born in Scotland that shocked the world. Her name was Dolly."
+   },
+   {
+    "id": "clone",
+    "text": "Dolly was the first mammal ever cloned from an adult cell."
+   },
+   {
+    "id": "three",
+    "text": "She had three mothers. One gave a cell, one gave an egg, and one carried her."
+   },
+   {
+    "id": "how",
+    "text": "Scientists took the egg's DNA out, and put in DNA from a cell of another sheep."
+   },
+   {
+    "id": "spark",
+    "text": "A tiny electric spark helped the cell start dividing, like a new embryo."
+   },
+   {
+    "id": "tries",
+    "text": "It took 277 attempts. Only one became Dolly."
+   },
+   {
+    "id": "name",
+    "text": "The cell came from a mammary gland, and that's where her name came from: singer Dolly Parton."
+   },
+   {
+    "id": "life",
+    "text": "Dolly lived to six and had six lambs of her own."
+   },
+   {
+    "id": "end",
+    "text": "Today you can see her at the National Museum of Scotland. Would you clone a pet?"
+   }
+  ]
  }
 }
